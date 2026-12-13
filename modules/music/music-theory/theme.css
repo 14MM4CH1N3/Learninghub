@@ -1,0 +1,327 @@
+/* The look of music-theory, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="music-theory"> is set. */
+/* Music Theory — Chromatic Studio & Piano Lounge Theme
+   Vibrant, playful, unmistakably musical look in both Dark mode (deep electric violet,
+   coral-magenta, sunny gold & cyan accents) and Light mode (bright pastel lavender-ivory pop). */
+
+html[data-skin="music-theory"] {
+  color-scheme: dark;
+  --display: "Trebuchet MS", "Nunito", "Segoe UI", ui-rounded, system-ui, -apple-system, sans-serif;
+  --check-a: #130d29;
+  --check-b: #130d29;
+  --sheet: #1b1338;
+  --band: #251a4c;
+  --ink: #faf7ff;
+  --ink-2: #d2c8eb;
+  --ink-3: #a496c9;
+  --line: #342663;
+  --line-2: #523d94;
+  --link: #ffd166;
+  --focus: #4cc9f0;
+  --key-bg: #2c1f59;
+  --key-edge: #ff5d8f;
+  --mark: #702459;
+  --frame: #7b52d9;
+  --rail: #0f0a21;
+  --rail-2: #211647;
+  --rail-ink: #faf7ff;
+  --rail-ink-2: #c0b3e0;
+  --rail-line: #3b2a70;
+  --mat-a: #fbf8f0;
+  --mat-b: #f1ebdc;
+  --icon-bg: #211647;
+  --ok: #38e29d;
+  --hue: #e63e7a;
+}
+
+html[data-skin="music-theory"][data-theme="light"] {
+  color-scheme: light;
+  --check-a: #f3ecff;
+  --check-b: #f3ecff;
+  --sheet: #ffffff;
+  --band: #f6f1ff;
+  --ink: #221342;
+  --ink-2: #4e3b78;
+  --ink-3: #73609c;
+  --line: #dfd2f7;
+  --line-2: #bea6eb;
+  --link: #c91865;
+  --focus: #1479b8;
+  --key-bg: #fffdf7;
+  --key-edge: #8d63e0;
+  --mark: #ffe08a;
+  --frame: #7e52de;
+  --rail: #ece2ff;
+  --rail-2: #dfd0ff;
+  --rail-ink: #221342;
+  --rail-ink-2: #523e7d;
+  --rail-line: #c1a9ed;
+  --mat-a: #fbf8f0;
+  --mat-b: #efe8d8;
+  --icon-bg: #efe6ff;
+  --ok: #138a57;
+  --hue: #d62872;
+}
+
+@media print {
+  html[data-skin="music-theory"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f4f4f4;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #888888;
+    --link: #000000;
+    --rail: #ffffff;
+    --rail-2: #eeeeee;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #999999;
+  }
+}
+
+/* Lively chromatic studio backdrop: subtle harmonic aura + crisp beat-grid staff lines */
+:where(html[data-skin="music-theory"]) .canvas {
+  background-color: var(--check-a);
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(255, 93, 143, 0.16) 0%, transparent 42%),
+    radial-gradient(circle at 88% 18%, rgba(76, 201, 240, 0.14) 0%, transparent 40%),
+    radial-gradient(circle at 50% 88%, rgba(255, 209, 102, 0.10) 0%, transparent 45%),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 16px,
+      color-mix(in srgb, var(--line) 36%, transparent) 16px,
+      color-mix(in srgb, var(--line) 36%, transparent) 17px,
+      transparent 17px,
+      transparent 32px,
+      color-mix(in srgb, var(--line) 36%, transparent) 32px,
+      color-mix(in srgb, var(--line) 36%, transparent) 33px,
+      transparent 33px,
+      transparent 48px,
+      color-mix(in srgb, var(--line) 36%, transparent) 48px,
+      color-mix(in srgb, var(--line) 36%, transparent) 49px,
+      transparent 49px,
+      transparent 64px,
+      color-mix(in srgb, var(--line) 36%, transparent) 64px,
+      color-mix(in srgb, var(--line) 36%, transparent) 65px,
+      transparent 65px,
+      transparent 80px,
+      color-mix(in srgb, var(--line) 36%, transparent) 80px,
+      color-mix(in srgb, var(--line) 36%, transparent) 81px,
+      transparent 81px,
+      transparent 168px
+    );
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 168px;
+}
+
+html[data-skin="music-theory"][data-theme="light"] .canvas {
+  background-image:
+    radial-gradient(circle at 14% 12%, rgba(255, 93, 143, 0.13) 0%, transparent 42%),
+    radial-gradient(circle at 88% 16%, rgba(76, 201, 240, 0.15) 0%, transparent 40%),
+    radial-gradient(circle at 52% 88%, rgba(255, 209, 102, 0.18) 0%, transparent 45%),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 16px,
+      color-mix(in srgb, var(--line) 55%, transparent) 16px,
+      color-mix(in srgb, var(--line) 55%, transparent) 17px,
+      transparent 17px,
+      transparent 32px,
+      color-mix(in srgb, var(--line) 55%, transparent) 32px,
+      color-mix(in srgb, var(--line) 55%, transparent) 33px,
+      transparent 33px,
+      transparent 48px,
+      color-mix(in srgb, var(--line) 55%, transparent) 48px,
+      color-mix(in srgb, var(--line) 55%, transparent) 49px,
+      transparent 49px,
+      transparent 64px,
+      color-mix(in srgb, var(--line) 55%, transparent) 64px,
+      color-mix(in srgb, var(--line) 55%, transparent) 65px,
+      transparent 65px,
+      transparent 80px,
+      color-mix(in srgb, var(--line) 55%, transparent) 80px,
+      color-mix(in srgb, var(--line) 55%, transparent) 81px,
+      transparent 81px,
+      transparent 168px
+    );
+}
+
+/* Rounded joyful cards & sheets with chromatic shadow glow */
+:where(html[data-skin="music-theory"]) .hero, :where(html[data-skin="music-theory"]) .sheet, :where(html[data-skin="music-theory"]) .module-hero {
+  border: 2px solid var(--frame);
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(10, 4, 28, 0.42), 0 0 0 1px rgba(255, 93, 143, 0.18);
+  overflow: hidden;
+}
+
+html[data-skin="music-theory"][data-theme="light"] .hero, html[data-skin="music-theory"][data-theme="light"] .sheet, html[data-skin="music-theory"][data-theme="light"] .module-hero {
+  box-shadow: 0 12px 30px rgba(79, 44, 158, 0.14), 0 2px 8px rgba(230, 62, 122, 0.08);
+}
+
+/* Chromatic 12-tone rainbow accent stripe across every page header */
+:where(html[data-skin="music-theory"]) .sheet-head {
+  border-top: 0;
+  border-bottom: 2px solid var(--line);
+  margin-bottom: 24px;
+  position: relative;
+}
+
+:where(html[data-skin="music-theory"]) .sheet-head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 9px;
+  background: linear-gradient(90deg, #ff5d8f 0%, #ff9f43 22%, #ffd166 44%, #2ec4b6 66%, #4cc9f0 84%, #9d6bff 100%);
+}
+
+:where(html[data-skin="music-theory"]) .rail {
+  border-right: 2px solid var(--rail-line);
+}
+
+:where(html[data-skin="music-theory"]) .rail-head {
+  border-bottom: 2px solid var(--rail-line);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--rail-2) 65%, transparent), transparent);
+}
+
+:where(html[data-skin="music-theory"]) .find-btn, :where(html[data-skin="music-theory"]) .bar-btn {
+  border: 2px solid var(--rail-line);
+  border-radius: 999px;
+  box-shadow: none;
+  transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+}
+
+:where(html[data-skin="music-theory"]) .find-btn:hover, :where(html[data-skin="music-theory"]) .bar-btn:hover {
+  border-color: #ff5d8f;
+}
+
+/* Playful rounded cards & bouncy hover states */
+:where(html[data-skin="music-theory"]) .chap, :where(html[data-skin="music-theory"]) .card, :where(html[data-skin="music-theory"]) .pager-link, :where(html[data-skin="music-theory"]) .ex, :where(html[data-skin="music-theory"]) aside.embed, :where(html[data-skin="music-theory"]) blockquote {
+  border-radius: 11px;
+}
+
+:where(html[data-skin="music-theory"]) .chap {
+  border: 2px solid var(--line);
+  border-top: 6px solid var(--hue);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+:where(html[data-skin="music-theory"]) .chap:hover {
+  transform: translateY(-2px);
+  border-color: var(--hue);
+  box-shadow: 0 8px 22px rgba(230, 62, 122, 0.18);
+}
+
+:where(html[data-skin="music-theory"]) .card, :where(html[data-skin="music-theory"]) .pager-link {
+  border: 2px solid var(--line-2);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+:where(html[data-skin="music-theory"]) .card:hover, :where(html[data-skin="music-theory"]) .pager-link:hover {
+  transform: translateY(-2px);
+  border-color: #ff5d8f;
+  box-shadow: 0 8px 20px rgba(255, 93, 143, 0.24);
+}
+
+html[data-skin="music-theory"][data-anim="off"] .chap:hover, html[data-skin="music-theory"][data-anim="off"] .card:hover, html[data-skin="music-theory"][data-anim="off"] .pager-link:hover {
+  transform: none;
+}
+
+/* Vibrant chromatic spectrum pill progress bars */
+:where(html[data-skin="music-theory"]) .bar {
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1.5px solid var(--line-2);
+  background: var(--band);
+}
+
+:where(html[data-skin="music-theory"]) .bar::after {
+  display: none;
+}
+
+:where(html[data-skin="music-theory"]) .bar > i {
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff5d8f 0%, #ff9f43 40%, #ffd166 72%, #4cc9f0 100%);
+}
+
+/* Colorful circular chapter swatches */
+:where(html[data-skin="music-theory"]) .sw {
+  border-radius: 50%;
+}
+
+/* Clean, vibrant framing for SVG notation charts */
+:where(html[data-skin="music-theory"]) figure.shot img {
+  border: 2px solid var(--line-2);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(10, 4, 28, 0.22);
+  background-image: none;
+  background-color: var(--mat-a);
+}
+
+/* Piano-key tactile <kbd> badges */
+:where(html[data-skin="music-theory"]) kbd {
+  border-radius: 6px;
+  border: 1.5px solid var(--key-edge);
+  border-bottom-width: 4px;
+}
+
+/* Lively headings & rounded accent bullets */
+:where(html[data-skin="music-theory"]) .section-title::before {
+  border-radius: 50%;
+  width: 0.42em;
+  height: 0.42em;
+  background: linear-gradient(135deg, #ff5d8f, #ffd166);
+}
+
+:where(html[data-skin="music-theory"]) .sheet-head h1, :where(html[data-skin="music-theory"]) .hero-title {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+:where(html[data-skin="music-theory"]) h2 {
+  color: var(--ink);
+  border-bottom: 1.5px dashed var(--line);
+  padding-bottom: 0.22em;
+}
+
+/* Layout safeguards for tables and figures across desktop & mobile widths */
+:where(html[data-skin="music-theory"]) .table-wrap {
+  border: 2px solid var(--line-2);
+  border-radius: 10px;
+}
+
+:where(html[data-skin="music-theory"]) .table-wrap th {
+  white-space: normal;
+  background: linear-gradient(180deg, var(--band), color-mix(in srgb, var(--band) 70%, var(--line)));
+}
+
+:where(html[data-skin="music-theory"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="music-theory"]) figure {
+  max-width: 100%;
+}
+
+/* Fun studio callout boxes */
+:where(html[data-skin="music-theory"]) .theory-note {
+  margin: 1.2em 0 1.4em;
+  padding: 0.9em 1.2em;
+  background: linear-gradient(135deg, color-mix(in srgb, #ff5d8f 10%, var(--band)), color-mix(in srgb, #4cc9f0 9%, var(--band)));
+  border: 1.5px solid var(--line-2);
+  border-left: 5px solid #ff5d8f;
+  border-radius: 10px;
+}
+
+:where(html[data-skin="music-theory"]) .theory-note > :last-child {
+  margin-bottom: 0;
+}
+

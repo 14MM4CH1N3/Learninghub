@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img">
+  <title>Automated Paycheck Cash Flow Pipeline</title>
+  
+  <rect x="0" y="0" width="760" height="320" rx="8" fill="#faf6ec"/>
+  <rect x="6" y="6" width="748" height="308" rx="5" fill="none" stroke="#c5b592" stroke-width="1.2"/>
+  <line x1="24" y1="62" x2="736" y2="62" stroke="#9c7624" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="736" y2="66" stroke="#c5b592" stroke-width="0.8"/>
+  <text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#17241e">Automated Paycheck Routing Architecture</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475a50">Automate savings and fixed bills first so willpower is never required on payday</text>
+
+
+  <rect x="28" y="140" width="132" height="74" rx="5" fill="#1f6a52" stroke="#124233" stroke-width="1.4"/>
+  <text x="94" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#ffffff">Paycheck</text>
+  <text x="94" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#dff0e9">Direct Deposit</text>
+  <text x="94" y="201" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#dff0e9">(Payday)</text>
+
+  <path d="M 94 140 L 94 108 L 210 108" fill="none" stroke="#584a7c" stroke-width="2"/>
+  <polygon points="214,108 204,103 204,113" fill="#584a7c"/>
+  <rect x="216" y="84" width="210" height="48" rx="4" fill="#e6e1f2" stroke="#584a7c" stroke-width="1.3"/>
+  <text x="321" y="104" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#584a7c">Payroll Deductions (Auto)</text>
+  <text x="321" y="121" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">401(k)/403(b), HSA, Taxes, Health</text>
+
+  <path d="M 160 177 L 210 177" fill="none" stroke="#9c7624" stroke-width="2.4"/>
+  <polygon points="214,177 204,172 204,182" fill="#9c7624"/>
+  <rect x="216" y="146" width="178" height="62" rx="5" fill="#dcebf4" stroke="#2a5d7c" stroke-width="1.5"/>
+  <text x="305" y="172" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#2a5d7c">Checking Hub</text>
+  <text x="305" y="191" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">Holds 2-4 week safety buffer</text>
+
+  <path d="M 394 162 L 444 162 L 444 115 L 474 115" fill="none" stroke="#1f6a52" stroke-width="2"/>
+  <polygon points="478,115 468,110 468,120" fill="#1f6a52"/>
+
+  <path d="M 394 177 L 474 177" fill="none" stroke="#2a5d7c" stroke-width="2"/>
+  <polygon points="478,177 468,172 468,182" fill="#2a5d7c"/>
+
+  <path d="M 394 192 L 444 192 L 444 246 L 474 246" fill="none" stroke="#9c7624" stroke-width="2"/>
+  <polygon points="478,246 468,241 468,251" fill="#9c7624"/>
+
+  <rect x="480" y="88" width="252" height="54" rx="4" fill="#d9ede5" stroke="#1f6a52" stroke-width="1.3"/>
+  <text x="494" y="110" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#124233">Day +1: HYSA &amp; Investing</text>
+  <text x="494" y="128" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">Emergency fund, sinking funds, IRA</text>
+
+  <rect x="480" y="152" width="252" height="54" rx="4" fill="#f0e9d8" stroke="#2a5d7c" stroke-width="1.3"/>
+  <text x="494" y="174" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#2a5d7c">Day +2 to +5: Fixed Bills Autopay</text>
+  <text x="494" y="192" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">Rent, utilities, insurance, cards (in full)</text>
+
+  <rect x="480" y="218" width="252" height="56" rx="4" fill="#f7ebd2" stroke="#9c7624" stroke-width="1.3"/>
+  <text x="494" y="240" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#9c7624">Remainder: Discretionary Spend</text>
+  <text x="494" y="258" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">Groceries, dining, hobbies &#8212; check weekly</text>
+
+  <text x="380" y="302" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">Schedule automated transfers 1-2 business days after payday so direct deposit always clears first.</text>
+</svg>

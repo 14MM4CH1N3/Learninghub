@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Lesson 2 Register Listening and Dynamic Sweep">
+  <title>Lesson 2 Register Listening and Dynamic Sweep</title>
+  <rect x="0.5" y="0.5" width="759" height="339" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="758" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="758" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Lesson 2 Visual: Register Voice Ear-Training &amp; Dynamic Pressure Sweep</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Test each single reed rank (L, M, H), compare Dry vs. Wet MM shimmer, and sweep volume pp → ff with bellows only</text>
+<rect x="20" y="70" width="168" height="114" rx="7" fill="#fbf0d9" stroke="#b87918" stroke-width="1.4"/>
+<text x="104" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#b87918">1. Bassoon (L 16′)</text>
+<rect x="40" y="102" width="128" height="22" rx="4" fill="#fffdf8" stroke="#b87918"/>
+<text x="104" y="117" text-anchor="middle" font-size="9.4" font-weight="700" fill="#1c161e">Bottom dot</text>
+<text x="104" y="144" text-anchor="middle" font-size="9.2" fill="#594e56">Sounds 1 octave LOWER</text>
+<text x="104" y="168" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">Hold A4 for 4 beats</text>
+<rect x="204" y="70" width="168" height="114" rx="7" fill="#e4eef9" stroke="#2d5284" stroke-width="1.4"/>
+<text x="288" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#2d5284">2. Clarinet (M 8′)</text>
+<rect x="224" y="102" width="128" height="22" rx="4" fill="#fffdf8" stroke="#2d5284"/>
+<text x="288" y="117" text-anchor="middle" font-size="9.4" font-weight="700" fill="#1c161e">1 middle dot</text>
+<text x="288" y="144" text-anchor="middle" font-size="9.2" fill="#594e56">Pure dry concert pitch</text>
+<text x="288" y="168" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">Hold A4 for 4 beats</text>
+<rect x="388" y="70" width="168" height="114" rx="7" fill="#fae8eb" stroke="#a8263b" stroke-width="1.4"/>
+<text x="472" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#a8263b">3. Violin (MM 8′+8′)</text>
+<rect x="408" y="102" width="128" height="22" rx="4" fill="#fffdf8" stroke="#a8263b"/>
+<text x="472" y="117" text-anchor="middle" font-size="9.4" font-weight="700" fill="#1c161e">2 middle dots</text>
+<text x="472" y="144" text-anchor="middle" font-size="9.2" fill="#594e56">Hear gentle beat wave</text>
+<text x="472" y="168" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">Hold A4 for 4 beats</text>
+<rect x="572" y="70" width="168" height="114" rx="7" fill="#f1e8f7" stroke="#6b4886" stroke-width="1.4"/>
+<text x="656" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#6b4886">4. Master (LMMH)</text>
+<rect x="592" y="102" width="128" height="22" rx="4" fill="#fffdf8" stroke="#6b4886"/>
+<text x="656" y="117" text-anchor="middle" font-size="9.4" font-weight="700" fill="#1c161e">All dots active</text>
+<text x="656" y="144" text-anchor="middle" font-size="9.2" fill="#594e56">Full 3-octave richness</text>
+<text x="656" y="168" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">Hold A4 for 4 beats</text>
+<rect x="20" y="198" width="720" height="122" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.4"/>
+<text x="36" y="218" font-size="11.5" font-weight="700" fill="#1c161e">Exercise 2.4 Drill: 8-Beat Dynamic Pressure Hairpin (Keep Right Finger Pressure CONSTANT!)</text>
+<polygon points="60,264 380,236 700,264 380,292" fill="#fae8eb" stroke="#a8263b" stroke-width="1.8"/>
+<line x1="60" y1="234" x2="60" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="60" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">pp</text>
+<text x="60" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Beat 1</text>
+<line x1="140" y1="234" x2="140" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="140" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">p</text>
+<text x="140" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Beat 2</text>
+<line x1="220" y1="234" x2="220" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="220" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">mp</text>
+<text x="220" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Beat 3</text>
+<line x1="300" y1="234" x2="300" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="300" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">mf</text>
+<text x="300" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Beat 4</text>
+<line x1="380" y1="234" x2="380" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="380" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a8263b">ff (Peak)</text>
+<text x="380" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Beat 5</text>
+<line x1="460" y1="234" x2="460" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="460" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">mf</text>
+<text x="460" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Beat 6</text>
+<line x1="540" y1="234" x2="540" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="540" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">p</text>
+<text x="540" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Beat 7</text>
+<line x1="620" y1="234" x2="620" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="620" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">pp</text>
+<text x="620" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Beat 8</text>
+<line x1="700" y1="234" x2="700" y2="294" stroke="#d7cab8" stroke-width="1" stroke-dasharray="2 2"/>
+<text x="700" y="268" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">0</text>
+<text x="700" y="309" text-anchor="middle" font-size="8.6" fill="#594e56">Stop</text>
+  </g>
+</svg>

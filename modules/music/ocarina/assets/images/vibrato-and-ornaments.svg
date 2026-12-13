@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="Ocarina Vibrato and Folk Ornaments">
+  <title>Ocarina Vibrato and Folk Ornaments</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="399" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Expressive Techniques: Vibrato, Folk Cuts, Strikes &amp; Pitch Bends</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Shape living musical phrases using controlled air pulses and crisp decorative finger flicks</text><rect x="20" y="68" width="720" height="146" rx="8" fill="#ffffff" stroke="#d3c6b2" stroke-width="1.3"/><text x="36" y="90" font-size="12" font-weight="700" fill="#11445c">1. Diaphragmatic / Throat Vibrato ("Ha-Ha-Ha" Air Pulses — Never Shake Your Hands!)</text><rect x="36" y="102" width="688" height="72" rx="6" fill="#faf6ee" stroke="#d3c6b2"/><line x1="254" y1="102" x2="254" y2="174" stroke="#c45d2c" stroke-width="1.5" stroke-dasharray="4 3"/><text x="145" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e6b8c">Beats 1–2: Pure Straight Tone (0¢)</text><text x="488" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="#873b18">Beats 3–4: Gentle Vibrato Bloom (4–6 pulses/sec, ±10–15¢)</text><line x1="54" y1="145" x2="254" y2="145" stroke="#1e6b8c" stroke-width="3.2"/><polyline points="254,145.0 258,145.3 262,145.9 266,146.4 270,146.5 274,145.8 278,144.4 282,142.7 286,141.3 290,141.0 294,142.0 298,144.4 302,147.4 306,150.2 310,151.6 314,151.1 318,148.4 322,144.2 326,139.8 330,136.6 334,135.7 338,137.8 342,142.5 346,148.4 350,153.7 354,156.7 358,156.2 362,152.1 366,145.4 370,138.4 374,133.5 378,132.0 382,134.6 386,140.3 390,147.5 394,153.9 398,157.6 402,157.4 406,153.5 410,147.0 414,139.8 418,134.3 422,132.0 426,133.7 430,138.9 434,145.9 438,152.6 442,157.1 446,157.8 450,154.6 454,148.5 458,141.3 462,135.3 466,132.2 470,133.0 474,137.5 478,144.3 482,151.3 486,156.4 490,158.0 494,155.6 498,150.0 502,142.9 506,136.4 510,132.5 514,132.5 518,136.2 522,142.7 526,149.8 530,155.5 534,158.0 538,156.5 542,151.5 546,144.5 550,137.7 554,133.1 558,132.1 562,135.1 566,141.1 570,148.3 574,154.5 578,157.8 582,157.1 586,152.8 590,146.1 594,139.0 598,133.8 602,132.0 606,134.2 610,139.6 614,146.7 618,153.3 622,157.4 626,157.6 630,154.0 634,147.7 638,140.5 642,134.7 646,132.1 650,133.4 654,138.2 658,145.1 662,152.0 666,156.8 670,157.9 674,155.1 678,149.2 682,142.0 686,135.8 690,132.3" fill="none" stroke="#c45d2c" stroke-width="2.8" stroke-linecap="round"/><text x="380" y="198" text-anchor="middle" font-size="9.4" fill="#4d5d6b">Keep your hands rock-steady on the mouthpiece; pulse air gently from your belly/throat so pitch centers cleanly around the target note.</text><rect x="20" y="228" width="232" height="156" rx="8" fill="#ddf2ec" stroke="#2e856e" stroke-width="1.4"/><text x="136" y="250" text-anchor="middle" font-size="11.2" font-weight="700" fill="#1a2229">2. Folk Cut (Upper Flick)</text><rect x="36" y="262" width="200" height="44" rx="5" fill="#ffffff" stroke="#2e856e"/><text x="136" y="288" text-anchor="middle" font-size="12" font-weight="700" fill="#2e856e">G5 ──▲(A5)── G5</text><text x="136" y="328" text-anchor="middle" font-size="9.2" fill="#1a2229">Flick 1 finger UP &amp; back down in &lt; 80 ms.</text><text x="136" y="348" text-anchor="middle" font-size="8.8" fill="#4d5d6b">Breaks up repeated notes (e.g., G→(A)→G)</text><text x="136" y="370" text-anchor="middle" font-size="8.6" font-weight="700" fill="#2e856e">Airflow stays smooth throughout!</text><rect x="264" y="228" width="232" height="156" rx="8" fill="#ebe7f7" stroke="#6e5ba8" stroke-width="1.4"/><text x="380" y="250" text-anchor="middle" font-size="11.2" font-weight="700" fill="#1a2229">3. Folk Strike / Tap (Lower)</text><rect x="280" y="262" width="200" height="44" rx="5" fill="#ffffff" stroke="#6e5ba8"/><text x="380" y="288" text-anchor="middle" font-size="12" font-weight="700" fill="#6e5ba8">A5 ──▼(G5)── A5</text><text x="380" y="328" text-anchor="middle" font-size="9.2" fill="#1a2229">Tap 1 lower finger DOWN &amp; lift rapidly.</text><text x="380" y="348" text-anchor="middle" font-size="8.8" fill="#4d5d6b">Adds Celtic percussive pulse (e.g., A→(G)→A)</text><text x="380" y="370" text-anchor="middle" font-size="8.6" font-weight="700" fill="#6e5ba8">Airflow stays smooth throughout!</text><rect x="508" y="228" width="232" height="156" rx="8" fill="#fbf0d9" stroke="#c78524" stroke-width="1.4"/><text x="624" y="250" text-anchor="middle" font-size="11.2" font-weight="700" fill="#1a2229">4. Slide / Half-Hole Bend</text><rect x="524" y="262" width="200" height="44" rx="5" fill="#ffffff" stroke="#c78524"/><text x="624" y="288" text-anchor="middle" font-size="12" font-weight="700" fill="#c78524">E♭5 ╱╱╱ E5</text><text x="624" y="328" text-anchor="middle" font-size="9.2" fill="#1a2229">Slowly roll finger pad off/onto tone hole.</text><text x="624" y="348" text-anchor="middle" font-size="8.8" fill="#4d5d6b">Smooth bluesy scoop (e.g., E♭5 ↗ E5)</text><text x="624" y="370" text-anchor="middle" font-size="8.6" font-weight="700" fill="#c78524">Airflow stays smooth throughout!</text>
+  </g>
+</svg>

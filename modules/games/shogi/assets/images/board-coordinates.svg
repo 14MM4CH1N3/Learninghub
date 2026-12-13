@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 540" width="740" height="540" role="img">
+  <title>Shogi Board Coordinates</title>
+  <defs>
+    <linearGradient id="kaya" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebd09a"/>
+      <stop offset="50%" stop-color="#e2bd76"/>
+      <stop offset="100%" stop-color="#d7ab5e"/>
+    </linearGradient>
+    <linearGradient id="koma" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf3dc"/>
+      <stop offset="100%" stop-color="#eed7a8"/>
+    </linearGradient>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#b33b28"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#256d57"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1a130d"/>
+    </marker>
+  </defs>
+  <rect width="740" height="540" rx="10" fill="#faf4e8" stroke="#cbb48b" stroke-width="1.5"/>
+  <text x="370.0" y="28" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="700" fill="#231a12">Shogi Board Coordinates: Files (Suji 1–9) &amp; Ranks (Dan 一–九 / a–i)</text>
+  <text x="370.0" y="48" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="12.5" fill="#5e4b38">Files count right-to-left (1 on right, 9 on left) · Ranks count top-to-bottom (1/一/a at top, 9/九/i at bottom)</text>
+  <rect x="54" y="74" width="422" height="422" rx="3" fill="#8b5d2a"/>
+  <rect x="58" y="78" width="414" height="414" fill="url(#kaya)"/>
+  <rect x="58" y="78" width="414" height="46" fill="#b33b28" opacity="0.10"/>
+  <rect x="58" y="124" width="414" height="46" fill="#b33b28" opacity="0.10"/>
+  <rect x="58" y="170" width="414" height="46" fill="#b33b28" opacity="0.10"/>
+  <rect x="427" y="79" width="44" height="44" fill="rgba(179,59,40,0.22)"/>
+  <rect x="243" y="263" width="44" height="44" fill="rgba(37,109,87,0.22)"/>
+  <rect x="151" y="309" width="44" height="44" fill="rgba(44,90,122,0.22)"/>
+  <rect x="59" y="447" width="44" height="44" fill="rgba(176,123,31,0.22)"/>
+  <line x1="58" y1="78" x2="58" y2="492" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="104" y1="78" x2="104" y2="492" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="150" y1="78" x2="150" y2="492" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="196" y1="78" x2="196" y2="492" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="242" y1="78" x2="242" y2="492" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="288" y1="78" x2="288" y2="492" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="334" y1="78" x2="334" y2="492" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="380" y1="78" x2="380" y2="492" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="426" y1="78" x2="426" y2="492" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="472" y1="78" x2="472" y2="492" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="58" y1="78" x2="472" y2="78" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="58" y1="124" x2="472" y2="124" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="58" y1="170" x2="472" y2="170" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="58" y1="216" x2="472" y2="216" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="58" y1="262" x2="472" y2="262" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="58" y1="308" x2="472" y2="308" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="58" y1="354" x2="472" y2="354" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="58" y1="400" x2="472" y2="400" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="58" y1="446" x2="472" y2="446" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="58" y1="492" x2="472" y2="492" stroke="#1a130d" stroke-width="1.6"/>
+  <circle cx="196" cy="216" r="3.2" fill="#1a130d"/>
+  <circle cx="334" cy="216" r="3.2" fill="#1a130d"/>
+  <circle cx="196" cy="354" r="3.2" fill="#1a130d"/>
+  <circle cx="334" cy="354" r="3.2" fill="#1a130d"/>
+  <text x="81.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">9</text>
+  <text x="127.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">8</text>
+  <text x="173.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">7</text>
+  <text x="219.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">6</text>
+  <text x="265.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">5</text>
+  <text x="311.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">4</text>
+  <text x="357.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">3</text>
+  <text x="403.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">2</text>
+  <text x="449.0" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">1</text>
+  <text x="486" y="105.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">一</text>
+  <text x="502" y="105.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(a)</text>
+  <text x="486" y="151.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">二</text>
+  <text x="502" y="151.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(b)</text>
+  <text x="486" y="197.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">三</text>
+  <text x="502" y="197.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(c)</text>
+  <text x="486" y="243.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">四</text>
+  <text x="502" y="243.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(d)</text>
+  <text x="486" y="289.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">五</text>
+  <text x="502" y="289.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(e)</text>
+  <text x="486" y="335.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">六</text>
+  <text x="502" y="335.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(f)</text>
+  <text x="486" y="381.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">七</text>
+  <text x="502" y="381.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(g)</text>
+  <text x="486" y="427.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">八</text>
+  <text x="502" y="427.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(h)</text>
+  <text x="486" y="473.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">九</text>
+  <text x="502" y="473.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(i)</text>
+  <text x="81.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9a</text>
+  <text x="81.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9一</text>
+  <text x="127.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8a</text>
+  <text x="127.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8一</text>
+  <text x="173.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7a</text>
+  <text x="173.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7一</text>
+  <text x="219.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6a</text>
+  <text x="219.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6一</text>
+  <text x="265.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5a</text>
+  <text x="265.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5一</text>
+  <text x="311.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4a</text>
+  <text x="311.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4一</text>
+  <text x="357.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3a</text>
+  <text x="357.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3一</text>
+  <text x="403.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2a</text>
+  <text x="403.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2一</text>
+  <text x="449.0" y="97.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1a</text>
+  <text x="449.0" y="113.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1一</text>
+  <text x="81.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9b</text>
+  <text x="81.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9二</text>
+  <text x="127.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8b</text>
+  <text x="127.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8二</text>
+  <text x="173.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7b</text>
+  <text x="173.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7二</text>
+  <text x="219.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6b</text>
+  <text x="219.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6二</text>
+  <text x="265.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5b</text>
+  <text x="265.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5二</text>
+  <text x="311.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4b</text>
+  <text x="311.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4二</text>
+  <text x="357.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3b</text>
+  <text x="357.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3二</text>
+  <text x="403.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2b</text>
+  <text x="403.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2二</text>
+  <text x="449.0" y="143.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1b</text>
+  <text x="449.0" y="159.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1二</text>
+  <text x="81.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9c</text>
+  <text x="81.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9三</text>
+  <text x="127.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8c</text>
+  <text x="127.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8三</text>
+  <text x="173.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7c</text>
+  <text x="173.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7三</text>
+  <text x="219.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6c</text>
+  <text x="219.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6三</text>
+  <text x="265.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5c</text>
+  <text x="265.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5三</text>
+  <text x="311.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4c</text>
+  <text x="311.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4三</text>
+  <text x="357.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3c</text>
+  <text x="357.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3三</text>
+  <text x="403.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2c</text>
+  <text x="403.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2三</text>
+  <text x="449.0" y="189.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1c</text>
+  <text x="449.0" y="205.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1三</text>
+  <text x="81.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9d</text>
+  <text x="81.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9四</text>
+  <text x="127.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8d</text>
+  <text x="127.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8四</text>
+  <text x="173.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7d</text>
+  <text x="173.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7四</text>
+  <text x="219.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6d</text>
+  <text x="219.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6四</text>
+  <text x="265.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5d</text>
+  <text x="265.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5四</text>
+  <text x="311.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4d</text>
+  <text x="311.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4四</text>
+  <text x="357.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3d</text>
+  <text x="357.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3四</text>
+  <text x="403.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2d</text>
+  <text x="403.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2四</text>
+  <text x="449.0" y="235.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1d</text>
+  <text x="449.0" y="251.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1四</text>
+  <text x="81.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9e</text>
+  <text x="81.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9五</text>
+  <text x="127.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8e</text>
+  <text x="127.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8五</text>
+  <text x="173.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7e</text>
+  <text x="173.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7五</text>
+  <text x="219.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6e</text>
+  <text x="219.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6五</text>
+  <text x="265.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5e</text>
+  <text x="265.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5五</text>
+  <text x="311.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4e</text>
+  <text x="311.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4五</text>
+  <text x="357.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3e</text>
+  <text x="357.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3五</text>
+  <text x="403.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2e</text>
+  <text x="403.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2五</text>
+  <text x="449.0" y="281.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1e</text>
+  <text x="449.0" y="297.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1五</text>
+  <text x="81.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9f</text>
+  <text x="81.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9六</text>
+  <text x="127.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8f</text>
+  <text x="127.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8六</text>
+  <text x="173.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7f</text>
+  <text x="173.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7六</text>
+  <text x="219.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6f</text>
+  <text x="219.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6六</text>
+  <text x="265.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5f</text>
+  <text x="265.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5六</text>
+  <text x="311.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4f</text>
+  <text x="311.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4六</text>
+  <text x="357.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3f</text>
+  <text x="357.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3六</text>
+  <text x="403.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2f</text>
+  <text x="403.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2六</text>
+  <text x="449.0" y="327.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1f</text>
+  <text x="449.0" y="343.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1六</text>
+  <text x="81.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9g</text>
+  <text x="81.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9七</text>
+  <text x="127.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8g</text>
+  <text x="127.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8七</text>
+  <text x="173.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7g</text>
+  <text x="173.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7七</text>
+  <text x="219.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6g</text>
+  <text x="219.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6七</text>
+  <text x="265.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5g</text>
+  <text x="265.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5七</text>
+  <text x="311.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4g</text>
+  <text x="311.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4七</text>
+  <text x="357.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3g</text>
+  <text x="357.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3七</text>
+  <text x="403.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2g</text>
+  <text x="403.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2七</text>
+  <text x="449.0" y="373.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1g</text>
+  <text x="449.0" y="389.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1七</text>
+  <text x="81.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9h</text>
+  <text x="81.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9八</text>
+  <text x="127.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8h</text>
+  <text x="127.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8八</text>
+  <text x="173.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7h</text>
+  <text x="173.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7八</text>
+  <text x="219.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6h</text>
+  <text x="219.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6八</text>
+  <text x="265.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5h</text>
+  <text x="265.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5八</text>
+  <text x="311.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4h</text>
+  <text x="311.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4八</text>
+  <text x="357.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3h</text>
+  <text x="357.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3八</text>
+  <text x="403.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2h</text>
+  <text x="403.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2八</text>
+  <text x="449.0" y="419.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1h</text>
+  <text x="449.0" y="435.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1八</text>
+  <text x="81.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">9i</text>
+  <text x="81.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">9九</text>
+  <text x="127.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">8i</text>
+  <text x="127.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">8九</text>
+  <text x="173.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">7i</text>
+  <text x="173.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">7九</text>
+  <text x="219.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">6i</text>
+  <text x="219.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">6九</text>
+  <text x="265.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">5i</text>
+  <text x="265.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">5九</text>
+  <text x="311.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">4i</text>
+  <text x="311.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">4九</text>
+  <text x="357.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">3i</text>
+  <text x="357.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">3九</text>
+  <text x="403.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">2i</text>
+  <text x="403.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">2九</text>
+  <text x="449.0" y="465.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1a130d">1i</text>
+  <text x="449.0" y="481.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="10.5" fill="#5e4b38">1九</text>
+  <rect x="528" y="78" width="192" height="414" rx="8" fill="#f2e6d0" stroke="#cbb48b" stroke-width="1.2"/>
+  <text x="542" y="104" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="14" font-weight="700" fill="#231a12">Reading Coordinates</text>
+  <rect x="542" y="120" width="10" height="10" rx="2" fill="#b33b28"/>
+  <text x="558" y="129" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="12" font-weight="700" fill="#231a12">Top-Right Corner</text>
+  <text x="542" y="146" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="10.8" fill="#5e4b38">1a / 1一 (File 1, Rank 1)</text>
+  <rect x="542" y="168" width="10" height="10" rx="2" fill="#256d57"/>
+  <text x="558" y="177" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="12" font-weight="700" fill="#231a12">Center Square</text>
+  <text x="542" y="194" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="10.8" fill="#5e4b38">5e / 5五 (File 5, Rank 5)</text>
+  <rect x="542" y="216" width="10" height="10" rx="2" fill="#2c5a7a"/>
+  <text x="558" y="225" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="12" font-weight="700" fill="#231a12">Classic Opening</text>
+  <text x="542" y="242" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="10.8" fill="#5e4b38">7f / 7六 (P-7f / ７六歩)</text>
+  <rect x="542" y="264" width="10" height="10" rx="2" fill="#b07b1f"/>
+  <text x="558" y="273" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="12" font-weight="700" fill="#231a12">Bottom-Left Corner</text>
+  <text x="542" y="290" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="10.8" fill="#5e4b38">9i / 9九 (File 9, Rank 9)</text>
+  <line x1="542" y1="324" x2="706" y2="324" stroke="#cbb48b"/>
+  <text x="542" y="346" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="12.5" font-weight="700" fill="#231a12">3 Ways to Write Ranks</text>
+  <text x="542" y="366" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">• Western / USI: a – i</text>
+  <text x="542" y="382" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">• Japanese (JSA): 一 – 九</text>
+  <text x="542" y="398" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">• Numeric (CSA): 1 – 9</text>
+  <text x="542" y="414" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38"></text>
+  <text x="542" y="430" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">Zones (from Sente):</text>
+  <text x="542" y="446" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">• Ranks a–c: Enemy camp</text>
+  <text x="542" y="462" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">  (Sente promotion zone)</text>
+  <text x="542" y="478" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">• Ranks d–f: Neutral zone</text>
+  <text x="542" y="494" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">• Ranks g–i: Own camp</text>
+  <text x="542" y="510" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#5e4b38">  (Gote promotion zone)</text>
+</svg>

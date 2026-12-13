@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="780" height="340" role="img" aria-label="First 8 Bar Diatonic Folk Melody Tab">
+  <title>First 8 Bar Diatonic Folk Melody Tab</title>
+  <rect x="0.5" y="0.5" width="779" height="339" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="778" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="778" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="778" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Exercises 5.4 &amp; 5.5 Visual: First 8-Bar Diatonic Folk Melody (Single-Row)</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Play on Outer Row (#4–#7) at 72 BPM — works in D major on a D/G box or G major on a G/C box</text>
+<rect x="20" y="72" width="176" height="102" rx="7" fill="#fffdf8" stroke="#23704d" stroke-width="1.5"/>
+<rect x="20" y="72" width="176" height="24" rx="6" fill="#23704d"/>
+<text x="30" y="88" font-size="10" font-weight="700" fill="#ffffff">Bar 1</text>
+<text x="186" y="88" text-anchor="end" font-size="8.6" font-weight="700" fill="#fdf6ec">PUSH (Home)</text>
+<text x="108" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">4P – 5P – 6P – 6P</text>
+<text x="108" y="154" text-anchor="middle" font-size="8.8" fill="#594e56">P = Push • T = Pull</text>
+<rect x="208" y="72" width="176" height="102" rx="7" fill="#fffdf8" stroke="#b87918" stroke-width="1.5"/>
+<rect x="208" y="72" width="176" height="24" rx="6" fill="#b87918"/>
+<text x="218" y="88" font-size="10" font-weight="700" fill="#ffffff">Bar 2</text>
+<text x="374" y="88" text-anchor="end" font-size="8.6" font-weight="700" fill="#fdf6ec">PULL → PUSH</text>
+<text x="296" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">6T – 6T – 6P (hold)</text>
+<text x="296" y="154" text-anchor="middle" font-size="8.8" fill="#594e56">P = Push • T = Pull</text>
+<rect x="396" y="72" width="176" height="102" rx="7" fill="#fffdf8" stroke="#b87918" stroke-width="1.5"/>
+<rect x="396" y="72" width="176" height="24" rx="6" fill="#b87918"/>
+<text x="406" y="88" font-size="10" font-weight="700" fill="#ffffff">Bar 3</text>
+<text x="562" y="88" text-anchor="end" font-size="8.6" font-weight="700" fill="#fdf6ec">PULL → PUSH</text>
+<text x="484" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">5T – 5T – 5P – 5P</text>
+<text x="484" y="154" text-anchor="middle" font-size="8.8" fill="#594e56">P = Push • T = Pull</text>
+<rect x="584" y="72" width="176" height="102" rx="7" fill="#fffdf8" stroke="#23704d" stroke-width="1.5"/>
+<rect x="584" y="72" width="176" height="24" rx="6" fill="#23704d"/>
+<text x="594" y="88" font-size="10" font-weight="700" fill="#ffffff">Bar 4</text>
+<text x="750" y="88" text-anchor="end" font-size="8.6" font-weight="700" fill="#fdf6ec">PULL → PUSH</text>
+<text x="672" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">4T – 4T – 4P (hold)</text>
+<text x="672" y="154" text-anchor="middle" font-size="8.8" fill="#594e56">P = Push • T = Pull</text>
+<rect x="20" y="188" width="176" height="102" rx="7" fill="#fffdf8" stroke="#23704d" stroke-width="1.5"/>
+<rect x="20" y="188" width="176" height="24" rx="6" fill="#23704d"/>
+<text x="30" y="204" font-size="10" font-weight="700" fill="#ffffff">Bar 5</text>
+<text x="186" y="204" text-anchor="end" font-size="8.6" font-weight="700" fill="#fdf6ec">PUSH → PULL</text>
+<text x="108" y="244" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">6P – 6P – 5T – 5T</text>
+<text x="108" y="270" text-anchor="middle" font-size="8.8" fill="#594e56">P = Push • T = Pull</text>
+<rect x="208" y="188" width="176" height="102" rx="7" fill="#fffdf8" stroke="#b87918" stroke-width="1.5"/>
+<rect x="208" y="188" width="176" height="24" rx="6" fill="#b87918"/>
+<text x="218" y="204" font-size="10" font-weight="700" fill="#ffffff">Bar 6</text>
+<text x="374" y="204" text-anchor="end" font-size="8.6" font-weight="700" fill="#fdf6ec">PUSH → PULL</text>
+<text x="296" y="244" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">5P – 5P – 4T (hold)</text>
+<text x="296" y="270" text-anchor="middle" font-size="8.8" fill="#594e56">P = Push • T = Pull</text>
+<rect x="396" y="188" width="176" height="102" rx="7" fill="#fffdf8" stroke="#a8263b" stroke-width="1.5"/>
+<rect x="396" y="188" width="176" height="24" rx="6" fill="#a8263b"/>
+<text x="406" y="204" font-size="10" font-weight="700" fill="#ffffff">Bar 7</text>
+<text x="562" y="204" text-anchor="end" font-size="8.6" font-weight="700" fill="#fdf6ec">Btn-7 Reversal!</text>
+<text x="484" y="244" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">6P – 7T – 7P – 6P</text>
+<text x="484" y="270" text-anchor="middle" font-size="8.8" fill="#594e56">P = Push • T = Pull</text>
+<rect x="584" y="188" width="176" height="102" rx="7" fill="#fffdf8" stroke="#23704d" stroke-width="1.5"/>
+<rect x="584" y="188" width="176" height="24" rx="6" fill="#23704d"/>
+<text x="594" y="204" font-size="10" font-weight="700" fill="#ffffff">Bar 8</text>
+<text x="750" y="204" text-anchor="end" font-size="8.6" font-weight="700" fill="#fdf6ec">Resolve Home!</text>
+<text x="672" y="244" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">5P – 4T – 4P (hold)</text>
+<text x="672" y="270" text-anchor="middle" font-size="8.8" fill="#594e56">P = Push • T = Pull</text>
+<rect x="20" y="304" width="740" height="26" rx="5" fill="#e4eef9" stroke="#2d5284" stroke-width="1"/>
+<text x="390" y="321" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2d5284">Transpose Trick: Move the exact same button numbers (#4′–#7′) to the INNER ROW to play in G major (D/G box) or C major (G/C box)!</text>
+  </g>
+</svg>

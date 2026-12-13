@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 344" width="780" height="344" role="img" aria-label="Autonomic Balance: Sympathetic Stress Response vs Parasympathetic Relaxation Response">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="342" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">Autonomic Balance: Stress Response vs. Relaxation Response</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">Two complementary branches of the autonomic nervous system modulated by breath and attention</text>
+
+  <!-- Sympathetic box -->
+  <rect x="30" y="82" width="320" height="236" rx="12" fill="#f5eae7" stroke="#9a5d52" stroke-width="2"/>
+  <text x="190" y="110" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#6e3a31">Sympathetic Branch</text>
+  <text x="190" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" font-style="italic" fill="#824c42">Mobilization ("Fight or Flight")</text>
+  <line x1="56" y1="143" x2="324" y2="143" stroke="#dfbfb8" stroke-width="1"/>
+  <text x="54" y="169" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#362522">• Heart rate accelerates (inhalation phase)</text>
+  <text x="54" y="195" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#362522">• Breathing becomes faster and upper-chest</text>
+  <text x="54" y="221" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#362522">• Cortisol &amp; adrenaline prepare muscles</text>
+  <text x="54" y="247" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#362522">• Narrowed threat-scanning attention</text>
+  <text x="54" y="280" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#7a4238">Adaptive in real danger; exhausting when</text>
+  <text x="54" y="297" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#7a4238">triggered chronically by everyday worry.</text>
+
+  <!-- Center bridge -->
+  <path d="M 353 136 L 424 136" fill="none" stroke="#4a735c" stroke-width="2.6" marker-end="url(#arrSage)"/>
+  <rect x="357" y="154" width="66" height="100" rx="10" fill="#ffffff" stroke="#89988f" stroke-width="1.5"/>
+  <text x="390" y="180" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#2c4a39">Slow</text>
+  <text x="390" y="196" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#2c4a39">Exhale</text>
+  <text x="390" y="216" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#46584f">&amp; Calm</text>
+  <text x="390" y="232" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#46584f">Focus</text>
+
+  <!-- Parasympathetic box -->
+  <rect x="430" y="82" width="320" height="236" rx="12" fill="#e5efe9" stroke="#4a735c" stroke-width="2"/>
+  <text x="590" y="110" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="#294736">Parasympathetic Branch</text>
+  <text x="590" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" font-style="italic" fill="#3c614c">Restoration ("Rest and Digest")</text>
+  <line x1="456" y1="143" x2="724" y2="143" stroke="#b9cfc2" stroke-width="1"/>
+  <text x="454" y="169" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#213329">• Vagal brake slows heart rate on exhale (RSA)</text>
+  <text x="454" y="195" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#213329">• Deeper diaphragmatic respiration</text>
+  <text x="454" y="221" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#213329">• Lower baseline oxygen consumption &amp; tension</text>
+  <text x="454" y="247" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#213329">• Broader, flexible cognitive perspective</text>
+  <text x="454" y="280" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#2f5740">Elicited via Benson's Relaxation Response</text>
+  <text x="454" y="297" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#2f5740">(mental anchor + passive attitude).</text>
+
+</svg>

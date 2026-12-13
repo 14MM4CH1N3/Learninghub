@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Slide Glides, Blue-Note Curl, and Vibrato Waveforms">
+  <title>Slide Glides, Blue-Note Curl, and Vibrato Waveforms</title>
+  <defs>
+    <linearGradient id="gAlum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="50%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#98a2ae"/>
+    </linearGradient>
+    <linearGradient id="gBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0c175"/>
+      <stop offset="52%" stop-color="#c95e1a"/>
+      <stop offset="100%" stop-color="#873c0d"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="339" rx="10" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1d1619">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#221a1e"/>
+<rect x="1" y="42" width="758" height="11" fill="#221a1e"/>
+<rect x="1" y="51" width="758" height="3" fill="#c95e1a"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#fdf6ec">Exercises 5.4 &amp; 5.5 Visual: Approach Glides, Blue-Note Curl &amp; Wrist Vibrato</text>
+<text x="20" y="43" font-size="11.5" fill="#d4c3b6">Visualize exact slide travel along the string and how vibrato centers over the fret wire</text>
+
+    <rect x="20" y="68" width="352" height="252" rx="8" fill="#fbead8" stroke="#c95e1a" stroke-width="1.4"/>
+    <text x="36" y="90" font-size="13" font-weight="700" fill="#c95e1a">1. Approach Glides &amp; Blue-Note Curl</text>
+    <!-- Mini fretboard frets 0..7 -->
+    <rect x="36" y="108" width="320" height="86" rx="4" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+    <line x1="52" y1="112" x2="52" y2="190" stroke="#858f9b" stroke-width="2.5"/><text x="52" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">0</text><line x1="93" y1="112" x2="93" y2="190" stroke="#858f9b" stroke-width="1.5"/><text x="93" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">1</text><line x1="134" y1="112" x2="134" y2="190" stroke="#858f9b" stroke-width="1.5"/><text x="134" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">2</text><line x1="175" y1="112" x2="175" y2="190" stroke="#858f9b" stroke-width="1.5"/><text x="175" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">3</text><line x1="216" y1="112" x2="216" y2="190" stroke="#858f9b" stroke-width="1.5"/><text x="216" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">4</text><line x1="257" y1="112" x2="257" y2="190" stroke="#858f9b" stroke-width="1.5"/><text x="257" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">5</text><line x1="298" y1="112" x2="298" y2="190" stroke="#858f9b" stroke-width="1.5"/><text x="298" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">6</text><line x1="339" y1="112" x2="339" y2="190" stroke="#858f9b" stroke-width="1.5"/><text x="339" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">7</text>
+    <line x1="52" y1="132" x2="348" y2="132" stroke="#3b6594" stroke-width="1.6"/>
+    <circle cx="175" cy="132" r="7" fill="#faf7f2" stroke="#c95e1a" stroke-width="2"/>
+    <line x1="184" y1="132" x2="246" y2="132" stroke="#c95e1a" stroke-width="3.2"/>
+    <polygon points="243,127 253,132 243,137" fill="#c95e1a"/>
+    <circle cx="257" cy="132" r="8" fill="#c95e1a" stroke="#fff" stroke-width="1.5"/>
+    <rect x="172" y="111" width="88" height="14" rx="4" fill="#faf7f2"/>
+    <text x="216" y="121.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#c95e1a">3/5 Glide (Str 1)</text>
+    <!-- String 3 blue-note curl: 3 -> 3.5 -> 0 -->
+    <line x1="52" y1="168" x2="348" y2="168" stroke="#3b6594" stroke-width="2.1"/>
+    <circle cx="175" cy="168" r="7.5" fill="#177c72" stroke="#fff" stroke-width="1.4"/>
+    <path d="M182,168 L196,168" stroke="#bd3b2b" stroke-width="3"/>
+    <circle cx="196" cy="168" r="5" fill="#bd3b2b"/>
+    <rect x="212" y="148" width="136" height="36" rx="5" fill="#faf7f2" stroke="#bd3b2b" stroke-width="1.1"/>
+    <text x="280" y="162" text-anchor="middle" font-size="9.2" font-weight="700" fill="#bd3b2b">¼-tone curl (3→3.5)</text>
+    <text x="280" y="176" text-anchor="middle" font-size="9" font-weight="600" fill="#177c72">then pull off to open G!</text>
+    <text x="36" y="232" font-size="10.2" font-weight="700" fill="#1d1619">Drill Checklist:</text>
+    <text x="36" y="250" font-size="10" fill="#1d1619">• Start silently 1–2 frets below, pluck, glide cleanly UP.</text>
+    <text x="36" y="266" font-size="10" fill="#1d1619">• Brake dead-center over the target fret wire (never overshoot).</text>
+    <text x="36" y="282" font-size="10" fill="#1d1619">• Stop halfway between frets 3 &amp; 4 for authentic Delta cry.</text>
+    <text x="36" y="302" font-size="10" font-weight="700" fill="#c95e1a">Keep trailing fingers brushing lightly behind the slide!</text>
+    
+    <rect x="388" y="68" width="352" height="252" rx="8" fill="#e2edf7" stroke="#3b6594" stroke-width="1.4"/>
+    <text x="404" y="90" font-size="13" font-weight="700" fill="#3b6594">2. Two Slide Vibrato Shapes (Beats 1–4)</text>
+    <rect x="404" y="108" width="320" height="128" rx="6" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+    <!-- Target pitch reference line -->
+    <line x1="416" y1="146" x2="712" y2="146" stroke="#858f9b" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <line x1="416" y1="202" x2="712" y2="202" stroke="#858f9b" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <!-- Hold straight beats 1-2, then wide Delta wave beats 3-4 -->
+    <path d="M418,146 L526,146 Q544,126 562,146 T598,146 T634,146 T670,146 T706,146" fill="none" stroke="#c95e1a" stroke-width="3"/>
+    <text x="420" y="124" font-size="10" font-weight="700" fill="#c95e1a">A. Wide Delta Vibrato (~2 mm across fret wire)</text>
+    <!-- Tight vocal shimmer -->
+    <path d="M418,202 L526,202 Q534,193 542,202 T558,202 T574,202 T590,202 T606,202 T622,202 T638,202 T654,202 T670,202 T686,202 T702,202" fill="none" stroke="#177c72" stroke-width="2.6"/>
+    <text x="420" y="182" font-size="10" font-weight="700" fill="#177c72">B. Tight Shimmer (~1 mm, brisk wrist oscillation)</text>
+    <!-- Beat divider (split cleanly so it never slashes through headings) -->
+    <line x1="526" y1="132" x2="526" y2="164" stroke="#bd3b2b" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <line x1="526" y1="190" x2="526" y2="218" stroke="#bd3b2b" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text x="472" y="230" text-anchor="middle" font-size="9.2" font-weight="700" fill="#57484f">Beats 1–2: Pure Pitch</text>
+    <text x="618" y="230" text-anchor="middle" font-size="9.2" font-weight="700" fill="#bd3b2b">Beats 3–4: Bloom Vibrato</text>
+    <text x="404" y="258" font-size="10.2" font-weight="700" fill="#1d1619">Golden Rule of In-Tune Vibrato:</text>
+    <text x="404" y="276" font-size="10" fill="#1d1619">• Let the pure target pitch speak first on Beats 1–2.</text>
+    <text x="404" y="292" font-size="10" fill="#1d1619">• Drive oscillation from your relaxed wrist, centered on the</text>
+    <text x="412" y="306" font-size="10" fill="#1d1619">fret wire so your ear always hears the true pitch center.</text>
+    
+  </g>
+</svg>

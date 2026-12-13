@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" width="780" height="350" role="img" aria-label="Lesson 4 Sight Reading Snippets">
+  <title>Lesson 4 Sight Reading Snippets</title>
+  <rect x="0.5" y="0.5" width="779" height="349" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="778" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="778" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="778" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Lesson 4 Visual: Hands-Separate Sight-Reading Snippets (Staff &amp; Push/Pull Tab)</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Decode these 4-bar practice exercises before putting both hands together at 66 BPM</text>
+<rect x="20" y="68" width="740" height="126" rx="8" fill="#e4eef9" stroke="#2d5284" stroke-width="1.4"/>
+<text x="36" y="88" font-size="11.5" font-weight="700" fill="#2d5284">A. Chromatic 4-Bar Waltz Sight-Read (C Major, 3/4, Clarinet 8′ Register)</text>
+<rect x="34" y="98" width="170" height="84" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="119" y="116" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a8263b">Bar 1 (Pull)</text>
+<text x="44" y="140" font-size="9.6" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">RH: C4 – E4 – G4</text>
+<text x="44" y="164" font-size="9.2" fill="#2d5284" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">LH: C (4) – CM (3) – CM (3)</text>
+<rect x="214" y="98" width="170" height="84" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="299" y="116" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a8263b">Bar 2 (Pull)</text>
+<text x="224" y="140" font-size="9.6" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">RH: F4 – A4 – G4</text>
+<text x="224" y="164" font-size="9.2" fill="#2d5284" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">LH: F (4) – FM (3) – FM (3)</text>
+<rect x="394" y="98" width="170" height="84" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="479" y="116" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a8263b">Bar 3 (Push)</text>
+<text x="404" y="140" font-size="9.6" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">RH: D4 – F4 – B4</text>
+<text x="404" y="164" font-size="9.2" fill="#2d5284" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">LH: G (4) – G7 (2) – G7 (2)</text>
+<rect x="574" y="98" width="170" height="84" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="659" y="116" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a8263b">Bar 4 (Push)</text>
+<text x="584" y="140" font-size="9.6" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">RH: C5 (hold 3)</text>
+<text x="584" y="164" font-size="9.2" fill="#2d5284" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">LH: C (4) – CM (3) – rest</text>
+<rect x="20" y="206" width="740" height="126" rx="8" fill="#e1f3ea" stroke="#23704d" stroke-width="1.4"/>
+<text x="36" y="226" font-size="11.5" font-weight="700" fill="#23704d">B. Diatonic 4-Bar Push/Pull Tab Sight-Read (Outer Row Home Key: D on D/G, or G on G/C)</text>
+<rect x="34" y="236" width="170" height="84" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="119" y="254" text-anchor="middle" font-size="9.5" font-weight="700" fill="#23704d">Bar 1 (PUSH)</text>
+<text x="44" y="278" font-size="9.6" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">4P  5P  |  6P  5P</text>
+<text x="44" y="302" font-size="8.8" fill="#594e56">LH: Home Bass + Chord (P)</text>
+<rect x="214" y="236" width="170" height="84" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="299" y="254" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b87918">Bar 2 (PULL)</text>
+<text x="224" y="278" font-size="9.6" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">4T  5T  |  6T  5T</text>
+<text x="224" y="302" font-size="8.8" fill="#594e56">LH: Dom Bass + Chord (T)</text>
+<rect x="394" y="236" width="170" height="84" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="479" y="254" text-anchor="middle" font-size="9.5" font-weight="700" fill="#23704d">Bar 3 (PUSH)</text>
+<text x="404" y="278" font-size="9.6" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">6P  7P  |  6P  5P</text>
+<text x="404" y="302" font-size="8.8" fill="#594e56">LH: Home Bass + Chord (P)</text>
+<rect x="574" y="236" width="170" height="84" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="659" y="254" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b87918">Bar 4 (T→P)</text>
+<text x="584" y="278" font-size="9.6" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">4T (hold) → 4P (hold)</text>
+<text x="584" y="302" font-size="8.8" fill="#594e56">LH: Dom (T) → Home (P)</text>
+  </g>
+</svg>

@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 470" width="740" height="470" role="img">
+  <title>Minor Shogi Piece Movements</title>
+  <defs>
+    <linearGradient id="kaya" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebd09a"/>
+      <stop offset="50%" stop-color="#e2bd76"/>
+      <stop offset="100%" stop-color="#d7ab5e"/>
+    </linearGradient>
+    <linearGradient id="koma" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf3dc"/>
+      <stop offset="100%" stop-color="#eed7a8"/>
+    </linearGradient>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#b33b28"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#256d57"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1a130d"/>
+    </marker>
+  </defs>
+  <rect width="740" height="470" rx="10" fill="#faf4e8" stroke="#cbb48b" stroke-width="1.5"/>
+  <text x="370.0" y="28" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="700" fill="#231a12">Shogi Piece Movements: Silver, Knight, Lance &amp; Pawn</text>
+  <text x="370.0" y="47" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="12" fill="#5e4b38">All four minor pieces promote to move identically to a Gold General (金) · Only the Knight can jump</text>
+  <rect x="18" y="60" width="346" height="196" rx="8" fill="#f2e6d0" stroke="#cbb48b" stroke-width="1.2"/>
+  <text x="32" y="82" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="14" font-weight="700" fill="#231a12">Silver → Prom. Silver (銀→全)</text>
+  <text x="350" y="82" text-anchor="end" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.5" fill="#5e4b38">Ginshō → Narigin</text>
+  <rect x="34" y="94" width="140" height="140" fill="url(#kaya)" stroke="#8b5d2a" stroke-width="1.5"/>
+  <rect x="91" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="104.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="63" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="76.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="119" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="132.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="63" y="179" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="76.0" cy="192.0" r="4.5" fill="#b33b28"/>
+  <rect x="119" y="179" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="132.0" cy="192.0" r="4.5" fill="#b33b28"/>
+  <line x1="34" y1="94" x2="34" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="94" x2="174" y2="94" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="62" y1="94" x2="62" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="122" x2="174" y2="122" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="90" y1="94" x2="90" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="150" x2="174" y2="150" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="118" y1="94" x2="118" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="178" x2="174" y2="178" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="146" y1="94" x2="146" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="206" x2="174" y2="206" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="174" y1="94" x2="174" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="234" x2="174" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <g transform="translate(104.0,164.0) rotate(0)">
+    <polygon points="0.0,-11.8 8.6,-6.2 11.1,11.8 -11.1,11.8 -8.6,-6.2" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="12.4" font-weight="700" fill="#1a130d">銀</text>
+    
+  </g>
+
+  <text x="104.0" y="249" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#1a130d">Unpromoted (S)</text>
+  <text x="191" y="166" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="700" fill="#b33b28">→</text>
+  <rect x="208" y="94" width="140" height="140" fill="url(#kaya)" stroke="#8b5d2a" stroke-width="1.5"/>
+  <rect x="265" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="278.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="237" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="250.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="293" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="306.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="237" y="151" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="250.0" cy="164.0" r="4.5" fill="#b33b28"/>
+  <rect x="293" y="151" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="306.0" cy="164.0" r="4.5" fill="#b33b28"/>
+  <rect x="265" y="179" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="278.0" cy="192.0" r="4.5" fill="#b33b28"/>
+  <line x1="208" y1="94" x2="208" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="94" x2="348" y2="94" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="236" y1="94" x2="236" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="122" x2="348" y2="122" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="264" y1="94" x2="264" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="150" x2="348" y2="150" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="292" y1="94" x2="292" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="178" x2="348" y2="178" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="320" y1="94" x2="320" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="206" x2="348" y2="206" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="348" y1="94" x2="348" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="234" x2="348" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <g transform="translate(278.0,164.0) rotate(0)">
+    <polygon points="0.0,-11.8 8.6,-6.2 11.1,11.8 -11.1,11.8 -8.6,-6.2" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="12.4" font-weight="700" fill="#b8291d">全</text>
+    
+  </g>
+
+  <text x="278.0" y="249" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#b8291d">Promoted (+S)</text>
+  <rect x="376" y="60" width="346" height="196" rx="8" fill="#f2e6d0" stroke="#cbb48b" stroke-width="1.2"/>
+  <text x="390" y="82" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="14" font-weight="700" fill="#231a12">Knight → Prom. Knight (桂→圭)</text>
+  <text x="708" y="82" text-anchor="end" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.5" fill="#5e4b38">Keima → Narikei</text>
+  <rect x="392" y="94" width="140" height="140" fill="url(#kaya)" stroke="#8b5d2a" stroke-width="1.5"/>
+  <rect x="421" y="95" width="26" height="26" fill="rgba(37,109,87,0.24)"/>
+  <circle cx="434.0" cy="108.0" r="5" fill="#256d57"/>
+  <line x1="462.0" y1="156.0" x2="434.0" y2="113.0" stroke="#256d57" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <rect x="477" y="95" width="26" height="26" fill="rgba(37,109,87,0.24)"/>
+  <circle cx="490.0" cy="108.0" r="5" fill="#256d57"/>
+  <line x1="462.0" y1="156.0" x2="490.0" y2="113.0" stroke="#256d57" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <line x1="392" y1="94" x2="392" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="94" x2="532" y2="94" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="420" y1="94" x2="420" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="122" x2="532" y2="122" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="448" y1="94" x2="448" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="150" x2="532" y2="150" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="476" y1="94" x2="476" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="178" x2="532" y2="178" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="504" y1="94" x2="504" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="206" x2="532" y2="206" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="532" y1="94" x2="532" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="234" x2="532" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <g transform="translate(462.0,164.0) rotate(0)">
+    <polygon points="0.0,-11.8 8.6,-6.2 11.1,11.8 -11.1,11.8 -8.6,-6.2" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="12.4" font-weight="700" fill="#1a130d">桂</text>
+    
+  </g>
+
+  <text x="462.0" y="249" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#1a130d">Unpromoted (N)</text>
+  <text x="549" y="166" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="700" fill="#b33b28">→</text>
+  <rect x="566" y="94" width="140" height="140" fill="url(#kaya)" stroke="#8b5d2a" stroke-width="1.5"/>
+  <rect x="623" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="636.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="595" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="608.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="651" y="123" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="664.0" cy="136.0" r="4.5" fill="#b33b28"/>
+  <rect x="595" y="151" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="608.0" cy="164.0" r="4.5" fill="#b33b28"/>
+  <rect x="651" y="151" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="664.0" cy="164.0" r="4.5" fill="#b33b28"/>
+  <rect x="623" y="179" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="636.0" cy="192.0" r="4.5" fill="#b33b28"/>
+  <line x1="566" y1="94" x2="566" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="94" x2="706" y2="94" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="594" y1="94" x2="594" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="122" x2="706" y2="122" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="622" y1="94" x2="622" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="150" x2="706" y2="150" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="650" y1="94" x2="650" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="178" x2="706" y2="178" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="678" y1="94" x2="678" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="206" x2="706" y2="206" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="706" y1="94" x2="706" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="234" x2="706" y2="234" stroke="#1a130d" stroke-width="0.8"/>
+  <g transform="translate(636.0,164.0) rotate(0)">
+    <polygon points="0.0,-11.8 8.6,-6.2 11.1,11.8 -11.1,11.8 -8.6,-6.2" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="12.4" font-weight="700" fill="#b8291d">圭</text>
+    
+  </g>
+
+  <text x="636.0" y="249" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#b8291d">Promoted (+N)</text>
+  <rect x="18" y="266" width="346" height="196" rx="8" fill="#f2e6d0" stroke="#cbb48b" stroke-width="1.2"/>
+  <text x="32" y="288" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="14" font-weight="700" fill="#231a12">Lance → Prom. Lance (香→杏)</text>
+  <text x="350" y="288" text-anchor="end" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.5" fill="#5e4b38">Kyōsha → Narikyō</text>
+  <rect x="34" y="300" width="140" height="140" fill="url(#kaya)" stroke="#8b5d2a" stroke-width="1.5"/>
+  <rect x="91" y="329" width="26" height="26" fill="rgba(179,59,40,0.16)"/>
+  <rect x="91" y="301" width="26" height="26" fill="rgba(179,59,40,0.16)"/>
+  <line x1="104.0" y1="358.0" x2="104.0" y2="309.8" stroke="#b33b28" stroke-width="2.4" marker-end="url(#arr-red)"/>
+  <line x1="34" y1="300" x2="34" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="300" x2="174" y2="300" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="62" y1="300" x2="62" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="328" x2="174" y2="328" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="90" y1="300" x2="90" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="356" x2="174" y2="356" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="118" y1="300" x2="118" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="384" x2="174" y2="384" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="146" y1="300" x2="146" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="412" x2="174" y2="412" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="174" y1="300" x2="174" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="34" y1="440" x2="174" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <g transform="translate(104.0,370.0) rotate(0)">
+    <polygon points="0.0,-11.8 8.6,-6.2 11.1,11.8 -11.1,11.8 -8.6,-6.2" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="12.4" font-weight="700" fill="#1a130d">香</text>
+    
+  </g>
+
+  <text x="104.0" y="455" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#1a130d">Unpromoted (L)</text>
+  <text x="191" y="372" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="700" fill="#b33b28">→</text>
+  <rect x="208" y="300" width="140" height="140" fill="url(#kaya)" stroke="#8b5d2a" stroke-width="1.5"/>
+  <rect x="265" y="329" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="278.0" cy="342.0" r="4.5" fill="#b33b28"/>
+  <rect x="237" y="329" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="250.0" cy="342.0" r="4.5" fill="#b33b28"/>
+  <rect x="293" y="329" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="306.0" cy="342.0" r="4.5" fill="#b33b28"/>
+  <rect x="237" y="357" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="250.0" cy="370.0" r="4.5" fill="#b33b28"/>
+  <rect x="293" y="357" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="306.0" cy="370.0" r="4.5" fill="#b33b28"/>
+  <rect x="265" y="385" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="278.0" cy="398.0" r="4.5" fill="#b33b28"/>
+  <line x1="208" y1="300" x2="208" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="300" x2="348" y2="300" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="236" y1="300" x2="236" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="328" x2="348" y2="328" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="264" y1="300" x2="264" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="356" x2="348" y2="356" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="292" y1="300" x2="292" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="384" x2="348" y2="384" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="320" y1="300" x2="320" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="412" x2="348" y2="412" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="348" y1="300" x2="348" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="208" y1="440" x2="348" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <g transform="translate(278.0,370.0) rotate(0)">
+    <polygon points="0.0,-11.8 8.6,-6.2 11.1,11.8 -11.1,11.8 -8.6,-6.2" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="12.4" font-weight="700" fill="#b8291d">杏</text>
+    
+  </g>
+
+  <text x="278.0" y="455" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#b8291d">Promoted (+L)</text>
+  <rect x="376" y="266" width="346" height="196" rx="8" fill="#f2e6d0" stroke="#cbb48b" stroke-width="1.2"/>
+  <text x="390" y="288" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="14" font-weight="700" fill="#231a12">Pawn → Tokin (歩→と)</text>
+  <text x="708" y="288" text-anchor="end" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.5" fill="#5e4b38">Fuhyō → Tokin</text>
+  <rect x="392" y="300" width="140" height="140" fill="url(#kaya)" stroke="#8b5d2a" stroke-width="1.5"/>
+  <rect x="449" y="329" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="462.0" cy="342.0" r="4.5" fill="#b33b28"/>
+  <line x1="392" y1="300" x2="392" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="300" x2="532" y2="300" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="420" y1="300" x2="420" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="328" x2="532" y2="328" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="448" y1="300" x2="448" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="356" x2="532" y2="356" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="476" y1="300" x2="476" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="384" x2="532" y2="384" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="504" y1="300" x2="504" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="412" x2="532" y2="412" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="532" y1="300" x2="532" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="392" y1="440" x2="532" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <g transform="translate(462.0,370.0) rotate(0)">
+    <polygon points="0.0,-11.8 8.6,-6.2 11.1,11.8 -11.1,11.8 -8.6,-6.2" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="12.4" font-weight="700" fill="#1a130d">歩</text>
+    
+  </g>
+
+  <text x="462.0" y="455" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#1a130d">Unpromoted (P)</text>
+  <text x="549" y="372" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="700" fill="#b33b28">→</text>
+  <rect x="566" y="300" width="140" height="140" fill="url(#kaya)" stroke="#8b5d2a" stroke-width="1.5"/>
+  <rect x="623" y="329" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="636.0" cy="342.0" r="4.5" fill="#b33b28"/>
+  <rect x="595" y="329" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="608.0" cy="342.0" r="4.5" fill="#b33b28"/>
+  <rect x="651" y="329" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="664.0" cy="342.0" r="4.5" fill="#b33b28"/>
+  <rect x="595" y="357" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="608.0" cy="370.0" r="4.5" fill="#b33b28"/>
+  <rect x="651" y="357" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="664.0" cy="370.0" r="4.5" fill="#b33b28"/>
+  <rect x="623" y="385" width="26" height="26" fill="rgba(179,59,40,0.22)"/>
+  <circle cx="636.0" cy="398.0" r="4.5" fill="#b33b28"/>
+  <line x1="566" y1="300" x2="566" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="300" x2="706" y2="300" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="594" y1="300" x2="594" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="328" x2="706" y2="328" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="622" y1="300" x2="622" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="356" x2="706" y2="356" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="650" y1="300" x2="650" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="384" x2="706" y2="384" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="678" y1="300" x2="678" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="412" x2="706" y2="412" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="706" y1="300" x2="706" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <line x1="566" y1="440" x2="706" y2="440" stroke="#1a130d" stroke-width="0.8"/>
+  <g transform="translate(636.0,370.0) rotate(0)">
+    <polygon points="0.0,-11.8 8.6,-6.2 11.1,11.8 -11.1,11.8 -8.6,-6.2" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="12.4" font-weight="700" fill="#b8291d">と</text>
+    
+  </g>
+
+  <text x="636.0" y="455" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#b8291d">Promoted (+P)</text>
+</svg>

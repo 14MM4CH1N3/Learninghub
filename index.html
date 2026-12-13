@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-mac="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning Hub</title>
+<link rel="icon" id="ui-favicon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%23000000'/%3E%3Crect x='1' y='1' width='6' height='1' fill='%23ffffff'/%3E%3Crect x='1' y='3' width='6' height='1' fill='%23bdbdbd'/%3E%3Crect x='1' y='5' width='4' height='1' fill='%23808080'/%3E%3C/svg%3E">
+<meta name="description" content="Documentation and hands-on guides in one place, with your progress saved.">
+<script>
+(function(){var d=document.documentElement,p={};
+function rd(n){try{var s=JSON.parse(window[n].getItem('learnhub.v1')||'null');return(s&&s.prefs)||null}catch(e){return null}}
+p=rd('sessionStorage')||rd('localStorage')||p;
+if(p.mac==='on')d.setAttribute('data-mac','on');
+d.setAttribute('data-theme',p.theme==='light'?'light':'dark');
+var rm=false;try{rm=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+d.setAttribute('data-anim',p.anim==='on'||(p.anim!=='off'&&!rm)?'on':'off');
+d.setAttribute('data-skin',/^#\/[a-z0-9]/.test(location.hash)?'pending':'hub');
+setTimeout(function(){if(d.getAttribute('data-skin')==='pending')d.setAttribute('data-skin','hub')},2500);})();
+</script>
+<link rel="stylesheet" href="hub/hub.css">
+</head>
+<body>
+<a class="skip" href="#ui-main" data-skip>Skip to content</a>
+<div class="app">
+  <aside class="rail" id="ui-rail" aria-label="Menu">
+    <div class="rail-head" id="ui-rail-head"></div>
+    <div class="rail-tabs" id="ui-rail-tabs" role="tablist" aria-label="Switch between documentation and guide" hidden></div>
+    <nav class="rail-nav" id="ui-rail-nav" aria-label="Contents"></nav>
+    <div class="rail-foot">
+      <button type="button" class="switch" id="ui-sw-mac" aria-pressed="false"><span class="switch-label">macOS keys</span><span class="switch-state" aria-hidden="true"></span></button>
+      <button type="button" class="switch" id="ui-sw-theme" aria-pressed="false"><span class="switch-label">Dark mode</span><span class="switch-state" aria-hidden="true"></span></button>
+      <button type="button" class="switch" id="ui-sw-anim" aria-pressed="true" title="Toggle UI animations"><span class="switch-label">Animations</span><span class="switch-state" aria-hidden="true"></span></button>
+      <button type="button" class="find-btn" id="ui-prog-btn" aria-haspopup="dialog"><span>Progress</span><span class="find-sub">Save/Load/Reset</span></button>
+      <button type="button" class="find-btn" id="ui-mod-btn" aria-haspopup="dialog"><span>Module control</span><span class="find-sub">Folder/Reload</span></button>
+    </div>
+  </aside>
+  <div class="scrim" id="ui-scrim" hidden></div>
+  <div class="stage">
+    <header class="topbar">
+      <button type="button" class="bar-btn" id="ui-menu-btn" aria-controls="ui-rail" aria-expanded="false">Menu</button>
+      <a class="topbar-title" id="ui-topbar-title" href="#/">Learning Hub</a>
+      <button type="button" class="bar-btn" id="ui-find-2" aria-haspopup="dialog">Search</button>
+    </header>
+    <main id="ui-main" class="canvas" tabindex="-1">
+      <p class="loading">Loading…</p>
+      <noscript><p class="notice">This site needs JavaScript to show its pages and to save your progress. Enable JavaScript and reload.</p></noscript>
+    </main>
+  </div>
+</div>
+
+<div class="finder" id="ui-finder" hidden>
+  <div class="finder-box" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="finder-input">
+      <input id="ui-finder-q" type="search" autocomplete="off" spellcheck="false" placeholder="Search docs, keys, lessons and exercises" aria-label="Search" aria-controls="ui-finder-list">
+      <button type="button" id="ui-finder-close" class="bar-btn">Close</button>
+    </div>
+    <div class="finder-scope" id="ui-finder-scope" hidden></div>
+    <ul class="finder-list" id="ui-finder-list" role="listbox" aria-label="Results"></ul>
+    <p class="finder-hint" id="ui-finder-hint">Type two letters or more. Use the up and down keys to move and Enter to open.</p>
+  </div>
+</div>
+
+<div class="dlg-wrap" id="ui-dlg" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ui-dlg-title">
+    <div class="dlg-head"><h2 id="ui-dlg-title">Your progress</h2><button type="button" class="bar-btn" id="ui-dlg-close">Close</button></div>
+    <div class="dlg-body" id="ui-dlg-body"></div>
+  </div>
+</div>
+<div class="toasts" id="ui-toasts" role="status" aria-live="polite"></div>
+
+<script src="hub/modules.js"></script>
+<script src="hub/hub.js"></script>
+<script src="hub/zoom.js"></script>
+</body>
+</html>

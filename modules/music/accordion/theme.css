@@ -1,0 +1,365 @@
+/* The look of accordion, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="accordion"> is set. */
+/* ==========================================================================================
+   Accordion Module Theme — "Castelfidardo Pearloid Crimson, Pleated Bellows & Reed Brass"
+   - Completely original accordion-native visual world:
+     * Canvas backdrop with diagonal diamond-pleated bellows folds and subtle metallic
+       treble-grille lattice geometry (no checkerboard, no wood/guitar strings).
+     * Hero header framed like a Venetian pearloid treble box with brushed brass filigree
+       trim and a pleated bellows rib band along the right edge.
+     * Left sidebar with a repeating bellows-tape ribbed edge and mother-of-pearl indicators.
+     * Progress bars styled as expanding pleated bellows tracks filling crimson → brass gold.
+     * Exercise grid cells styled as round mother-of-pearl accordion buttons with brass bezels.
+     * Full Dark mode, Light mode (sunlit ivory parchment sidebar), Print, & Reduced Motion.
+   ========================================================================================== */
+
+html[data-skin="accordion"] {
+  color-scheme: dark;
+  --display: "Georgia", "Palatino Linotype", "Book Antiqua", "Plex Serif", serif;
+  --serif: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --mono: "Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+
+  /* Dark Mode: Concert Velvet-Obsidian, Pearloid Crimson & Antique Reed Brass */
+  --check-a: #120f15;
+  --check-b: #120f15;
+  --sheet: #1b1720;
+  --band: #251f2b;
+  --ink: #faf5ee;
+  --ink-2: #d8ccd2;
+  --ink-3: #a696a0;
+  --line: #3e3345;
+  --line-2: #624e6b;
+  --link: #f0be6e;
+  --focus: #f4c97a;
+  --key-bg: #2c2433;
+  --key-edge: #9b7a52;
+  --mark: #703516;
+  --frame: #c8944a;
+
+  --rail: #100d13;
+  --rail-2: #211a26;
+  --rail-ink: #faf5ee;
+  --rail-ink-2: #c9bac4;
+  --rail-line: #44344c;
+
+  --mat-a: #241e29;
+  --mat-b: #2e2636;
+  --icon-bg: transparent;
+  --ok: #5cd69a;
+  --hue: #c4364d;
+
+  --acc-crimson: #d63b55;
+  --acc-crimson-deep: #8c1a2e;
+  --acc-brass: #e8bc6b;
+  --acc-pearl: #edf1f5;
+  --acc-shadow: 0 18px 42px rgba(0, 0, 0, 0.56);
+  --acc-shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.32);
+  --acc-btn-idle: #2f2736;
+  --tick: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3.2 8.4l3.1 3.2L13 4.8' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+}
+
+html[data-skin="accordion"][data-theme="light"] {
+  color-scheme: light;
+  /* Light Mode: Sunlit Castelfidardo Ivory, Venetian Crimson Lacquer & Aged Brass */
+  --check-a: #f5efe5;
+  --check-b: #f5efe5;
+  --sheet: #fffdf9;
+  --band: #f6efe4;
+  --ink: #1e161c;
+  --ink-2: #54424c;
+  --ink-3: #7d6673;
+  --line: #dfd2c0;
+  --line-2: #bfa98e;
+  --link: #9c1f35;
+  --focus: #a8263b;
+  --key-bg: #f4eadb;
+  --key-edge: #b49263;
+  --mark: #ffe27a;
+  --frame: #9e6b24;
+
+  /* Light ivory-parchment sidebar (high contrast for light mode) */
+  --rail: #efe6d7;
+  --rail-2: #e3d5be;
+  --rail-ink: #1d151a;
+  --rail-ink-2: #56424c;
+  --rail-line: #c7b195;
+
+  --mat-a: #faf4ea;
+  --mat-b: #efe5d5;
+  --icon-bg: transparent;
+  --ok: #1b7849;
+  --hue: #a8263b;
+
+  --acc-crimson: #a8263b;
+  --acc-crimson-deep: #7a1728;
+  --acc-brass: #b57b1c;
+  --acc-pearl: #ffffff;
+  --acc-shadow: 0 14px 34px rgba(64, 34, 42, 0.14);
+  --acc-shadow-sm: 0 3px 10px rgba(64, 34, 42, 0.09);
+  --acc-btn-idle: #eae0cf;
+}
+
+@media print {
+  html[data-skin="accordion"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f5f3ef;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #888888;
+    --link: #000000;
+    --frame: #333333;
+    --rail: #ffffff;
+    --rail-2: #eeeeee;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #999999;
+    --acc-shadow: none;
+    --acc-shadow-sm: none;
+  }
+  :where(html[data-skin="accordion"]) .canvas {
+    background: #ffffff;
+  }
+}
+
+/* Gentle Bellows Breath Keyframe (strictly disabled when animations are off) */
+@keyframes acc-bellows-breathe {
+  0%, 100% {
+    box-shadow: 0 4px 14px rgba(168, 38, 59, 0.28), 0 0 0 0 rgba(232, 188, 107, 0.30);
+  }
+  50% {
+    box-shadow: 0 6px 20px rgba(168, 38, 59, 0.42), 0 0 0 7px rgba(232, 188, 107, 0);
+  }
+}
+
+/* Canvas Backdrop: Subtle Pleated Bellows Diamond Lattice + Grille Filigree */
+:where(html[data-skin="accordion"]) .canvas {
+  background-color: var(--check-a);
+  background-image:
+    radial-gradient(ellipse at 86% 12%, rgba(214, 59, 85, 0.14), transparent 52%),
+    radial-gradient(ellipse at 12% 88%, rgba(232, 188, 107, 0.10), transparent 48%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'><g fill='none' stroke='%23e8bc6b' stroke-opacity='0.065' stroke-width='1'><path d='M0 24 L24 0 L48 24 L24 48 Z'/><path d='M48 24 L72 0 L96 24 L72 48 Z'/><path d='M0 72 L24 48 L48 72 L24 96 Z'/><path d='M48 72 L72 48 L96 72 L72 96 Z'/><circle cx='48' cy='48' r='4' fill='%23d63b55' fill-opacity='0.08' stroke='none'/></g></svg>");
+  background-size: auto, auto, 96px 96px;
+}
+
+html[data-skin="accordion"][data-theme="light"] .canvas {
+  background-image:
+    radial-gradient(ellipse at 86% 10%, rgba(168, 38, 59, 0.08), transparent 52%),
+    radial-gradient(ellipse at 14% 90%, rgba(181, 123, 28, 0.08), transparent 48%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'><g fill='none' stroke='%239c1f35' stroke-opacity='0.075' stroke-width='1'><path d='M0 24 L24 0 L48 24 L24 48 Z'/><path d='M48 24 L72 0 L96 24 L72 48 Z'/><path d='M0 72 L24 48 L48 72 L24 96 Z'/><path d='M48 72 L72 48 L96 72 L72 96 Z'/><circle cx='48' cy='48' r='3.5' fill='%23b57b1c' fill-opacity='0.12' stroke='none'/></g></svg>");
+}
+
+/* Left Contents Sidebar: Pleated Bellows-Tape Edge & Mother-of-Pearl Accent */
+:where(html[data-skin="accordion"]) .rail {
+  border-right: 3px solid var(--rail-line);
+  background-image: linear-gradient(
+    to right,
+    transparent calc(100% - 7px),
+    rgba(232, 188, 107, 0.22) calc(100% - 7px),
+    rgba(232, 188, 107, 0.22) calc(100% - 5px),
+    rgba(214, 59, 85, 0.30) calc(100% - 5px),
+    rgba(214, 59, 85, 0.30) 100%
+  );
+}
+
+:where(html[data-skin="accordion"]) .rail a.here, :where(html[data-skin="accordion"]) .rail .nav-a.here {
+  border-radius: 8px;
+  border-left: 3px solid var(--acc-crimson);
+  background: linear-gradient(90deg, rgba(214, 59, 85, 0.18), transparent);
+}
+
+html[data-skin="accordion"][data-theme="light"] .rail a.here, html[data-skin="accordion"][data-theme="light"] .rail .nav-a.here {
+  background: linear-gradient(90deg, rgba(168, 38, 59, 0.14), rgba(181, 123, 28, 0.06));
+}
+
+/* Main Content Sheet: Castelfidardo Lacquer Trim & Soft Shadow */
+:where(html[data-skin="accordion"]) .sheet {
+  border: 1.5px solid var(--line-2);
+  border-radius: 14px;
+  box-shadow: var(--acc-shadow);
+  overflow: hidden;
+}
+
+/* Module Hero Banner: Venetian Crimson Grille & Pleated Bellows Band */
+:where(html[data-skin="accordion"]) .module-hero {
+  position: relative;
+  border: 1.5px solid var(--line-2);
+  border-radius: 14px;
+  padding: 24px 26px;
+  background:
+    linear-gradient(125deg, rgba(168, 38, 59, 0.22) 0%, rgba(27, 23, 32, 0.92) 55%, rgba(44, 34, 52, 0.95) 100%),
+    repeating-linear-gradient(90deg, rgba(232, 188, 107, 0.08) 0 8px, transparent 8px 16px);
+  box-shadow: var(--acc-shadow-sm);
+  overflow: hidden;
+}
+
+html[data-skin="accordion"][data-theme="light"] .module-hero {
+  background:
+    linear-gradient(125deg, rgba(168, 38, 59, 0.11) 0%, #fffdf9 56%, rgba(246, 239, 228, 0.96) 100%),
+    repeating-linear-gradient(90deg, rgba(181, 123, 28, 0.07) 0 8px, transparent 8px 16px);
+}
+
+:where(html[data-skin="accordion"]) .module-hero .emblem {
+  border-radius: 18px;
+  border: 2px solid var(--acc-brass);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.34);
+  background: transparent;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Typography Polish */
+:where(html[data-skin="accordion"]) .sheet h1, :where(html[data-skin="accordion"]) .sheet h2, :where(html[data-skin="accordion"]) .module-hero h1 {
+  font-family: var(--display);
+  letter-spacing: -0.01em;
+}
+
+:where(html[data-skin="accordion"]) .sheet h2 {
+  border-bottom: 1.5px solid var(--line);
+  padding-bottom: 6px;
+}
+
+/* Expanding Pleated-Bellows Progress Bars */
+:where(html[data-skin="accordion"]) .bar {
+  height: 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.06) 0 6px,
+      rgba(0, 0, 0, 0.12) 6px 12px
+    ),
+    var(--band);
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+:where(html[data-skin="accordion"]) .bar::after {
+  display: none;
+}
+
+:where(html[data-skin="accordion"]) .bar > i {
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--acc-crimson-deep) 0%, var(--acc-crimson) 62%, var(--acc-brass) 100%);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.14) 0 2px,
+      transparent 2px 10px
+    ),
+    linear-gradient(90deg, var(--acc-crimson-deep) 0%, var(--acc-crimson) 62%, var(--acc-brass) 100%);
+}
+
+/* Exercise Grid Cells: Round Mother-of-Pearl Accordion Buttons */
+:where(html[data-skin="accordion"]) .cell {
+  border-radius: 50%;
+  border: 1.5px solid var(--line-2);
+  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.24), var(--acc-btn-idle) 72%);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+:where(html[data-skin="accordion"]) .cell:hover {
+  transform: scale(1.16);
+  border-color: var(--acc-brass);
+  box-shadow: 0 0 0 3px rgba(232, 188, 107, 0.28);
+}
+
+:where(html[data-skin="accordion"]) .cell.done {
+  border-color: var(--acc-brass);
+  background: radial-gradient(circle at 32% 28%, #f7d996 0%, var(--acc-crimson) 65%, var(--acc-crimson-deep) 100%);
+  box-shadow: 0 2px 8px rgba(168, 38, 59, 0.42);
+}
+
+html[data-skin="accordion"][data-anim="off"] .cell, html[data-skin="accordion"][data-anim="off"] .btn, html[data-skin="accordion"][data-anim="off"] .card {
+  transition: none !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+/* Buttons, Panels, Cards, Lesson Rows & Exercises */
+:where(html[data-skin="accordion"]) .btn, :where(html[data-skin="accordion"]) .done-btn {
+  border-radius: 10px;
+  border: 1.5px solid var(--line-2);
+  box-shadow: var(--acc-shadow-sm);
+}
+
+:where(html[data-skin="accordion"]) .btn.primary {
+  background: linear-gradient(135deg, var(--acc-crimson), var(--acc-crimson-deep));
+  border-color: var(--acc-brass);
+  color: #ffffff;
+  animation: acc-bellows-breathe 4.5s ease-in-out infinite;
+}
+
+html[data-skin="accordion"][data-anim="off"] .btn.primary {
+  animation: none !important;
+}
+
+:where(html[data-skin="accordion"]) .panel, :where(html[data-skin="accordion"]) .card, :where(html[data-skin="accordion"]) .lesson-row {
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  box-shadow: var(--acc-shadow-sm);
+}
+
+:where(html[data-skin="accordion"]) .item, :where(html[data-skin="accordion"]) .ex {
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  border-left: 4px solid var(--acc-crimson);
+  padding: 18px 20px;
+  background: var(--sheet);
+  box-shadow: var(--acc-shadow-sm);
+}
+
+:where(html[data-skin="accordion"]) .startfrom {
+  border-radius: 8px;
+  border-left: 3.5px solid var(--acc-brass);
+  background: var(--band);
+  padding: 10px 14px;
+}
+
+:where(html[data-skin="accordion"]) .check {
+  border-radius: 8px;
+  border-left: 3.5px solid var(--ok);
+  background: var(--band);
+  padding: 10px 14px;
+}
+
+:where(html[data-skin="accordion"]) .chip {
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+}
+
+/* Docs Layout Safeguards (Responsive Tables, Figures & Zoomable SVGs) */
+:where(html[data-skin="accordion"]) .table-wrap {
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+:where(html[data-skin="accordion"]) .table-wrap th {
+  white-space: normal;
+  background: var(--band);
+}
+
+:where(html[data-skin="accordion"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="accordion"]) figure, :where(html[data-skin="accordion"]) figure.shot {
+  max-width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--mat-a);
+  padding: 10px;
+}
+
+:where(html[data-skin="accordion"]) .sheet img, :where(html[data-skin="accordion"]) .guide-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+

@@ -1,0 +1,730 @@
+/* The look of resonator-guitar, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="resonator-guitar"> is set. */
+/* ------------------------------------------------------------------------------------------
+   Resonator Guitar Module Theme — "Acoustic Resonance, Music & Guitar"
+   - Musical & guitar-driven identity:
+     * Background canvas with subtle 5-line musical staves, vibrating guitar strings,
+       concentric resonating cone soundwaves, and floating eighth/beamed notes.
+     * Hero banner styled like a live resonator guitar soundboard with 6 horizontal strings
+       and a gleaming concentric resonator cone emitting gentle soundwaves.
+     * Left sidebar with subtle 6-string guitar neck lines along its right edge.
+     * Progress bars modeled after a fretted guitar neck with nickel fret wires, pearloid
+       inlay dots, and a brass-to-turquoise slide fill.
+     * Guitar-pick exercise cells with concentric acoustic ripple rings on hover.
+     * Clean, properly padded exercise cards and callouts with zero clipped border seams.
+     * Full Dark mode, Light mode (bright sheet-music/maple sidebar), and Print support.
+   ------------------------------------------------------------------------------------------ */
+
+html[data-skin="resonator-guitar"] {
+  color-scheme: dark;
+  --display: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --heading: "Rockwell", "Arvo", "Plex Serif", Georgia, serif;
+  --serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: "Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+
+  /* Dark mode: Warm Acoustic Stage, Sunburst Amber, Chrome & Harmonic Turquoise */
+  --check-a: #161116;
+  --check-b: #161116;
+  --sheet: #1f171b;
+  --band: #2a2025;
+  --ink: #fdf6ec;
+  --ink-2: #decab6;
+  --ink-3: #b09886;
+  --line: #47363e;
+  --line-2: #6d525c;
+  --link: #4ce0cf;
+  --focus: #ffb648;
+  --key-bg: #33262c;
+  --key-edge: #9a7462;
+  --mark: #7d4c0e;
+  --frame: #c8874b;
+
+  --rail: #120d11;
+  --rail-2: #241b20;
+  --rail-ink: #fdf6ec;
+  --rail-ink-2: #d4bea8;
+  --rail-line: #4f3a41;
+
+  --mat-a: #261d22;
+  --mat-b: #32262c;
+  --icon-bg: transparent;
+  --ok: #5be09d;
+  --hue: #d96b1f;
+
+  --reso-gold: #ffb84d;
+  --reso-turq: #4ce0cf;
+  --reso-chrome: #d4e0ec;
+  --reso-rose: #f26457;
+  --reso-shadow: 0 18px 44px rgba(0, 0, 0, 0.58);
+  --reso-shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.34);
+  --reso-pick-idle: #35272d;
+  --tick: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3.2 8.4l3.1 3.2L13 4.8' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+}
+
+html[data-skin="resonator-guitar"][data-theme="light"] {
+  color-scheme: light;
+  /* Light mode: Vintage Sheet-Music Cream, Honey Maple & Brushed Chrome */
+  --check-a: #f8eed9;
+  --check-b: #f8eed9;
+  --sheet: #fffdf8;
+  --band: #f7eedb;
+  --ink: #221611;
+  --ink-2: #594134;
+  --ink-3: #7f6252;
+  --line: #e2cfa9;
+  --line-2: #c2a06f;
+  --link: #0e7c71;
+  --focus: #c95e1a;
+  --key-bg: #f5e6c8;
+  --key-edge: #b08249;
+  --mark: #ffe066;
+  --frame: #a4642b;
+
+  /* Light maple-neck & sheet-music sidebar */
+  --rail: #f3e4c4;
+  --rail-2: #e7d1a2;
+  --rail-ink: #1f130d;
+  --rail-ink-2: #573e2c;
+  --rail-line: #c49f69;
+
+  --mat-a: #fbf5e7;
+  --mat-b: #f0e3c7;
+  --icon-bg: transparent;
+  --ok: #197a49;
+  --hue: #c95e1a;
+
+  --reso-gold: #d97a16;
+  --reso-turq: #0e8c7f;
+  --reso-chrome: #6e7c8a;
+  --reso-rose: #c93b2c;
+  --reso-shadow: 0 14px 36px rgba(92, 48, 16, 0.16);
+  --reso-shadow-sm: 0 3px 12px rgba(92, 48, 16, 0.10);
+  --reso-pick-idle: #eddab5;
+}
+
+@media print {
+  html[data-skin="resonator-guitar"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f5f2ec;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #888888;
+    --link: #000000;
+    --frame: #333333;
+    --rail: #ffffff;
+    --rail-2: #eeeeee;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #999999;
+    --reso-shadow: none;
+    --reso-shadow-sm: none;
+  }
+  :where(html[data-skin="resonator-guitar"]) .canvas {
+    background: #ffffff;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------
+   Gentle Acoustic Resonance Keyframes (honors html[data-anim="off"])
+   ------------------------------------------------------------------------------------------ */
+@keyframes reso-wave-pulse {
+  0%, 100% {
+    box-shadow: 0 4px 16px rgba(217, 107, 31, 0.30), 0 0 0 0 rgba(76, 224, 207, 0.28);
+  }
+  50% {
+    box-shadow: 0 6px 22px rgba(217, 107, 31, 0.44), 0 0 0 9px rgba(76, 224, 207, 0);
+  }
+}
+
+@keyframes reso-strum {
+  0%   { transform: rotate(0deg) scale(1); }
+  20%  { transform: rotate(-6deg) scale(1.07); }
+  45%  { transform: rotate(5deg) scale(1.06); }
+  70%  { transform: rotate(-3deg) scale(1.04); }
+  100% { transform: rotate(0deg) scale(1.03); }
+}
+
+/* ------------------------------------------------------------------------------------------
+   Musical Canvas Backdrop: Staves, Vibrating Soundwaves, Resonator Cones & Music Notes
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="resonator-guitar"]) .canvas {
+  background-color: var(--check-a);
+  background-image:
+    radial-gradient(ellipse at 50% 12%, rgba(217, 107, 31, 0.16) 0%, transparent 56%),
+    radial-gradient(ellipse at 86% 78%, rgba(76, 224, 207, 0.10) 0%, transparent 48%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='180' viewBox='0 0 220 180'><g fill='none'><path d='M0 30 Q55 24 110 30 T220 30 M0 37 Q55 31 110 37 T220 37 M0 44 Q55 38 110 44 T220 44 M0 51 Q55 45 110 51 T220 51 M0 58 Q55 52 110 58 T220 58' stroke='%23ffb84d' stroke-opacity='0.10' stroke-width='0.9'/><circle cx='58' cy='124' r='16' stroke='%234ce0cf' stroke-opacity='0.14' stroke-width='1.1'/><circle cx='58' cy='124' r='26' stroke='%23ffb84d' stroke-opacity='0.11' stroke-width='1' stroke-dasharray='4 4'/><circle cx='58' cy='124' r='36' stroke='%234ce0cf' stroke-opacity='0.07' stroke-width='0.9'/><circle cx='58' cy='124' r='5' fill='%23ffb84d' fill-opacity='0.14'/><g fill='%23ffb84d' fill-opacity='0.17'><ellipse cx='146' cy='46' rx='4.8' ry='3.4' transform='rotate(-20 146 46)'/><rect x='149.8' y='24' width='1.7' height='21'/><path d='M150 24 Q159 27 157 35 Q154 30 150 29 Z'/></g><g fill='%234ce0cf' fill-opacity='0.16'><ellipse cx='178' cy='132' rx='4.4' ry='3.1' transform='rotate(-20 178 132)'/><ellipse cx='194' cy='126' rx='4.4' ry='3.1' transform='rotate(-20 194 126)'/><rect x='181.5' y='108' width='1.6' height='23'/><rect x='197.5' y='102' width='1.6' height='23'/><polygon points='181.5,108 199.1,102 199.1,106.5 181.5,112.5'/></g><path d='M22 162 Q60 150 98 162 T174 162 T220 162' stroke='%23f26457' stroke-opacity='0.13' stroke-width='1.1'/></g></svg>");
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-size: 100% 100%, 100% 100%, 220px 180px;
+}
+
+html[data-skin="resonator-guitar"][data-theme="light"] .canvas {
+  background-image:
+    radial-gradient(ellipse at 50% 10%, rgba(255, 188, 72, 0.28) 0%, transparent 56%),
+    radial-gradient(ellipse at 86% 78%, rgba(14, 140, 127, 0.12) 0%, transparent 50%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='180' viewBox='0 0 220 180'><g fill='none'><path d='M0 30 Q55 24 110 30 T220 30 M0 37 Q55 31 110 37 T220 37 M0 44 Q55 38 110 44 T220 44 M0 51 Q55 45 110 51 T220 51 M0 58 Q55 52 110 58 T220 58' stroke='%23a4642b' stroke-opacity='0.13' stroke-width='0.9'/><circle cx='58' cy='124' r='16' stroke='%230e8c7f' stroke-opacity='0.18' stroke-width='1.1'/><circle cx='58' cy='124' r='26' stroke='%23c95e1a' stroke-opacity='0.15' stroke-width='1' stroke-dasharray='4 4'/><circle cx='58' cy='124' r='36' stroke='%230e8c7f' stroke-opacity='0.10' stroke-width='0.9'/><circle cx='58' cy='124' r='5' fill='%23c95e1a' fill-opacity='0.17'/><g fill='%23c95e1a' fill-opacity='0.20'><ellipse cx='146' cy='46' rx='4.8' ry='3.4' transform='rotate(-20 146 46)'/><rect x='149.8' y='24' width='1.7' height='21'/><path d='M150 24 Q159 27 157 35 Q154 30 150 29 Z'/></g><g fill='%230e8c7f' fill-opacity='0.20'><ellipse cx='178' cy='132' rx='4.4' ry='3.1' transform='rotate(-20 178 132)'/><ellipse cx='194' cy='126' rx='4.4' ry='3.1' transform='rotate(-20 194 126)'/><rect x='181.5' y='108' width='1.6' height='23'/><rect x='197.5' y='102' width='1.6' height='23'/><polygon points='181.5,108 199.1,102 199.1,106.5 181.5,112.5'/></g><path d='M22 162 Q60 150 98 162 T174 162 T220 162' stroke='%23c93b2c' stroke-opacity='0.14' stroke-width='1.1'/></g></svg>");
+}
+
+/* ------------------------------------------------------------------------------------------
+   Guitar-Neck Sidebar (6 vertical strings running subtly along the right edge)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="resonator-guitar"]) .rail {
+  border-right: 2px solid var(--rail-line);
+  background-image:
+    linear-gradient(
+      90deg,
+      transparent calc(100% - 26px),
+      color-mix(in srgb, var(--reso-gold) 16%, transparent) calc(100% - 26px),
+      transparent calc(100% - 24px),
+      color-mix(in srgb, var(--reso-gold) 15%, transparent) calc(100% - 21px),
+      transparent calc(100% - 19px),
+      color-mix(in srgb, var(--reso-gold) 14%, transparent) calc(100% - 16px),
+      transparent calc(100% - 14px),
+      color-mix(in srgb, var(--reso-turq) 15%, transparent) calc(100% - 11px),
+      transparent calc(100% - 9px),
+      color-mix(in srgb, var(--reso-turq) 14%, transparent) calc(100% - 6px),
+      transparent calc(100% - 4px)
+    ),
+    linear-gradient(180deg, rgba(255, 184, 77, 0.07) 0%, transparent 32%, rgba(76, 224, 207, 0.06) 100%);
+}
+
+:where(html[data-skin="resonator-guitar"]) .rail-foot {
+  border-top: 2px solid var(--rail-line);
+}
+
+:where(html[data-skin="resonator-guitar"]) .rail-tabs {
+  border: 2px solid var(--rail-line);
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.16);
+}
+
+:where(html[data-skin="resonator-guitar"]) .rail-tabs button + button {
+  border-left: 1.5px solid var(--rail-line);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Hero Card & Sheets: Vintage Guitar Binding + Resonator Soundboard Top
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="resonator-guitar"]) .hero, :where(html[data-skin="resonator-guitar"]) .sheet {
+  border: 2px solid var(--frame);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 0 0 3px var(--sheet),
+    inset 0 0 0 4.5px color-mix(in srgb, var(--reso-gold) 30%, transparent),
+    var(--reso-shadow);
+}
+
+:where(html[data-skin="resonator-guitar"]) .hero {
+  background-color: var(--sheet);
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='680' height='260' viewBox='0 0 680 260'><g fill='none'><g stroke='%23ffb84d' stroke-opacity='0.14'><line x1='0' y1='42' x2='680' y2='42' stroke-width='1.5'/><line x1='0' y1='52' x2='680' y2='52' stroke-width='1.35'/><line x1='0' y1='62' x2='680' y2='62' stroke-width='1.2'/><line x1='0' y1='72' x2='680' y2='72' stroke-width='1.05'/><line x1='0' y1='82' x2='680' y2='82' stroke-width='0.9'/><line x1='0' y1='92' x2='680' y2='92' stroke-width='0.75'/></g><circle cx='575' cy='130' r='112' stroke='%234ce0cf' stroke-opacity='0.14' stroke-width='1.4' stroke-dasharray='6 6'/><circle cx='575' cy='130' r='84' stroke='%23ffb84d' stroke-opacity='0.20' stroke-width='1.8'/><circle cx='575' cy='130' r='62' stroke='%23d4e0ec' stroke-opacity='0.16' stroke-width='1.2'/><circle cx='575' cy='130' r='40' stroke='%23ffb84d' stroke-opacity='0.22' stroke-width='1.4'/><circle cx='575' cy='130' r='20' stroke='%234ce0cf' stroke-opacity='0.24' stroke-width='1.2'/><path d='M430 130 Q456 102 482 130 T534 130' stroke='%234ce0cf' stroke-opacity='0.16' stroke-width='1.5'/></g></svg>"),
+    radial-gradient(circle at 86% 46%, color-mix(in srgb, var(--reso-turq) 15%, transparent) 0%, transparent 48%),
+    radial-gradient(circle at 12% 85%, color-mix(in srgb, var(--reso-gold) 14%, transparent) 0%, transparent 48%);
+  background-repeat: no-repeat;
+  background-position: right center, center, center;
+  background-size: auto 100%, 100% 100%, 100% 100%;
+}
+
+html[data-skin="resonator-guitar"][data-theme="light"] .hero {
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='680' height='260' viewBox='0 0 680 260'><g fill='none'><g stroke='%23c95e1a' stroke-opacity='0.14'><line x1='0' y1='42' x2='680' y2='42' stroke-width='1.5'/><line x1='0' y1='52' x2='680' y2='52' stroke-width='1.35'/><line x1='0' y1='62' x2='680' y2='62' stroke-width='1.2'/><line x1='0' y1='72' x2='680' y2='72' stroke-width='1.05'/><line x1='0' y1='82' x2='680' y2='82' stroke-width='0.9'/><line x1='0' y1='92' x2='680' y2='92' stroke-width='0.75'/></g><circle cx='575' cy='130' r='112' stroke='%230e8c7f' stroke-opacity='0.16' stroke-width='1.4' stroke-dasharray='6 6'/><circle cx='575' cy='130' r='84' stroke='%23c95e1a' stroke-opacity='0.22' stroke-width='1.8'/><circle cx='575' cy='130' r='62' stroke='%236e7c8a' stroke-opacity='0.18' stroke-width='1.2'/><circle cx='575' cy='130' r='40' stroke='%23c95e1a' stroke-opacity='0.24' stroke-width='1.4'/><circle cx='575' cy='130' r='20' stroke='%230e8c7f' stroke-opacity='0.25' stroke-width='1.2'/><path d='M430 130 Q456 102 482 130 T534 130' stroke='%230e8c7f' stroke-opacity='0.18' stroke-width='1.5'/></g></svg>"),
+    radial-gradient(circle at 86% 46%, color-mix(in srgb, var(--reso-turq) 15%, transparent) 0%, transparent 48%),
+    radial-gradient(circle at 12% 85%, color-mix(in srgb, var(--reso-gold) 18%, transparent) 0%, transparent 50%);
+}
+
+/* Sheet header with subtle 5-line musical staff & soundwave accent */
+:where(html[data-skin="resonator-guitar"]) .sheet-head {
+  border-top: 6px solid var(--hue);
+  border-bottom: 1.5px solid var(--line);
+  border-radius: 12px 12px 0 0;
+  background-color: var(--sheet);
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='120' viewBox='0 0 360 120'><g fill='none'><path d='M20 34 Q100 22 180 34 T360 34 M20 43 Q100 31 180 43 T360 43 M20 52 Q100 40 180 52 T360 52 M20 61 Q100 49 180 61 T360 61 M20 70 Q100 58 180 70 T360 70' stroke='%23ffb84d' stroke-opacity='0.16' stroke-width='1'/><circle cx='298' cy='52' r='30' stroke='%234ce0cf' stroke-opacity='0.18' stroke-width='1.2' stroke-dasharray='4 4'/><circle cx='298' cy='52' r='17' stroke='%23ffb84d' stroke-opacity='0.22' stroke-width='1.2'/><g fill='%234ce0cf' fill-opacity='0.26'><ellipse cx='248' cy='60' rx='5' ry='3.5' transform='rotate(-20 248 60)'/><rect x='251.8' y='35' width='1.8' height='24'/><path d='M252 35 Q262 39 260 47 Q256 42 252 40 Z'/></g></g></svg>"),
+    linear-gradient(135deg, color-mix(in srgb, var(--hue) 15%, var(--sheet)) 0%, var(--sheet) 60%, color-mix(in srgb, var(--reso-turq) 9%, var(--sheet)) 100%);
+  background-repeat: no-repeat;
+  background-position: right center, center;
+  background-size: 360px 100%, 100% 100%;
+}
+
+/* Expressive vintage slab-serif strictly for major headings; clean sans for labels/UI */
+:where(html[data-skin="resonator-guitar"]) .sheet-head h1, :where(html[data-skin="resonator-guitar"]) .hero-title, :where(html[data-skin="resonator-guitar"]) .section-title, :where(html[data-skin="resonator-guitar"]) .sheet h2, :where(html[data-skin="resonator-guitar"]) .item-title, :where(html[data-skin="resonator-guitar"]) .sub-title {
+  font-family: var(--heading);
+  letter-spacing: -0.01em;
+}
+
+:where(html[data-skin="resonator-guitar"]) .sheet h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Musical note ornament & acoustic wave rule under H2 headings */
+:where(html[data-skin="resonator-guitar"]) .sheet h2 {
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid transparent;
+  background-image: linear-gradient(90deg, var(--hue) 0%, var(--reso-turq) 42%, color-mix(in srgb, var(--line) 55%, transparent) 100%);
+  background-repeat: no-repeat;
+  background-position: bottom left;
+  background-size: 100% 2px;
+}
+
+:where(html[data-skin="resonator-guitar"]) .sheet h2::before {
+  content: "♫ ";
+  color: var(--reso-gold);
+  font-weight: 400;
+  margin-right: 0.15em;
+  opacity: 0.88;
+}
+
+/* Emblem: pure floating circle (no squircle, no base square shadow) */
+:where(html[data-skin="resonator-guitar"]) .emblem, :where(html[data-skin="resonator-guitar"]) .emblem.has-img, :where(html[data-skin="resonator-guitar"]) .module-hero .emblem, :where(html[data-skin="resonator-guitar"]) .module-hero .emblem.has-img, :where(html[data-skin="resonator-guitar"]) .rail-module .emblem, :where(html[data-skin="resonator-guitar"]) .rail-module .emblem.has-img {
+  box-shadow: none;
+  border: 0;
+  background: transparent;
+  border-radius: 50%;
+}
+
+:where(html[data-skin="resonator-guitar"]) .rail-module .emblem img, :where(html[data-skin="resonator-guitar"]) .emblem.has-img img, :where(html[data-skin="resonator-guitar"]) .module-hero .emblem img {
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(217, 107, 31, 0.34);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+:where(html[data-skin="resonator-guitar"]) .module-hero .emblem.has-img img, :where(html[data-skin="resonator-guitar"]) .hero .emblem.has-img img {
+  animation: reso-wave-pulse 3.6s ease-in-out infinite;
+}
+
+:where(html[data-skin="resonator-guitar"]) .emblem.has-img:hover img {
+  animation: reso-strum 0.55s ease-in-out;
+  box-shadow: 0 6px 24px rgba(76, 224, 207, 0.45), 0 0 0 6px rgba(255, 184, 77, 0.22);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Overview Map: Guitar-Pick Cells with Resonating Acoustic Ripple Ring
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="resonator-guitar"]) .cells {
+  gap: 7px;
+  align-items: center;
+}
+
+:where(html[data-skin="resonator-guitar"]) .cell {
+  width: 18px;
+  height: 20px;
+  border-radius: 50% 50% 50% 50% / 35% 35% 68% 68%;
+  border: 2px solid var(--c, var(--line-2));
+  background: var(--reso-pick-idle);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+:where(html[data-skin="resonator-guitar"]) .cell.is-done {
+  background: linear-gradient(155deg, color-mix(in srgb, var(--c, var(--accent)) 80%, #fff4c8), var(--c, var(--accent)));
+  border-color: var(--c, var(--accent));
+  box-shadow: 0 2px 7px color-mix(in srgb, var(--c, var(--accent)) 45%, transparent);
+}
+
+:where(html[data-skin="resonator-guitar"]) a.cell:hover {
+  outline: none;
+  transform: translateY(-3px) rotate(-10deg) scale(1.24);
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--c, var(--reso-gold)) 42%, transparent),
+    0 0 0 6px color-mix(in srgb, var(--reso-turq) 22%, transparent);
+}
+
+:where(html[data-skin="resonator-guitar"]) .map-label b {
+  border-radius: 50% 50% 50% 50% / 36% 36% 66% 66%;
+  padding: 4px 8px 5px;
+}
+
+:where(html[data-skin="resonator-guitar"]) .map-key .cell {
+  width: 14px;
+  height: 16px;
+  vertical-align: -3px;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Fretted Guitar-Neck Progress Bars with Nickel Frets, Inlay Dots & Brass Slide Fill
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="resonator-guitar"]) .bar {
+  height: 15px;
+  border: 2px solid var(--frame);
+  border-radius: 999px;
+  background-color: var(--band);
+  background-image:
+    radial-gradient(circle, color-mix(in srgb, var(--reso-chrome) 42%, transparent) 1.7px, transparent 2px),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 22px,
+      color-mix(in srgb, var(--line-2) 72%, transparent) 22px,
+      color-mix(in srgb, var(--line-2) 72%, transparent) 24px
+    );
+  background-size: 72px 100%, 100% 100%;
+  background-position: 11px center, left center;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+}
+
+:where(html[data-skin="resonator-guitar"]) .bar.thin {
+  height: 9px;
+  border-width: 1.5px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 16px,
+    color-mix(in srgb, var(--line-2) 65%, transparent) 16px,
+    color-mix(in srgb, var(--line-2) 65%, transparent) 18px
+  );
+}
+
+:where(html[data-skin="resonator-guitar"]) .bar.tall {
+  height: 22px;
+}
+
+:where(html[data-skin="resonator-guitar"]) .bar > i {
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--bar, var(--accent)) 0%,
+    color-mix(in srgb, var(--bar, var(--accent)) 55%, var(--reso-gold)) 62%,
+    var(--reso-turq) 100%
+  );
+  border-right: 3px solid rgba(255, 248, 224, 0.82);
+  box-shadow: inset 0 2px 2px rgba(255, 255, 255, 0.38);
+}
+
+:where(html[data-skin="resonator-guitar"]) .bar::after, :where(html[data-skin="resonator-guitar"]) .bar.thin::after, :where(html[data-skin="resonator-guitar"]) .bar.tall::after {
+  display: none;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Cards, Buttons, Exercise Cards & Callouts (Clean Padding, Zero Clipped Border Hooks!)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="resonator-guitar"]) .card, :where(html[data-skin="resonator-guitar"]) .start-card {
+  border: 1.5px solid var(--line-2);
+  border-radius: 12px;
+  box-shadow: var(--reso-shadow-sm);
+  transition: border-color 0.18s ease, transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
+}
+
+:where(html[data-skin="resonator-guitar"]) .card:hover, :where(html[data-skin="resonator-guitar"]) .start-card:hover {
+  border-color: var(--reso-gold);
+  box-shadow: 0 8px 24px rgba(217, 107, 31, 0.24);
+  transform: translateY(-2px);
+}
+
+:where(html[data-skin="resonator-guitar"]) .btn {
+  border: 2px solid var(--frame);
+  border-radius: 999px;
+  background: var(--band);
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--frame) 65%, transparent), var(--reso-shadow-sm);
+  transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.16s ease, filter 0.15s ease;
+}
+
+:where(html[data-skin="resonator-guitar"]) .btn:hover {
+  transform: translateY(-1.5px);
+  filter: brightness(1.06);
+}
+
+:where(html[data-skin="resonator-guitar"]) .btn:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+:where(html[data-skin="resonator-guitar"]) .btn.primary {
+  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 68%, var(--reso-gold)) 100%);
+  border-color: color-mix(in srgb, var(--accent) 60%, #000000);
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--accent) 55%, #000000), 0 6px 18px rgba(201, 94, 26, 0.36);
+}
+
+:where(html[data-skin="resonator-guitar"]) .btn.primary:active {
+  box-shadow: none;
+}
+
+/* Properly padded Exercise Card with crisp inner top bar (no awkward curved left hook) */
+:where(html[data-skin="resonator-guitar"]) .item {
+  margin: 28px 0 0;
+  padding: 24px 26px 22px;
+  background: color-mix(in srgb, var(--band) 36%, var(--sheet));
+  border: 1.5px solid var(--line-2);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow:
+    inset 0 4px 0 0 var(--hue),
+    var(--reso-shadow-sm);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+:where(html[data-skin="resonator-guitar"]) .item:hover {
+  border-color: var(--frame);
+}
+
+:where(html[data-skin="resonator-guitar"]) .item-num {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--reso-gold);
+}
+
+:where(html[data-skin="resonator-guitar"]) .item-mark {
+  border-width: 2px;
+  border-radius: 8px;
+}
+
+:where(html[data-skin="resonator-guitar"]) .item-mark:hover {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--hue) 32%, transparent);
+}
+
+:where(html[data-skin="resonator-guitar"]) .docs-line {
+  margin: 16px 0 10px;
+}
+
+:where(html[data-skin="resonator-guitar"]) .docs-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+:where(html[data-skin="resonator-guitar"]) .chip {
+  border: 1.5px solid var(--line-2);
+  border-radius: 7px;
+  padding: 4px 11px 4px 9px;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+:where(html[data-skin="resonator-guitar"]) .chip .sw {
+  border-radius: 3px;
+}
+
+/* Callouts: uniform outer border + crisp inset color stripe clipped cleanly by overflow: hidden */
+:where(html[data-skin="resonator-guitar"]) p.startfrom {
+  margin: 1em 0;
+  padding: 11px 16px 11px 20px;
+  background: var(--band);
+  border: 1.5px solid var(--line);
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: inset 4px 0 0 0 var(--reso-turq);
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+:where(html[data-skin="resonator-guitar"]) p.startfrom strong {
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--reso-turq);
+}
+
+:where(html[data-skin="resonator-guitar"]) p.check {
+  margin: 1.15em 0;
+  padding: 13px 18px 13px 20px;
+  background: color-mix(in srgb, var(--ok) 11%, var(--sheet));
+  border: 1.5px solid color-mix(in srgb, var(--ok) 48%, var(--line));
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: inset 4px 0 0 0 var(--ok);
+  line-height: 1.6;
+}
+
+:where(html[data-skin="resonator-guitar"]) p.check strong:first-child {
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--ok);
+}
+
+:where(html[data-skin="resonator-guitar"]) .done-btn {
+  border: 2px solid var(--frame);
+  border-radius: 999px;
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--frame) 60%, transparent);
+  transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.15s ease;
+}
+
+:where(html[data-skin="resonator-guitar"]) .done-btn:hover {
+  transform: translateY(-1px);
+}
+
+:where(html[data-skin="resonator-guitar"]) .done-btn:active {
+  transform: translateY(1.5px);
+  box-shadow: none;
+}
+
+:where(html[data-skin="resonator-guitar"]) .chk-btn {
+  border: 1.5px solid var(--line-2);
+  border-radius: 9px;
+  padding: 10px 14px;
+}
+
+:where(html[data-skin="resonator-guitar"]) .box {
+  border-radius: 5px;
+}
+
+:where(html[data-skin="resonator-guitar"]) .twin, :where(html[data-skin="resonator-guitar"]) .practice {
+  border: 1.5px solid var(--line-2);
+  border-radius: 10px;
+  overflow: hidden;
+  padding-left: 20px;
+  box-shadow: inset 4px 0 0 0 var(--reso-turq);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--reso-turq) 8%, var(--band)) 0%, var(--band) 55%);
+}
+
+/* Clean inline code pills (wrap safely inside cards with zero clipping) */
+:where(html[data-skin="resonator-guitar"]) code {
+  padding: 0.12em 0.38em;
+  border-radius: 5px;
+  font-size: 0.88em;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+:where(html[data-skin="resonator-guitar"]) pre code {
+  padding: 0;
+  border-radius: 0;
+  font-size: inherit;
+  white-space: pre;
+  overflow-wrap: normal;
+}
+
+@media (max-width: 720px) {
+  :where(html[data-skin="resonator-guitar"]) .item {
+    padding: 18px 16px 16px;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------
+   Diagrams, Tables, Guitar-TAB Cards & Layout Safeguards
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="resonator-guitar"]) figure {
+  max-width: 100%;
+}
+
+:where(html[data-skin="resonator-guitar"]) figure.shot {
+  margin: 1.4em 0 1.65em;
+}
+
+:where(html[data-skin="resonator-guitar"]) figure.shot img, :where(html[data-skin="resonator-guitar"]) .guide-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1.5px solid var(--line-2);
+  border-radius: 11px;
+  background: var(--mat-a);
+  box-shadow: var(--reso-shadow-sm);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+:where(html[data-skin="resonator-guitar"]) .guide-body p > img {
+  margin: 0.9em 0 1.15em;
+}
+
+:where(html[data-skin="resonator-guitar"]) figure.shot img.zoomable:hover, :where(html[data-skin="resonator-guitar"]) .guide-body img.zoomable:hover {
+  border-color: var(--reso-turq);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(76, 224, 207, 0.24);
+}
+
+:where(html[data-skin="resonator-guitar"]) figure.shot figcaption {
+  margin-top: 0.55em;
+  font-size: 0.89rem;
+  color: var(--ink-2);
+  line-height: 1.48;
+}
+
+:where(html[data-skin="resonator-guitar"]) .table-wrap {
+  border: 1.5px solid var(--line-2);
+  border-radius: 10px;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+:where(html[data-skin="resonator-guitar"]) .table-wrap.keys {
+  border: 1.5px solid var(--frame);
+}
+
+:where(html[data-skin="resonator-guitar"]) .table-wrap th {
+  white-space: normal;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--hue) 15%, var(--band)), var(--band));
+}
+
+:where(html[data-skin="resonator-guitar"]) .table-wrap td, :where(html[data-skin="resonator-guitar"]) .table-wrap th {
+  border-color: var(--line);
+}
+
+:where(html[data-skin="resonator-guitar"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* TAB blocks styled like clean guitar tablature sheets */
+:where(html[data-skin="resonator-guitar"]) pre {
+  overflow-x: auto;
+  max-width: 100%;
+  border: 1.5px solid var(--line-2);
+  border-radius: 10px;
+  box-shadow: inset 4px 0 0 0 var(--reso-gold);
+  background: var(--band);
+  padding: 1em 1.15em 1em 1.35em;
+  font-family: var(--mono);
+  line-height: 1.5;
+}
+
+:where(html[data-skin="resonator-guitar"]) kbd {
+  border-radius: 6px;
+  font-family: var(--mono);
+}
+
+/* Vibrant style tags for Roundneck vs Squareneck callouts */
+:where(html[data-skin="resonator-guitar"]) .style-tag {
+  display: inline-block;
+  margin-right: 0.4em;
+  padding: 0.16em 0.62em;
+  font-size: 0.74em;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  border-radius: 999px;
+  border: 1.5px solid currentColor;
+  line-height: 1.35;
+}
+
+:where(html[data-skin="resonator-guitar"]) .tag-slide {
+  color: #ffb84d;
+  background: rgba(217, 107, 31, 0.20);
+}
+
+:where(html[data-skin="resonator-guitar"]) .tag-lap {
+  color: #4ce0cf;
+  background: rgba(76, 224, 207, 0.18);
+}
+
+:where(html[data-skin="resonator-guitar"]) .tag-warn {
+  color: #ff7e6f;
+  background: rgba(242, 100, 87, 0.20);
+}
+
+html[data-skin="resonator-guitar"][data-theme="light"] .tag-slide {
+  color: #a6460c;
+  background: rgba(217, 107, 31, 0.14);
+}
+
+html[data-skin="resonator-guitar"][data-theme="light"] .tag-lap {
+  color: #0b6e64;
+  background: rgba(14, 140, 127, 0.13);
+}
+
+html[data-skin="resonator-guitar"][data-theme="light"] .tag-warn {
+  color: #a82416;
+  background: rgba(201, 59, 44, 0.13);
+}
+
+/* Respect the Animations toggle cleanly */
+html[data-skin="resonator-guitar"][data-anim="off"] .module-hero .emblem.has-img img, html[data-skin="resonator-guitar"][data-anim="off"] .hero .emblem.has-img img, html[data-skin="resonator-guitar"][data-anim="off"] .emblem.has-img:hover img {
+  animation: none;
+}
+

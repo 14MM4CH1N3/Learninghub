@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" width="760" height="372" role="img" aria-label="Exercise 5.4 Visual: Dynamic Swell Ladder (pp to Full Bloom)">
+  <title>Exercise 5.4 Visual: Dynamic Swell Ladder (pp to Full Bloom)</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="371" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 5.4 Visual: Dynamic Swell Ladder (pp to Full Bloom)</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Explore full musical headroom while staying cleanly below metallic distortion</text>
+    
+    <rect x="20" y="68" width="720" height="290" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <text x="380" y="90" text-anchor="middle" font-size="11.5" font-weight="700" fill="#19212a">Swell Ladder on Note 4 (D4): 4 Taps Up (pp → f) + 4 Taps Down (f → pp)</text>
+    <line x1="28" y1="282" x2="732" y2="282" stroke="#2c3744" stroke-width="1.5"/>
+    
+        <rect x="34" y="246" width="122" height="36" rx="6" fill="#e2f3f3" stroke="#1d7a7d" stroke-width="1.8"/>
+        <text x="95" y="268" text-anchor="middle" font-size="14" font-weight="800" fill="#1d7a7d">pp</text>
+        <text x="95" y="302" text-anchor="middle" font-size="10.2" font-weight="700" fill="#19212a">Whisper</text>
+        <text x="95" y="317" text-anchor="middle" font-size="8.6" font-weight="600" fill="#1d7a7d">1 cm drop</text>
+        <text x="95" y="334" text-anchor="middle" font-size="8.2" fill="#4f5c69">Pure fundamental hum</text>
+        
+        <rect x="174" y="210" width="122" height="72" rx="6" fill="#e7ebf8" stroke="#4a5c9e" stroke-width="1.8"/>
+        <text x="235" y="232" text-anchor="middle" font-size="14" font-weight="800" fill="#4a5c9e">mp</text>
+        <text x="235" y="302" text-anchor="middle" font-size="10.2" font-weight="700" fill="#19212a">Warm</text>
+        <text x="235" y="317" text-anchor="middle" font-size="8.6" font-weight="600" fill="#4a5c9e">2.5 cm drop</text>
+        <text x="235" y="334" text-anchor="middle" font-size="8.2" fill="#4f5c69">Gentle singing voice</text>
+        
+        <rect x="314" y="170" width="122" height="112" rx="6" fill="#f8ece0" stroke="#c87d32" stroke-width="1.8"/>
+        <text x="375" y="192" text-anchor="middle" font-size="14" font-weight="800" fill="#c87d32">mf</text>
+        <text x="375" y="302" text-anchor="middle" font-size="10.2" font-weight="700" fill="#19212a">Singing</text>
+        <text x="375" y="317" text-anchor="middle" font-size="8.6" font-weight="600" fill="#c87d32">4 cm drop</text>
+        <text x="375" y="334" text-anchor="middle" font-size="8.2" fill="#4f5c69">Full 1:2:3 bloom</text>
+        
+        <rect x="454" y="130" width="122" height="152" rx="6" fill="#e1f3ea" stroke="#257852" stroke-width="1.8"/>
+        <text x="515" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#257852">f</text>
+        <text x="515" y="302" text-anchor="middle" font-size="10.2" font-weight="700" fill="#19212a">Full Bloom</text>
+        <text x="515" y="317" text-anchor="middle" font-size="8.6" font-weight="600" fill="#257852">5.5 cm flick</text>
+        <text x="515" y="334" text-anchor="middle" font-size="8.2" fill="#4f5c69">Max clean projection</text>
+        
+        <rect x="594" y="98" width="122" height="184" rx="6" fill="#fae7e7" stroke="#b83d3d" stroke-width="1.8"/>
+        <text x="655" y="120" text-anchor="middle" font-size="14" font-weight="800" fill="#b83d3d">ff ✗</text>
+        <text x="655" y="302" text-anchor="middle" font-size="10.2" font-weight="700" fill="#19212a">OVERDRIVEN</text>
+        <text x="655" y="317" text-anchor="middle" font-size="8.6" font-weight="600" fill="#b83d3d">Too hard!</text>
+        <text x="655" y="334" text-anchor="middle" font-size="8.2" fill="#4f5c69">Harsh buzz — STOP before here!</text>
+        
+    
+  </g>
+</svg>

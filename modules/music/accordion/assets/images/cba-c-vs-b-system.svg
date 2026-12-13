@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 460" width="840" height="460" role="img" aria-label="Chromatic Button Accordion C-System vs B-System">
+  <title>Chromatic Button Accordion C-System vs B-System</title>
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9354d"/>
+      <stop offset="55%" stop-color="#9e2034"/>
+      <stop offset="100%" stop-color="#6b1322"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d184"/>
+      <stop offset="50%" stop-color="#c88a22"/>
+      <stop offset="100%" stop-color="#87560d"/>
+    </linearGradient>
+    <linearGradient id="pearlGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e8edf2"/>
+      <stop offset="100%" stop-color="#c2ccd6"/>
+    </linearGradient>
+    <linearGradient id="bellowsGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#221d24"/>
+      <stop offset="50%" stop-color="#3a323e"/>
+      <stop offset="100%" stop-color="#1a151c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="459" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="838" height="54" rx="9" fill="#1c161e"/>
+    <rect x="1" y="44" width="838" height="11" fill="#1c161e"/>
+    <rect x="1" y="53" width="838" height="3" fill="#a8263b"/>
+    <text x="20" y="26" font-size="16" font-weight="700" fill="#fdf6ec">Chromatic Button Accordion (CBA): 5-Row C-System vs. B-System</text>
+    <text x="20" y="44" font-size="11.5" fill="#d8c8be">Every vertical row ascends by minor thirds (+3 semitones); rows 4 &amp; 5 duplicate rows 1 &amp; 2 for ergonomic fingering</text>
+<rect x="20" y="72" width="392" height="368" rx="8" fill="#fae8eb" stroke="#a8263b" stroke-width="1.5"/>
+<text x="216" y="96" text-anchor="middle" font-size="13.5" font-weight="700" fill="#a8263b">1. C-System (C-Griff — Western Europe / Int&#x27;l)</text>
+<text x="216" y="113" text-anchor="middle" font-size="8.6" fill="#594e56">C on Row 1 (Outer) • Semitones step INWARD &amp; DOWN (R1→R2→R3)</text>
+<rect x="34" y="122" width="364" height="270" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<text x="56" y="140" font-size="8.6" font-weight="700" fill="#594e56">← BELLOWS (Helper Rows 5, 4)</text>
+<text x="386" y="140" text-anchor="end" font-size="8.6" font-weight="700" fill="#a8263b">OUTER (Row 1) →</text>
+<text x="78" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">R5*</text>
+<g opacity="0.72"><circle cx="78" cy="202" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="78" y="206" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C#</text></g>
+<g opacity="0.72"><circle cx="78" cy="244" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="78" y="248" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">E</text></g>
+<g opacity="0.72"><circle cx="78" cy="286" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="78" y="290" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">G</text></g>
+<g opacity="0.72"><circle cx="78" cy="328" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="78" y="332" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Bb</text></g>
+<g opacity="0.72"><circle cx="78" cy="370" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="78" y="374" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C#</text></g>
+<text x="146" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">R4*</text>
+<g opacity="0.72"><circle cx="146" cy="190" r="14.5" fill="#a8263b" stroke="#b87918" stroke-width="2.2"/>
+<text x="146" y="194" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C</text></g>
+<g opacity="0.72"><circle cx="146" cy="232" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="146" y="236" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Eb</text></g>
+<g opacity="0.72"><circle cx="146" cy="274" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="146" y="278" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">F#</text></g>
+<g opacity="0.72"><circle cx="146" cy="316" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="146" y="320" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">A</text></g>
+<g opacity="0.72"><circle cx="146" cy="358" r="14.5" fill="#a8263b" stroke="#b87918" stroke-width="2.2"/>
+<text x="146" y="362" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C</text></g>
+<text x="214" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#a8263b">R3</text>
+<g opacity="1.0"><circle cx="214" cy="178" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="214" y="182" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">D</text></g>
+<g opacity="1.0"><circle cx="214" cy="220" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="214" y="224" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">F</text></g>
+<g opacity="1.0"><circle cx="214" cy="262" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="214" y="266" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Ab</text></g>
+<g opacity="1.0"><circle cx="214" cy="304" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="214" y="308" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">B</text></g>
+<g opacity="1.0"><circle cx="214" cy="346" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="214" y="350" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">D</text></g>
+<text x="282" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#a8263b">R2</text>
+<g opacity="1.0"><circle cx="282" cy="190" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="282" y="194" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C#</text></g>
+<g opacity="1.0"><circle cx="282" cy="232" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="282" y="236" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">E</text></g>
+<g opacity="1.0"><circle cx="282" cy="274" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="282" y="278" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">G</text></g>
+<g opacity="1.0"><circle cx="282" cy="316" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="282" y="320" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Bb</text></g>
+<g opacity="1.0"><circle cx="282" cy="358" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="282" y="362" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C#</text></g>
+<text x="350" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#a8263b">R1</text>
+<g opacity="1.0"><circle cx="350" cy="202" r="14.5" fill="#a8263b" stroke="#b87918" stroke-width="2.2"/>
+<text x="350" y="206" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C</text></g>
+<g opacity="1.0"><circle cx="350" cy="244" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="350" y="248" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Eb</text></g>
+<g opacity="1.0"><circle cx="350" cy="286" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="350" y="290" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">F#</text></g>
+<g opacity="1.0"><circle cx="350" cy="328" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="350" y="332" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">A</text></g>
+<g opacity="1.0"><circle cx="350" cy="370" r="14.5" fill="#a8263b" stroke="#b87918" stroke-width="2.2"/>
+<text x="350" y="374" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C</text></g>
+<text x="216" y="410" text-anchor="middle" font-size="9.2" font-weight="700" fill="#1c161e">Red = C anchor • Dark = Accidentals • White = Naturals</text>
+<text x="216" y="426" text-anchor="middle" font-size="8.8" fill="#594e56">*Rows 4 &amp; 5 duplicate Rows 1 &amp; 2 (same pitch, alternative fingering)</text>
+<rect x="428" y="72" width="392" height="368" rx="8" fill="#e4eef9" stroke="#2d5284" stroke-width="1.5"/>
+<text x="624" y="96" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5284">2. B-System (B-Griff — Russian Bayan / Eastern Europe)</text>
+<text x="624" y="113" text-anchor="middle" font-size="8.6" fill="#594e56">B on Row 1, C on Row 3 • Semitones step OUTWARD &amp; DOWN (R3→R2→R1)</text>
+<rect x="442" y="122" width="364" height="270" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<text x="464" y="140" font-size="8.6" font-weight="700" fill="#594e56">← BELLOWS (Helper Rows 5, 4)</text>
+<text x="794" y="140" text-anchor="end" font-size="8.6" font-weight="700" fill="#2d5284">OUTER (Row 1) →</text>
+<text x="486" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">R5*</text>
+<g opacity="0.72"><circle cx="486" cy="202" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="486" y="206" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C#</text></g>
+<g opacity="0.72"><circle cx="486" cy="244" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="486" y="248" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">E</text></g>
+<g opacity="0.72"><circle cx="486" cy="286" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="486" y="290" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">G</text></g>
+<g opacity="0.72"><circle cx="486" cy="328" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="486" y="332" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Bb</text></g>
+<g opacity="0.72"><circle cx="486" cy="370" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="486" y="374" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C#</text></g>
+<text x="554" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">R4*</text>
+<g opacity="0.72"><circle cx="554" cy="190" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="554" y="194" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">B</text></g>
+<g opacity="0.72"><circle cx="554" cy="232" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="554" y="236" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">D</text></g>
+<g opacity="0.72"><circle cx="554" cy="274" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="554" y="278" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">F</text></g>
+<g opacity="0.72"><circle cx="554" cy="316" r="14.5" fill="#2b242c" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="554" y="320" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Ab</text></g>
+<g opacity="0.72"><circle cx="554" cy="358" r="14.5" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.0"/>
+<text x="554" y="362" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">B</text></g>
+<text x="622" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2d5284">R3</text>
+<g opacity="1.0"><circle cx="622" cy="178" r="14.5" fill="#a8263b" stroke="#b87918" stroke-width="2.2"/>
+<text x="622" y="182" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C</text></g>
+<g opacity="1.0"><circle cx="622" cy="220" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="622" y="224" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Eb</text></g>
+<g opacity="1.0"><circle cx="622" cy="262" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="622" y="266" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">F#</text></g>
+<g opacity="1.0"><circle cx="622" cy="304" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="622" y="308" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">A</text></g>
+<g opacity="1.0"><circle cx="622" cy="346" r="14.5" fill="#a8263b" stroke="#b87918" stroke-width="2.2"/>
+<text x="622" y="350" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C</text></g>
+<text x="690" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2d5284">R2</text>
+<g opacity="1.0"><circle cx="690" cy="190" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="690" y="194" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C#</text></g>
+<g opacity="1.0"><circle cx="690" cy="232" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="690" y="236" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">E</text></g>
+<g opacity="1.0"><circle cx="690" cy="274" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="690" y="278" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">G</text></g>
+<g opacity="1.0"><circle cx="690" cy="316" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="690" y="320" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Bb</text></g>
+<g opacity="1.0"><circle cx="690" cy="358" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="690" y="362" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">C#</text></g>
+<text x="758" y="157" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2d5284">R1</text>
+<g opacity="1.0"><circle cx="758" cy="202" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="758" y="206" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">B</text></g>
+<g opacity="1.0"><circle cx="758" cy="244" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="758" y="248" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">D</text></g>
+<g opacity="1.0"><circle cx="758" cy="286" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="758" y="290" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">F</text></g>
+<g opacity="1.0"><circle cx="758" cy="328" r="14.5" fill="#2b242c" stroke="#1c161e" stroke-width="1.4"/>
+<text x="758" y="332" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">Ab</text></g>
+<g opacity="1.0"><circle cx="758" cy="370" r="14.5" fill="#fffdf8" stroke="#1c161e" stroke-width="1.4"/>
+<text x="758" y="374" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1c161e">B</text></g>
+<text x="624" y="410" text-anchor="middle" font-size="9.2" font-weight="700" fill="#1c161e">Red = C anchor • Dark = Accidentals • White = Naturals</text>
+<text x="624" y="426" text-anchor="middle" font-size="8.8" fill="#594e56">*Rows 4 &amp; 5 duplicate Rows 1 &amp; 2 (same pitch, alternative fingering)</text>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img">
+  <title>Emergency Fund Liquidity Tiers</title>
+  
+  <rect x="0" y="0" width="760" height="340" rx="8" fill="#faf6ec"/>
+  <rect x="6" y="6" width="748" height="328" rx="5" fill="none" stroke="#c5b592" stroke-width="1.2"/>
+  <line x1="24" y1="62" x2="736" y2="62" stroke="#9c7624" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="736" y2="66" stroke="#c5b592" stroke-width="0.8"/>
+  <text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#17241e">Tiered Emergency Fund Architecture</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475a50">Balance immediate liquidity with FDIC/NCUA safety and competitive yield</text>
+
+
+  <rect x="28" y="88" width="218" height="222" rx="6" fill="#dcebf4" stroke="#2a5d7c" stroke-width="1.5"/>
+  <rect x="28" y="88" width="218" height="36" rx="6" fill="#2a5d7c"/>
+  <text x="137" y="111" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#ffffff">Tier 1: Checking Buffer</text>
+  <text x="42" y="146" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#17241e">Target: 2-4 weeks of bills</text>
+  <text x="42" y="168" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Access: Instant (same day)</text>
+  <text x="42" y="188" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Yield: Low (~0-0.5% APY)</text>
+  <line x1="42" y1="204" x2="232" y2="204" stroke="#c5b592" stroke-width="1"/>
+  <text x="42" y="224" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">Prevents overdrafts when</text>
+  <text x="42" y="241" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">paychecks and autopay bills</text>
+  <text x="42" y="258" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">land on different dates.</text>
+  <text x="42" y="292" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#2a5d7c">FDIC / NCUA insured</text>
+
+  <rect x="271" y="88" width="218" height="222" rx="6" fill="#d9ede5" stroke="#1f6a52" stroke-width="1.5"/>
+  <rect x="271" y="88" width="218" height="36" rx="6" fill="#1f6a52"/>
+  <text x="380" y="111" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#ffffff">Tier 2: Core HYSA Reserve</text>
+  <text x="285" y="146" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#17241e">Target: 3-6 mo. essentials</text>
+  <text x="285" y="168" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Access: 1-3 business days</text>
+  <text x="285" y="188" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Yield: Competitive HYSA/MMF</text>
+  <line x1="285" y1="204" x2="475" y2="204" stroke="#c5b592" stroke-width="1"/>
+  <text x="285" y="224" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">Covers job loss, urgent car</text>
+  <text x="285" y="241" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">or home repairs, and medical</text>
+  <text x="285" y="258" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">deductibles without debt.</text>
+  <text x="285" y="292" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#124233">Never invest in stocks</text>
+
+  <rect x="514" y="88" width="218" height="222" rx="6" fill="#f0e9d8" stroke="#9c7624" stroke-width="1.5"/>
+  <rect x="514" y="88" width="218" height="36" rx="6" fill="#9c7624"/>
+  <text x="623" y="111" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#ffffff">Tier 3: Extended / Ladder</text>
+  <text x="528" y="146" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#17241e">Target: Months 6-12 (optional)</text>
+  <text x="528" y="168" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Access: Staggered maturities</text>
+  <text x="528" y="188" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Yield: T-Bills / No-Penalty CD</text>
+  <line x1="528" y1="204" x2="718" y2="204" stroke="#c5b592" stroke-width="1"/>
+  <text x="528" y="224" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">Ideal for single-earner,</text>
+  <text x="528" y="241" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">freelance, commission, or</text>
+  <text x="528" y="258" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">specialized-career households.</text>
+  <text x="528" y="292" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#9c7624">T-Bills: state-tax exempt</text>
+</svg>

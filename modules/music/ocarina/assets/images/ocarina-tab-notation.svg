@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 402" width="760" height="402" role="img" aria-label="Reading Ocarina Tabs and Transposed Treble Staff">
+  <title>Reading Ocarina Tabs and Transposed Treble Staff</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="401" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Reading Ocarina Visual Tabs &amp; Treble Staff Transposition</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Alto C music is written one octave lower (C4–F5) than it sounds (C5–F6) to avoid ledger lines</text><rect x="20" y="68" width="720" height="154" rx="8" fill="#ffffff" stroke="#d3c6b2" stroke-width="1.3"/><text x="36" y="90" font-size="11.5" font-weight="700" fill="#11445c">Example Phrase: C5 – D5 – E5 – G5  (Written on Treble Staff as C4 – D4 – E4 – G4)</text><line x1="48" y1="122" x2="716" y2="122" stroke="#4d5d6b" stroke-width="1.1"/><line x1="48" y1="134" x2="716" y2="134" stroke="#4d5d6b" stroke-width="1.1"/><line x1="48" y1="146" x2="716" y2="146" stroke="#4d5d6b" stroke-width="1.1"/><line x1="48" y1="158" x2="716" y2="158" stroke="#4d5d6b" stroke-width="1.1"/><line x1="48" y1="170" x2="716" y2="170" stroke="#4d5d6b" stroke-width="1.1"/><text x="58" y="166" font-size="48" fill="#152330">𝄞</text><text x="98" y="144" font-size="15" font-weight="700" fill="#152330">4</text><text x="98" y="166" font-size="15" font-weight="700" fill="#152330">4</text><path d="M402,132 Q470,110 538,132" fill="none" stroke="#c45d2c" stroke-width="2"/><text x="470" y="114" text-anchor="middle" font-size="9" font-weight="700" fill="#873b18">Slur (Continuous Air)</text><text x="612" y="114" font-size="22" font-weight="700" fill="#2e856e">,</text><text x="646" y="112" font-size="9" font-weight="700" fill="#2e856e">Breath Mark</text><line x1="157" y1="182" x2="183" y2="182" stroke="#1a2229" stroke-width="1.4"/><ellipse cx="170" cy="182" rx="7.2" ry="5.4" transform="rotate(-18 170 182)" fill="#152330"/><line x1="176.5" y1="182" x2="176.5" y2="150" stroke="#152330" stroke-width="1.8"/><text x="170" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="#11445c">Written C4 → Sounds C5</text><text x="170" y="115" text-anchor="middle" font-size="9" font-weight="700" fill="#c45d2c">Tu</text><ellipse cx="286" cy="176" rx="7.2" ry="5.4" transform="rotate(-18 286 176)" fill="#152330"/><line x1="292.5" y1="176" x2="292.5" y2="144" stroke="#152330" stroke-width="1.8"/><text x="286" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="#11445c">Written D4 → Sounds D5</text><text x="286" y="115" text-anchor="middle" font-size="9" font-weight="700" fill="#c45d2c">Tu</text><ellipse cx="402" cy="170" rx="7.2" ry="5.4" transform="rotate(-18 402 170)" fill="#152330"/><line x1="408.5" y1="170" x2="408.5" y2="138" stroke="#152330" stroke-width="1.8"/><text x="402" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="#11445c">Written E4 → Sounds E5</text><text x="402" y="115" text-anchor="middle" font-size="9" font-weight="700" fill="#c45d2c">Du</text><ellipse cx="538" cy="158" rx="7.2" ry="5.4" transform="rotate(-18 538 158)" fill="#152330"/><line x1="544.5" y1="158" x2="544.5" y2="126" stroke="#152330" stroke-width="1.8"/><text x="538" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="#11445c">Written G4 → Sounds G5</text><text x="538" y="115" text-anchor="middle" font-size="9" font-weight="700" fill="#c45d2c">(slur)</text><g transform="translate(112,232) scale(1.0)">
+<rect x="0" y="0" width="118" height="108" rx="8" fill="#ffffff" stroke="#d3c6b2" stroke-width="1.1"/>
+<rect x="6" y="5" width="106" height="19" rx="5" fill="#dceef6"/>
+<text x="59" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#11445c">C (C5)</text>
+<path d="M10,41 C10,27 26,23 48,25 C70,27 98,34 111,42 C112,44 108,49 95,52 C78,55 56,55 40,54 C35,54 31,56 26,64 L18,62 C22,55 21,52 17,50 C12,48 10,45 10,41 Z" fill="#efe6d6" stroke="#1e6b8c" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="31" y="72" text-anchor="end" font-size="7.4" font-weight="700" fill="#4d5d6b">LT</text>
+<text x="87" y="72" text-anchor="start" font-size="7.4" font-weight="700" fill="#4d5d6b">RT</text>
+<text x="59" y="72" text-anchor="middle" font-size="6.8" fill="#4d5d6b">under</text>
+<circle cx="18" cy="43" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="27" cy="36" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="38" cy="34" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="49" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="42" cy="43" r="2.3" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.1"/>
+<circle cx="65" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="76" cy="35" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="86" cy="38" r="4.5" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="95" cy="43" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="72" cy="43" r="2.1" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.1"/>
+<circle cx="43" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="75" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="59" y="96" text-anchor="middle" font-size="8.6" font-weight="600" fill="#4d5d6b">All 10 closed</text>
+</g><g transform="translate(228,232) scale(1.0)">
+<rect x="0" y="0" width="118" height="108" rx="8" fill="#ffffff" stroke="#d3c6b2" stroke-width="1.1"/>
+<rect x="6" y="5" width="106" height="19" rx="5" fill="#dceef6"/>
+<text x="59" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#11445c">D (D5)</text>
+<path d="M10,41 C10,27 26,23 48,25 C70,27 98,34 111,42 C112,44 108,49 95,52 C78,55 56,55 40,54 C35,54 31,56 26,64 L18,62 C22,55 21,52 17,50 C12,48 10,45 10,41 Z" fill="#efe6d6" stroke="#1e6b8c" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="31" y="72" text-anchor="end" font-size="7.4" font-weight="700" fill="#4d5d6b">LT</text>
+<text x="87" y="72" text-anchor="start" font-size="7.4" font-weight="700" fill="#4d5d6b">RT</text>
+<text x="59" y="72" text-anchor="middle" font-size="6.8" fill="#4d5d6b">under</text>
+<circle cx="18" cy="43" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="27" cy="36" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="38" cy="34" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="49" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="42" cy="43" r="2.3" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.1"/>
+<circle cx="65" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="76" cy="35" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="86" cy="38" r="4.5" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="95" cy="43" r="3.6" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.4"/>
+<circle cx="72" cy="43" r="2.1" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.1"/>
+<circle cx="43" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="75" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="59" y="96" text-anchor="middle" font-size="8.6" font-weight="600" fill="#4d5d6b">Lift R4</text>
+</g><g transform="translate(344,232) scale(1.0)">
+<rect x="0" y="0" width="118" height="108" rx="8" fill="#ffffff" stroke="#d3c6b2" stroke-width="1.1"/>
+<rect x="6" y="5" width="106" height="19" rx="5" fill="#dceef6"/>
+<text x="59" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#11445c">E (E5)</text>
+<path d="M10,41 C10,27 26,23 48,25 C70,27 98,34 111,42 C112,44 108,49 95,52 C78,55 56,55 40,54 C35,54 31,56 26,64 L18,62 C22,55 21,52 17,50 C12,48 10,45 10,41 Z" fill="#efe6d6" stroke="#1e6b8c" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="31" y="72" text-anchor="end" font-size="7.4" font-weight="700" fill="#4d5d6b">LT</text>
+<text x="87" y="72" text-anchor="start" font-size="7.4" font-weight="700" fill="#4d5d6b">RT</text>
+<text x="59" y="72" text-anchor="middle" font-size="6.8" fill="#4d5d6b">under</text>
+<circle cx="18" cy="43" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="27" cy="36" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="38" cy="34" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="49" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="42" cy="43" r="2.3" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.1"/>
+<circle cx="65" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="76" cy="35" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="86" cy="38" r="4.5" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.4"/>
+<circle cx="95" cy="43" r="3.6" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.4"/>
+<circle cx="72" cy="43" r="2.1" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.1"/>
+<circle cx="43" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="75" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="59" y="96" text-anchor="middle" font-size="8.6" font-weight="600" fill="#4d5d6b">Lift R4, R3</text>
+</g><g transform="translate(480,232) scale(1.0)">
+<rect x="0" y="0" width="118" height="108" rx="8" fill="#ffffff" stroke="#d3c6b2" stroke-width="1.1"/>
+<rect x="6" y="5" width="106" height="19" rx="5" fill="#dceef6"/>
+<text x="59" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#11445c">G (G5)</text>
+<path d="M10,41 C10,27 26,23 48,25 C70,27 98,34 111,42 C112,44 108,49 95,52 C78,55 56,55 40,54 C35,54 31,56 26,64 L18,62 C22,55 21,52 17,50 C12,48 10,45 10,41 Z" fill="#efe6d6" stroke="#1e6b8c" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="31" y="72" text-anchor="end" font-size="7.4" font-weight="700" fill="#4d5d6b">LT</text>
+<text x="87" y="72" text-anchor="start" font-size="7.4" font-weight="700" fill="#4d5d6b">RT</text>
+<text x="59" y="72" text-anchor="middle" font-size="6.8" fill="#4d5d6b">under</text>
+<circle cx="18" cy="43" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="27" cy="36" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="38" cy="34" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="49" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="42" cy="43" r="2.3" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.1"/>
+<circle cx="65" cy="37" r="4.7" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.4"/>
+<circle cx="76" cy="35" r="5.0" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.4"/>
+<circle cx="86" cy="38" r="4.5" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.4"/>
+<circle cx="95" cy="43" r="3.6" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.4"/>
+<circle cx="72" cy="43" r="2.1" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.1"/>
+<circle cx="43" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="75" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="59" y="96" text-anchor="middle" font-size="8.6" font-weight="600" fill="#4d5d6b">Lift Right Hand</text>
+</g>
+    <rect x="614" y="232" width="126" height="108" rx="8" fill="#fbf0d9" stroke="#c78524" stroke-width="1.3"/>
+    <text x="677" y="252" text-anchor="middle" font-size="10" font-weight="700" fill="#87540f">Octave Rule</text>
+    <text x="677" y="268" text-anchor="middle" font-size="8.6" fill="#1a2229">Soprano C: +2 oct</text>
+    <text x="677" y="283" text-anchor="middle" font-size="8.6" font-weight="700" fill="#11445c">Alto C: +1 oct</text>
+    <text x="677" y="298" text-anchor="middle" font-size="8.6" fill="#1a2229">Bass C: Concert</text>
+    <text x="677" y="316" text-anchor="middle" font-size="8.2" fill="#4d5d6b">Same fingerings</text>
+    <text x="677" y="328" text-anchor="middle" font-size="8.2" fill="#4d5d6b">on every C size!</text>
+
+    <rect x="20" y="352" width="720" height="36" rx="6" fill="#f2eadb" stroke="#d3c6b2"/>
+    <text x="380" y="374" text-anchor="middle" font-size="9.6" font-weight="600" fill="#1a2229">Tip: Use visual tabs in Week 1 to learn finger shapes, then transition to standard treble staff so you can play any flute, violin, or vocal melody.</text>
+    
+  </g>
+</svg>

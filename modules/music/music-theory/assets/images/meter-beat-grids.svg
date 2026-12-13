@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-label="Simple, Compound, and Asymmetric Meter Grids">
+  <rect width="760" height="310" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="298" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="290" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">Simple, Compound &amp; Asymmetric Metric Accents</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Accent hierarchy: Strong (S), Medium (M), Weak (w) — subdivisions grouped in 2s (simple) or 3s (compound)</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="28" y="94" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#2e548a">Simple Quadruple: 4/4</text>
+  <text x="28" y="110" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">4 quarter beats, divided in 2s (1 &amp; 2 &amp; 3 &amp; 4 &amp;)</text>
+  <rect x="342.0" y="80" width="92.25" height="32" rx="3" fill="#2e548a" stroke="#2e548a" stroke-width="1.2"/>
+  <text x="388.125" y="95" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  <text x="388.125" y="107" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#ffffff">S</text>
+  <rect x="438.25" y="80" width="92.25" height="32" rx="3" fill="#ffffff" stroke="#2e548a" stroke-width="1.2"/>
+  <text x="484.375" y="95" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">2</text>
+  <text x="484.375" y="107" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <rect x="534.5" y="80" width="92.25" height="32" rx="3" fill="#dce6f5" stroke="#2e548a" stroke-width="1.2"/>
+  <text x="580.625" y="95" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#2e548a">3</text>
+  <text x="580.625" y="107" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#2e548a">M</text>
+  <rect x="630.75" y="80" width="92.25" height="32" rx="3" fill="#ffffff" stroke="#2e548a" stroke-width="1.2"/>
+  <text x="676.875" y="95" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">4</text>
+  <text x="676.875" y="107" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <text x="28" y="148" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#246b6e">Simple Triple: 3/4</text>
+  <text x="28" y="164" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">3 quarter beats, divided in 2s (1 &amp; 2 &amp; 3 &amp;)</text>
+  <rect x="342.0" y="134" width="124.33333333333334" height="32" rx="3" fill="#246b6e" stroke="#246b6e" stroke-width="1.2"/>
+  <text x="404.1666666666667" y="149" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  <text x="404.1666666666667" y="161" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#ffffff">S</text>
+  <rect x="470.33333333333337" y="134" width="124.33333333333334" height="32" rx="3" fill="#ffffff" stroke="#246b6e" stroke-width="1.2"/>
+  <text x="532.5" y="149" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">2</text>
+  <text x="532.5" y="161" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <rect x="598.6666666666667" y="134" width="124.33333333333334" height="32" rx="3" fill="#ffffff" stroke="#246b6e" stroke-width="1.2"/>
+  <text x="660.8333333333334" y="149" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">3</text>
+  <text x="660.8333333333334" y="161" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <text x="28" y="202" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#b07d24">Compound Duple: 6/8</text>
+  <text x="28" y="218" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">2 dotted-quarter beats, divided in 3s (1-2-3  4-5-6)</text>
+  <rect x="342.0" y="188" width="60.16666666666667" height="32" rx="3" fill="#b07d24" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="372.0833333333333" y="203" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  <text x="372.0833333333333" y="215" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#ffffff">S</text>
+  <rect x="406.1666666666667" y="188" width="60.16666666666667" height="32" rx="3" fill="#ffffff" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="436.25" y="203" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">2</text>
+  <text x="436.25" y="215" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <rect x="470.33333333333337" y="188" width="60.16666666666667" height="32" rx="3" fill="#ffffff" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="500.4166666666667" y="203" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">3</text>
+  <text x="500.4166666666667" y="215" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <rect x="534.5" y="188" width="60.16666666666667" height="32" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="564.5833333333334" y="203" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#b07d24">4</text>
+  <text x="564.5833333333334" y="215" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#b07d24">M</text>
+  <rect x="598.6666666666667" y="188" width="60.16666666666667" height="32" rx="3" fill="#ffffff" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="628.7500000000001" y="203" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">5</text>
+  <text x="628.7500000000001" y="215" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <rect x="662.8333333333334" y="188" width="60.16666666666667" height="32" rx="3" fill="#ffffff" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="692.9166666666667" y="203" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">6</text>
+  <text x="692.9166666666667" y="215" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <text x="28" y="256" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#9e3640">Asymmetric: 7/8 (2+2+3)</text>
+  <text x="28" y="272" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">Unequal beat groupings common in Balkan, prog &amp; modern music</text>
+  <rect x="342.0" y="242" width="51.0" height="32" rx="3" fill="#9e3640" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="367.5" y="257" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#ffffff">1</text>
+  <text x="367.5" y="269" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#ffffff">S</text>
+  <rect x="397.0" y="242" width="51.0" height="32" rx="3" fill="#ffffff" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="422.5" y="257" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">2</text>
+  <text x="422.5" y="269" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <rect x="452.0" y="242" width="51.0" height="32" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="477.5" y="257" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#9e3640">3</text>
+  <text x="477.5" y="269" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#9e3640">M</text>
+  <rect x="507.0" y="242" width="51.0" height="32" rx="3" fill="#ffffff" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="532.5" y="257" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">4</text>
+  <text x="532.5" y="269" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <rect x="562.0" y="242" width="51.0" height="32" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="587.5" y="257" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#9e3640">5</text>
+  <text x="587.5" y="269" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#9e3640">M</text>
+  <rect x="617.0" y="242" width="51.0" height="32" rx="3" fill="#ffffff" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="642.5" y="257" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">6</text>
+  <text x="642.5" y="269" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+  <rect x="672.0" y="242" width="51.0" height="32" rx="3" fill="#ffffff" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="697.5" y="257" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#4c5163">7</text>
+  <text x="697.5" y="269" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#4c5163">w</text>
+
+</svg>

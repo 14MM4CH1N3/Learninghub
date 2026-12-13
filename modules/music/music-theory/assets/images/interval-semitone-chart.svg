@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="Interval Semitone Staircase and Inversions">
+  <rect width="760" height="320" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="308" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="300" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">Intervals (0–12 Semitones) &amp; Rule-of-9 Inversions</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Inverting any simple interval: new size = 9 − old size; P↔P, M↔m, A↔d</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <rect x="31" y="220" width="48" height="30" rx="3" fill="#246b6e" opacity="0.18" stroke="#246b6e" stroke-width="1.3"/>
+  <text x="55.0" y="214" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#246b6e">P1</text>
+  <text x="55.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">0 st</text>
+  <text x="55.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–C</text>
+  <text x="55.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#246b6e">Cons.</text>
+  <rect x="85" y="209" width="48" height="41" rx="3" fill="#9e3640" opacity="0.18" stroke="#9e3640" stroke-width="1.3"/>
+  <text x="109.0" y="203" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#9e3640">m2</text>
+  <text x="109.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">1 st</text>
+  <text x="109.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–D♭</text>
+  <text x="109.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#9e3640">Diss.</text>
+  <rect x="139" y="198" width="48" height="52" rx="3" fill="#9e3640" opacity="0.18" stroke="#9e3640" stroke-width="1.3"/>
+  <text x="163.0" y="192" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#9e3640">M2</text>
+  <text x="163.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">2 st</text>
+  <text x="163.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–D</text>
+  <text x="163.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#9e3640">Diss.</text>
+  <rect x="193" y="187" width="48" height="63" rx="3" fill="#2e548a" opacity="0.18" stroke="#2e548a" stroke-width="1.3"/>
+  <text x="217.0" y="181" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#2e548a">m3</text>
+  <text x="217.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">3 st</text>
+  <text x="217.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–E♭</text>
+  <text x="217.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#2e548a">Imp.</text>
+  <rect x="247" y="176" width="48" height="74" rx="3" fill="#2e548a" opacity="0.18" stroke="#2e548a" stroke-width="1.3"/>
+  <text x="271.0" y="170" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#2e548a">M3</text>
+  <text x="271.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">4 st</text>
+  <text x="271.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–E</text>
+  <text x="271.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#2e548a">Imp.</text>
+  <rect x="301" y="165" width="48" height="85" rx="3" fill="#246b6e" opacity="0.18" stroke="#246b6e" stroke-width="1.3"/>
+  <text x="325.0" y="159" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#246b6e">P4</text>
+  <text x="325.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">5 st</text>
+  <text x="325.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–F</text>
+  <text x="325.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#246b6e">Perf.*</text>
+  <rect x="355" y="154" width="48" height="96" rx="3" fill="#6e3d73" opacity="0.18" stroke="#6e3d73" stroke-width="1.3"/>
+  <text x="379.0" y="148" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#6e3d73">TT</text>
+  <text x="379.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">6 st</text>
+  <text x="379.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–F♯</text>
+  <text x="379.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#6e3d73">Trit.</text>
+  <rect x="409" y="143" width="48" height="107" rx="3" fill="#246b6e" opacity="0.18" stroke="#246b6e" stroke-width="1.3"/>
+  <text x="433.0" y="137" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#246b6e">P5</text>
+  <text x="433.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">7 st</text>
+  <text x="433.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–G</text>
+  <text x="433.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#246b6e">Perf.</text>
+  <rect x="463" y="132" width="48" height="118" rx="3" fill="#2e548a" opacity="0.18" stroke="#2e548a" stroke-width="1.3"/>
+  <text x="487.0" y="126" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#2e548a">m6</text>
+  <text x="487.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">8 st</text>
+  <text x="487.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–A♭</text>
+  <text x="487.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#2e548a">Imp.</text>
+  <rect x="517" y="121" width="48" height="129" rx="3" fill="#2e548a" opacity="0.18" stroke="#2e548a" stroke-width="1.3"/>
+  <text x="541.0" y="115" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#2e548a">M6</text>
+  <text x="541.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">9 st</text>
+  <text x="541.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–A</text>
+  <text x="541.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#2e548a">Imp.</text>
+  <rect x="571" y="110" width="48" height="140" rx="3" fill="#9e3640" opacity="0.18" stroke="#9e3640" stroke-width="1.3"/>
+  <text x="595.0" y="104" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#9e3640">m7</text>
+  <text x="595.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">10 st</text>
+  <text x="595.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–B♭</text>
+  <text x="595.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#9e3640">Diss.</text>
+  <rect x="625" y="99" width="48" height="151" rx="3" fill="#9e3640" opacity="0.18" stroke="#9e3640" stroke-width="1.3"/>
+  <text x="649.0" y="93" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#9e3640">M7</text>
+  <text x="649.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">11 st</text>
+  <text x="649.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–B</text>
+  <text x="649.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#9e3640">Diss.</text>
+  <rect x="679" y="88" width="48" height="162" rx="3" fill="#246b6e" opacity="0.18" stroke="#246b6e" stroke-width="1.3"/>
+  <text x="703.0" y="82" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#246b6e">P8</text>
+  <text x="703.0" y="266" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">12 st</text>
+  <text x="703.0" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">C–C'</text>
+  <text x="703.0" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="8.5" fill="#246b6e">Perf.</text>
+  <text x="380" y="309" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">Inversion pairs sum to 12 semitones &amp; 9 generic steps: M3 (4 st) ↔ m6 (8 st), P4 (5 st) ↔ P5 (7 st), m2 (1 st) ↔ M7 (11 st), A4 ↔ d5 (6 st)</text>
+
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Chessboard algebraic square coordinates a1-h8">
+  <rect width="200" height="200" fill="#f4dfc1"/>
+  <rect x="25" y="0" width="25" height="25" fill="#b6876b"/>
+  <rect x="75" y="0" width="25" height="25" fill="#b6876b"/>
+  <rect x="125" y="0" width="25" height="25" fill="#b6876b"/>
+  <rect x="175" y="0" width="25" height="25" fill="#b6876b"/>
+  <rect x="0" y="25" width="25" height="25" fill="#b6876b"/>
+  <rect x="50" y="25" width="25" height="25" fill="#b6876b"/>
+  <rect x="100" y="25" width="25" height="25" fill="#b6876b"/>
+  <rect x="150" y="25" width="25" height="25" fill="#b6876b"/>
+  <rect x="25" y="50" width="25" height="25" fill="#b6876b"/>
+  <rect x="75" y="50" width="25" height="25" fill="#b6876b"/>
+  <rect x="125" y="50" width="25" height="25" fill="#b6876b"/>
+  <rect x="175" y="50" width="25" height="25" fill="#b6876b"/>
+  <rect x="0" y="75" width="25" height="25" fill="#b6876b"/>
+  <rect x="50" y="75" width="25" height="25" fill="#b6876b"/>
+  <rect x="100" y="75" width="25" height="25" fill="#b6876b"/>
+  <rect x="150" y="75" width="25" height="25" fill="#b6876b"/>
+  <rect x="25" y="100" width="25" height="25" fill="#b6876b"/>
+  <rect x="75" y="100" width="25" height="25" fill="#b6876b"/>
+  <rect x="125" y="100" width="25" height="25" fill="#b6876b"/>
+  <rect x="175" y="100" width="25" height="25" fill="#b6876b"/>
+  <rect x="0" y="125" width="25" height="25" fill="#b6876b"/>
+  <rect x="50" y="125" width="25" height="25" fill="#b6876b"/>
+  <rect x="100" y="125" width="25" height="25" fill="#b6876b"/>
+  <rect x="150" y="125" width="25" height="25" fill="#b6876b"/>
+  <rect x="25" y="150" width="25" height="25" fill="#b6876b"/>
+  <rect x="75" y="150" width="25" height="25" fill="#b6876b"/>
+  <rect x="125" y="150" width="25" height="25" fill="#b6876b"/>
+  <rect x="175" y="150" width="25" height="25" fill="#b6876b"/>
+  <rect x="0" y="175" width="25" height="25" fill="#b6876b"/>
+  <rect x="50" y="175" width="25" height="25" fill="#b6876b"/>
+  <rect x="100" y="175" width="25" height="25" fill="#b6876b"/>
+  <rect x="150" y="175" width="25" height="25" fill="#b6876b"/>
+  <text x="12.5" y="17" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">a8</text>
+  <text x="37.5" y="17" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">b8</text>
+  <text x="62.5" y="17" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">c8</text>
+  <text x="87.5" y="17" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">d8</text>
+  <text x="112.5" y="17" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">e8</text>
+  <text x="137.5" y="17" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">f8</text>
+  <text x="162.5" y="17" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">g8</text>
+  <text x="187.5" y="17" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">h8</text>
+  <text x="12.5" y="42" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">a7</text>
+  <text x="37.5" y="42" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">b7</text>
+  <text x="62.5" y="42" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">c7</text>
+  <text x="87.5" y="42" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">d7</text>
+  <text x="112.5" y="42" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">e7</text>
+  <text x="137.5" y="42" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">f7</text>
+  <text x="162.5" y="42" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">g7</text>
+  <text x="187.5" y="42" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">h7</text>
+  <text x="12.5" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">a6</text>
+  <text x="37.5" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">b6</text>
+  <text x="62.5" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">c6</text>
+  <text x="87.5" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">d6</text>
+  <text x="112.5" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">e6</text>
+  <text x="137.5" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">f6</text>
+  <text x="162.5" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">g6</text>
+  <text x="187.5" y="67" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">h6</text>
+  <text x="12.5" y="92" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">a5</text>
+  <text x="37.5" y="92" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">b5</text>
+  <text x="62.5" y="92" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">c5</text>
+  <text x="87.5" y="92" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">d5</text>
+  <text x="112.5" y="92" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">e5</text>
+  <text x="137.5" y="92" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">f5</text>
+  <text x="162.5" y="92" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">g5</text>
+  <text x="187.5" y="92" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">h5</text>
+  <text x="12.5" y="117" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">a4</text>
+  <text x="37.5" y="117" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">b4</text>
+  <text x="62.5" y="117" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">c4</text>
+  <text x="87.5" y="117" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">d4</text>
+  <text x="112.5" y="117" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">e4</text>
+  <text x="137.5" y="117" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">f4</text>
+  <text x="162.5" y="117" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">g4</text>
+  <text x="187.5" y="117" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">h4</text>
+  <text x="12.5" y="142" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">a3</text>
+  <text x="37.5" y="142" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">b3</text>
+  <text x="62.5" y="142" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">c3</text>
+  <text x="87.5" y="142" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">d3</text>
+  <text x="112.5" y="142" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">e3</text>
+  <text x="137.5" y="142" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">f3</text>
+  <text x="162.5" y="142" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">g3</text>
+  <text x="187.5" y="142" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">h3</text>
+  <text x="12.5" y="167" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">a2</text>
+  <text x="37.5" y="167" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">b2</text>
+  <text x="62.5" y="167" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">c2</text>
+  <text x="87.5" y="167" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">d2</text>
+  <text x="112.5" y="167" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">e2</text>
+  <text x="137.5" y="167" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">f2</text>
+  <text x="162.5" y="167" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">g2</text>
+  <text x="187.5" y="167" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">h2</text>
+  <text x="12.5" y="192" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">a1</text>
+  <text x="37.5" y="192" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">b1</text>
+  <text x="62.5" y="192" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">c1</text>
+  <text x="87.5" y="192" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">d1</text>
+  <text x="112.5" y="192" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">e1</text>
+  <text x="137.5" y="192" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">f1</text>
+  <text x="162.5" y="192" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">g1</text>
+  <text x="187.5" y="192" text-anchor="middle" font-family="system-ui, Arial, sans-serif" font-size="13" font-weight="700" fill="#000">h1</text>
+  <rect x="0.5" y="0.5" width="199" height="199" fill="none" stroke="#443e36" stroke-width="1"/>
+</svg>

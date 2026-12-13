@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="Treble Triad Inversions and Articulation">
+  <title>Treble Triad Inversions and Articulation</title>
+  <rect x="0.5" y="0.5" width="759" height="329" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="758" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="758" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Exercises 7.4 &amp; 7.5 Visual: Treble Triad Inversions &amp; Articulation Envelopes</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Keep bellows pressure 100% steady while fingers alone shape crisp staccato vs. singing legato</text>
+<rect x="20" y="68" width="350" height="242" rx="8" fill="#e1f3ea" stroke="#23704d" stroke-width="1.5"/>
+<text x="195" y="92" text-anchor="middle" font-size="12.2" font-weight="700" fill="#23704d">Exercise 7.4: C Major Triad Inversions</text>
+<rect x="34" y="108" width="322" height="52" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="46" y="128" font-size="10.5" font-weight="700" fill="#23704d">Root Position:</text>
+<text x="150" y="128" font-size="11" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">C – E – G</text>
+<text x="46" y="147" font-size="8.8" fill="#594e56">Fingers: 1 – 3 – 5 (Piano) / 2 – 3 – 4 (CBA)</text>
+<rect x="34" y="170" width="322" height="52" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="46" y="190" font-size="10.5" font-weight="700" fill="#23704d">1st Inversion:</text>
+<text x="150" y="190" font-size="11" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">E – G – C</text>
+<text x="46" y="209" font-size="8.8" fill="#594e56">Fingers: 1 – 2 – 5 (Piano) / 2 – 3 – 5 (CBA)</text>
+<rect x="34" y="232" width="322" height="52" rx="6" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="46" y="252" font-size="10.5" font-weight="700" fill="#23704d">2nd Inversion:</text>
+<text x="150" y="252" font-size="11" font-weight="700" fill="#1c161e" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">G – C – E</text>
+<text x="46" y="271" font-size="8.8" fill="#594e56">Fingers: 1 – 3 – 5 (Piano) / 2 – 4 – 5 (CBA)</text>
+<rect x="390" y="68" width="350" height="242" rx="8" fill="#f1e8f7" stroke="#6b4886" stroke-width="1.5"/>
+<text x="565" y="92" text-anchor="middle" font-size="12.2" font-weight="700" fill="#6b4886">Exercise 7.5: Legato vs. Staccato (Steady Air)</text>
+<rect x="404" y="106" width="322" height="188" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<text x="418" y="128" font-size="10" font-weight="700" fill="#23704d">LEGATO (Connected — 100% overlap release):</text>
+<rect x="420" y="138" width="71" height="24" rx="2" fill="#23704d"/>
+<text x="455" y="154" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">C</text>
+<rect x="492" y="138" width="71" height="24" rx="2" fill="#23704d"/>
+<text x="527" y="154" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">D</text>
+<rect x="564" y="138" width="71" height="24" rx="2" fill="#23704d"/>
+<text x="599" y="154" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">E</text>
+<rect x="636" y="138" width="71" height="24" rx="2" fill="#23704d"/>
+<text x="671" y="154" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">F</text>
+<text x="418" y="192" font-size="10" font-weight="700" fill="#a8263b">STACCATO (Crisp 25% tap — DO NOT pulse bellows!):</text>
+<rect x="420" y="202" width="24" height="24" rx="3" fill="#a8263b"/>
+<text x="432" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">C</text>
+<rect x="492" y="202" width="24" height="24" rx="3" fill="#a8263b"/>
+<text x="504" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">D</text>
+<rect x="564" y="202" width="24" height="24" rx="3" fill="#a8263b"/>
+<text x="576" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">E</text>
+<rect x="636" y="202" width="24" height="24" rx="3" fill="#a8263b"/>
+<text x="648" y="218" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">F</text>
+<line x1="420" y1="252" x2="708" y2="252" stroke="#2d5284" stroke-width="2.5"/>
+<text x="564" y="274" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2d5284">Constant steady bellows pull underneath BOTH rows!</text>
+  </g>
+</svg>

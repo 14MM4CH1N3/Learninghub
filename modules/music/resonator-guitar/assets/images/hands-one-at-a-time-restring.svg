@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Safe One-at-a-Time Resonator Guitar Restringing Workflow">
+  <title>Safe One-at-a-Time Resonator Guitar Restringing Workflow</title>
+  <defs>
+    <linearGradient id="hAlum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7fa"/>
+      <stop offset="50%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#96a0ac"/>
+    </linearGradient>
+    <linearGradient id="hBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c478"/>
+      <stop offset="50%" stop-color="#c95e1a"/>
+      <stop offset="100%" stop-color="#873c0d"/>
+    </linearGradient>
+    <linearGradient id="hWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="339" rx="10" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1d1619">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#221a1e"/>
+<rect x="1" y="42" width="758" height="11" fill="#221a1e"/>
+<rect x="1" y="51" width="758" height="3" fill="#c95e1a"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#fdf6ec">Exercise 9.1 Visual: Safe One-at-a-Time Restringing Workflow</text>
+<text x="20" y="43" font-size="11.5" fill="#d4c3b6">NEVER remove all 6 strings at once — keep 5 strings taut so the floating bridge and aluminum cone stay locked</text>
+
+    <rect x="20" y="68" width="720" height="148" rx="8" fill="#f1ebe0" stroke="#c95e1a" stroke-width="1.4"/>
+    <text x="36" y="90" font-size="12.5" font-weight="700" fill="#4a2a18">Why 5 Strings Must Always Stay Under Tension:</text>
+    <!-- Mini guitar top-down: Tuner posts left -> Nut -> Bridge/Cone -> Tailpiece right -->
+    <rect x="44" y="106" width="84" height="90" rx="6" fill="#4a2a18" stroke="#1d1619" stroke-width="1.5"/>
+    <text x="86" y="210" text-anchor="middle" font-size="9" font-weight="700" fill="#57484f">Tuner Posts</text>
+    <rect x="134" y="114" width="10" height="74" fill="#fffdf8" stroke="#1d1619" stroke-width="1.2"/>
+    <circle cx="486" cy="151" r="46" fill="url(#hAlum)" stroke="#1d1619" stroke-width="1.8"/>
+    <rect x="478" y="114" width="16" height="74" rx="4" fill="url(#hBrass)" stroke="#4a2a18" stroke-width="1.4"/>
+    <polygon points="622,126 672,134 672,168 622,176" fill="url(#hAlum)" stroke="#1d1619" stroke-width="1.6"/>
+    <text x="647" y="210" text-anchor="middle" font-size="9" font-weight="700" fill="#57484f">Tailpiece</text>
+    <line x1="106" y1="122.0" x2="640" y2="122.0" stroke="#257849" stroke-width="1.9"/><line x1="106" y1="133.5" x2="640" y2="133.5" stroke="#257849" stroke-width="1.9"/><line x1="106" y1="145.0" x2="640" y2="145.0" stroke="#bd3b2b" stroke-width="2.4" stroke-dasharray="6 4"/><line x1="106" y1="156.5" x2="640" y2="156.5" stroke="#257849" stroke-width="1.9"/><line x1="106" y1="168.0" x2="640" y2="168.0" stroke="#257849" stroke-width="1.9"/><line x1="106" y1="179.5" x2="640" y2="179.5" stroke="#257849" stroke-width="1.9"/>
+    <!-- Callout pills cleanly over empty neck space -->
+    <rect x="184" y="104" width="236" height="24" rx="5" fill="#dff2e6" stroke="#257849" stroke-width="1.1"/>
+    <text x="302" y="119" text-anchor="middle" font-size="9.5" font-weight="700" fill="#257849">5 Taut Strings Lock Floating Bridge &amp; Cone</text>
+
+    <rect x="194" y="168" width="216" height="24" rx="5" fill="#fae1dd" stroke="#bd3b2b" stroke-width="1.1"/>
+    <text x="302" y="183" text-anchor="middle" font-size="9.5" font-weight="700" fill="#bd3b2b">Swap ONLY 1 String at a Time!</text>
+
+    <text x="486" y="210" text-anchor="middle" font-size="9" font-weight="700" fill="#4a2a18">Floating Bridge</text>
+
+    <!-- 4-step strip below -->
+    <rect x="20" y="232" width="168" height="88" rx="7" fill="#fbead8" stroke="#c95e1a" stroke-width="1.4"/><text x="32" y="254" font-size="10.8" font-weight="700" fill="#c95e1a">1. Loosen &amp; Remove 1</text><text x="32" y="278" font-size="9.2" fill="#1d1619">Slack ONE old string and</text><text x="32" y="294" font-size="9.2" fill="#1d1619">unhook from tailpiece slot.</text><rect x="204" y="232" width="168" height="88" rx="7" fill="#e2edf7" stroke="#3b6594" stroke-width="1.4"/><text x="216" y="254" font-size="10.8" font-weight="700" fill="#3b6594">2. Anchor Ball-End</text><text x="216" y="278" font-size="9.2" fill="#1d1619">Hook new ball-end into slot;</text><text x="216" y="294" font-size="9.2" fill="#1d1619">guide over saddle notch.</text><rect x="388" y="232" width="168" height="88" rx="7" fill="#dcf2ef" stroke="#177c72" stroke-width="1.4"/><text x="400" y="254" font-size="10.8" font-weight="700" fill="#177c72">3. Wind 2–3 Wraps</text><text x="400" y="278" font-size="9.2" fill="#1d1619">Wind neatly DOWNWARD on</text><text x="400" y="294" font-size="9.2" fill="#1d1619">post; trim stray wire tail.</text><rect x="572" y="232" width="168" height="88" rx="7" fill="#dff2e6" stroke="#257849" stroke-width="1.4"/><text x="584" y="254" font-size="10.8" font-weight="700" fill="#257849">4. Tune UP &amp; Repeat</text><text x="584" y="278" font-size="9.2" fill="#1d1619">Bring new string to pitch,</text><text x="584" y="294" font-size="9.2" fill="#1d1619">then swap the next string!</text>
+  </g>
+</svg>

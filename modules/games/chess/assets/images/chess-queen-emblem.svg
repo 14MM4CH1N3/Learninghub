@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Chess emblem — half white, half black Queen">
+  <defs>
+    <clipPath id="crestClip"><rect x="6" y="6" width="116" height="116" rx="20"/></clipPath>
+    <clipPath id="leftHalf"><rect x="0" y="0" width="64" height="128"/></clipPath>
+    <clipPath id="rightHalf"><rect x="64" y="0" width="64" height="128"/></clipPath>
+    <linearGradient id="emeraldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b664a"/>
+      <stop offset="100%" stop-color="#153526"/>
+    </linearGradient>
+    <linearGradient id="ivoryGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3eee0"/>
+      <stop offset="100%" stop-color="#dfd5bc"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0d784"/>
+      <stop offset="55%" stop-color="#c9a227"/>
+      <stop offset="100%" stop-color="#8c6b14"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#crestClip)">
+    <rect x="4" y="4" width="60" height="120" fill="url(#emeraldGrad)"/>
+    <rect x="64" y="4" width="60" height="120" fill="url(#ivoryGrad)"/>
+  </g>
+  <rect x="5" y="5" width="118" height="118" rx="21" fill="none" stroke="url(#brass)" stroke-width="4.5"/>
+  <circle cx="64" cy="64" r="48" fill="none" stroke="url(#brass)" stroke-width="1.4" opacity="0.55"/>
+  <g clip-path="url(#leftHalf)">
+    <g transform="translate(17.2,17.2) scale(2.08)" fill="#fbf8f0" stroke="#141c17" stroke-width="1.45" stroke-linejoin="round">
+      
+      <circle cx="6" cy="12" r="2.6"/>
+      <circle cx="14" cy="9" r="2.6"/>
+      <circle cx="22.5" cy="7.5" r="2.8"/>
+      <circle cx="31" cy="9" r="2.6"/>
+      <circle cx="39" cy="12" r="2.6"/>
+      <path d="M9 26c8.5-1.5 21-1.5 27 0l2.5-12.5L31 25l-.3-14.1-5.2 13.6-3-14.5-3 14.5-5.2-13.6L14 25 6.5 13.5 9 26z"/>
+      <path d="M9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z"/>
+    
+    </g>
+    <g transform="translate(17.2,17.2) scale(2.08)" stroke="#1a241e">
+      
+      <path d="M11.5 30c3.5-1 18.5-1 22 0M12 33.5c6-1 15-1 21 0" fill="none" stroke-width="1.35" stroke-linecap="round"/>
+    
+    </g>
+  </g>
+  <g clip-path="url(#rightHalf)">
+    <g transform="translate(17.2,17.2) scale(2.08)" fill="#18201c" stroke="#101512" stroke-width="1.45" stroke-linejoin="round">
+      
+      <circle cx="6" cy="12" r="2.6"/>
+      <circle cx="14" cy="9" r="2.6"/>
+      <circle cx="22.5" cy="7.5" r="2.8"/>
+      <circle cx="31" cy="9" r="2.6"/>
+      <circle cx="39" cy="12" r="2.6"/>
+      <path d="M9 26c8.5-1.5 21-1.5 27 0l2.5-12.5L31 25l-.3-14.1-5.2 13.6-3-14.5-3 14.5-5.2-13.6L14 25 6.5 13.5 9 26z"/>
+      <path d="M9 26c0 2 1.5 2 2.5 4 1 1.5 1 1 .5 3.5-1.5 1-1.5 2.5-1.5 2.5-1.5 1.5.5 2.5.5 2.5 6.5 1 16.5 1 23 0 0 0 1.5-1 0-2.5 0 0 .5-1.5-1-2.5-.5-2.5-.5-2 .5-3.5 1-2 2.5-2 2.5-4-8.5-1.5-18.5-1.5-27 0z"/>
+    
+    </g>
+    <g transform="translate(17.2,17.2) scale(2.08)" stroke="#e6dec8">
+      
+      <path d="M11.5 30c3.5-1 18.5-1 22 0M12 33.5c6-1 15-1 21 0" fill="none" stroke-width="1.35" stroke-linecap="round"/>
+    
+    </g>
+  </g>
+  <line x1="64" y1="26" x2="64" y2="100" stroke="url(#brass)" stroke-width="1.2" opacity="0.65"/>
+</svg>

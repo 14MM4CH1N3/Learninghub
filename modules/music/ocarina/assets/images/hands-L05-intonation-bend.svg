@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 398" width="760" height="398" role="img" aria-label="Lesson 5 Long Tone Tuner and Acute Bend Drills">
+  <title>Lesson 5 Long Tone Tuner and Acute Bend Drills</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="397" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#6e5ba8"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Lesson 5 Step-by-Step Visual: Long-Tone Tuner Drill &amp; Acute Bend Sequence</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Build rock-solid pitch stability across 4-beat long tones and eliminate high-note breathiness</text>
+    <rect x="20" y="68" width="350" height="314" rx="8" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.5"/>
+    <text x="195" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#11445c">Ex 5.1: 4-Beat Long-Tone Calibration (60 BPM)</text>
+    <rect x="34" y="104" width="322" height="134" rx="6" fill="#ffffff" stroke="#1e6b8c"/>
+    <!-- 4 beat ruler -->
+    <text x="48" y="124" font-size="9.2" font-weight="700" fill="#1a2229">Beat 1 (Attack)   Beat 2 (Hold)   Beat 3 (Hold)   Beat 4 (Release)</text>
+    <rect x="48" y="134" width="294" height="34" rx="6" fill="#ddf2ec" stroke="#2e856e" stroke-width="1.6"/>
+    <line x1="121" y1="134" x2="121" y2="168" stroke="#2e856e" stroke-dasharray="3 2"/>
+    <line x1="195" y1="134" x2="195" y2="168" stroke="#2e856e" stroke-dasharray="3 2"/>
+    <line x1="268" y1="134" x2="268" y2="168" stroke="#2e856e" stroke-dasharray="3 2"/>
+    <line x1="54" y1="151" x2="336" y2="151" stroke="#2e856e" stroke-width="3"/>
+    <text x="195" y="186" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2e856e">Watch needle stay inside ±5¢ from Beat 1 to Beat 4!</text>
+    <text x="195" y="204" text-anchor="middle" font-size="8.6" fill="#b83b3b">Common flaw: Pitch sags flat on Beat 4 as lungs empty.</text>
+    <text x="195" y="220" text-anchor="middle" font-size="8.6" fill="#11445c">Fix: Stop note cleanly with tongue ("t") BEFORE air dies!</text>
+
+    <rect x="34" y="248" width="322" height="120" rx="6" fill="#ffffff" stroke="#d3c6b2"/>
+    <text x="48" y="268" font-size="9.8" font-weight="700" fill="#1a2229">Ex 5.4 Dynamic Pitch Compensation:</text>
+    <text x="48" y="286" font-size="9" fill="#1a2229">• Ocarina volume &amp; pitch are linked — loud = sharp!</text>
+    <text x="48" y="303" font-size="9" fill="#1a2229">• To play <tspan font-weight="700">softer (mp)</tspan> in tune: slightly shade/angle</text>
+    <text x="48" y="318" font-size="9" fill="#1a2229">  without collapsing core air speed.</text>
+    <text x="48" y="336" font-size="9" fill="#1a2229">• Keep phrase breath silent (open throat "Ah" inhale)</text>
+    <text x="48" y="352" font-size="9" fill="#1a2229">  on beat 4 of every 4-bar phrase (Ex 5.5).</text>
+
+    <!-- Right: Ex 5.3 Acute Bend Drill -->
+    <rect x="390" y="68" width="350" height="314" rx="8" fill="#ebe7f7" stroke="#6e5ba8" stroke-width="1.5"/>
+    <text x="565" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#6e5ba8">Ex 5.2–5.3: High D6–E6–F6 Acute Bend Drill</text>
+    <rect x="404" y="104" width="322" height="58" rx="6" fill="#ffffff" stroke="#c78524" stroke-width="1.3"/><text x="418" y="123" font-size="10" font-weight="700" fill="#c78524">Step 1: Play High E6 Upright</text><text x="418" y="139" font-size="8.7" fill="#1a2229">Listen closely: note often sounds airy or slightly w</text><text x="418" y="153" font-size="8.7" fill="#1a2229">eak unless overblown.</text><rect x="404" y="170" width="322" height="58" rx="6" fill="#ffffff" stroke="#6e5ba8" stroke-width="1.3"/><text x="418" y="189" font-size="10" font-weight="700" fill="#6e5ba8">Step 2: Sustain E6 &amp; Dip Forward</text><text x="418" y="205" font-size="8.7" fill="#1a2229">Keep blowing steadily while tilting torso/chin sligh</text><text x="418" y="219" font-size="8.7" fill="#1a2229">tly so voicing sits 5–10 cm from chest.</text><rect x="404" y="236" width="322" height="58" rx="6" fill="#ffffff" stroke="#2e856e" stroke-width="1.3"/><text x="418" y="255" font-size="10" font-weight="700" fill="#2e856e">Step 3: Hear Tone "Lock In"</text><text x="418" y="271" font-size="8.7" fill="#1a2229">Air hiss drops instantly and E6 rings pure and bell-</text><text x="418" y="285" font-size="8.7" fill="#1a2229">like at 0¢ on your tuner!</text><rect x="404" y="302" width="322" height="58" rx="6" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.3"/><text x="418" y="321" font-size="10" font-weight="700" fill="#1e6b8c">Step 4: Link C6 → D6 → E6 → F6</text><text x="418" y="337" font-size="8.7" fill="#1a2229">Begin smooth tuck on D6, deepest clear angle on F6, </text><text x="418" y="351" font-size="8.7" fill="#1a2229">then unbend smoothly descending.</text>
+  </g>
+</svg>

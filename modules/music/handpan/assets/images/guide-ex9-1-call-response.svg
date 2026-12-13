@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 368" width="760" height="368" role="img" aria-label="Exercise 9.1 Visual: Call-and-Response Improvisation (3 Notes + Ding)">
+  <title>Exercise 9.1 Visual: Call-and-Response Improvisation (3 Notes + Ding)</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="367" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 9.1 Visual: Call-and-Response Improvisation (3 Notes + Ding)</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Craft conversational musical phrases with space, rising questions, and grounded resolutions</text>
+    
+    <rect x="20" y="68" width="320" height="284" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <circle cx="180" cy="215" r="96" fill="#000000" opacity="0.14"/>
+<circle cx="180" cy="212" r="96" fill="#7f5b37" stroke="#182028" stroke-width="1.5"/>
+<circle cx="180" cy="212" r="91.5" fill="url(#panShell)" stroke="#8898aa" stroke-width="0.9"/>
+<circle cx="180" cy="212" r="86.48" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
+<circle cx="180" cy="212" r="29.78" fill="none" stroke="#9aa9b8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="180" cy="212" r="25.380000000000003" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="1.8"/>
+<circle cx="180" cy="212" r="10.659600000000001" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+<text x="180" y="211" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">D</text>
+<text x="180" y="222" text-anchor="middle" font-size="8" font-weight="600" fill="#fef3e2">D3</text>
+<g transform="translate(157.0,267.6) rotate(202.5)">
+<ellipse cx="0" cy="0" rx="20.4" ry="15.5" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="7.4" ry="5.6" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="157.0" y="266.6" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">1</text>
+<text x="157.0" y="275.8" text-anchor="middle" font-size="7.2" font-weight="600" fill="#e6edf5">A3</text>
+<g transform="translate(203.0,267.6) rotate(157.5)">
+<ellipse cx="0" cy="0" rx="19.6" ry="15.1" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="7.1" ry="5.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="203.0" y="266.6" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">2</text>
+<text x="203.0" y="275.8" text-anchor="middle" font-size="7.2" font-weight="600" fill="#e6edf5">Bb3</text>
+<g transform="translate(124.4,235.0) rotate(247.5)">
+<ellipse cx="0" cy="0" rx="18.4" ry="14.3" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="6.6" ry="5.1" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="124.4" y="234.0" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">3</text>
+<text x="124.4" y="243.2" text-anchor="middle" font-size="7.2" font-weight="600" fill="#e6edf5">C4</text>
+<g transform="translate(235.6,235.0) rotate(112.5)">
+<ellipse cx="0" cy="0" rx="17.6" ry="13.9" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.3" ry="5.0" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="235.6" y="234.0" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">4</text>
+<text x="235.6" y="243.2" text-anchor="middle" font-size="7.2" font-weight="600" fill="#e6edf5">D4</text>
+<g transform="translate(124.4,189.0) rotate(292.5)">
+<ellipse cx="0" cy="0" rx="16.8" ry="13.1" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="6.0" ry="4.7" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="124.4" y="188.0" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">5</text>
+<text x="124.4" y="197.2" text-anchor="middle" font-size="7.2" font-weight="600" fill="#e6edf5">E4</text>
+<g transform="translate(235.6,189.0) rotate(427.5)">
+<ellipse cx="0" cy="0" rx="15.9" ry="12.7" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.7" ry="4.6" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="235.6" y="188.0" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">6</text>
+<text x="235.6" y="197.2" text-anchor="middle" font-size="7.2" font-weight="600" fill="#e6edf5">F4</text>
+<g transform="translate(157.0,156.4) rotate(337.5)">
+<ellipse cx="0" cy="0" rx="15.1" ry="11.9" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.4" ry="4.3" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="157.0" y="155.4" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">7</text>
+<text x="157.0" y="164.6" text-anchor="middle" font-size="7.2" font-weight="600" fill="#e6edf5">G4</text>
+<g transform="translate(203.0,156.4) rotate(382.5)">
+<ellipse cx="0" cy="0" rx="14.3" ry="11.4" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.1" ry="4.1" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="203.0" y="155.4" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">8</text>
+<text x="203.0" y="164.6" text-anchor="middle" font-size="7.2" font-weight="600" fill="#e6edf5">A4</text>
+    <text x="180" y="336" text-anchor="middle" font-size="9.4" font-weight="700" fill="#7d4916">Restricted Palette: ONLY Ding + Notes 1, 4, 6!</text>
+
+    <rect x="356" y="68" width="384" height="284" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <text x="548" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#19212a">4-Bar Call &amp; Response Conversation</text>
+
+    <rect x="372" y="108" width="352" height="52" rx="6" fill="#e2f3f3" stroke="#1d7a7d"/>
+    <text x="384" y="126" font-size="10" font-weight="800" fill="#1d7a7d">Bar 1 — QUESTION (Rising):  D → 1 → 4 → 6</text>
+    <text x="384" y="144" font-size="9" fill="#19212a">End on Note 6 (F4) — feels open, asking a question.</text>
+
+    <rect x="372" y="168" width="352" height="40" rx="6" fill="#f4f2ee" stroke="#d8cfc2" stroke-dasharray="4 3"/>
+    <text x="548" y="192" text-anchor="middle" font-size="10" font-weight="700" fill="#4f5c69">Bar 2 — BREATH &amp; SILENCE (Let overtones ring for 4 beats!)</text>
+
+    <rect x="372" y="216" width="352" height="52" rx="6" fill="#f8ece0" stroke="#c87d32"/>
+    <text x="384" y="234" font-size="10" font-weight="800" fill="#7d4916">Bar 3 — ANSWER (Resolving):  6 → 4 → 1 → D</text>
+    <text x="384" y="252" font-size="9" fill="#19212a">Return home to Ding (D3) — feels grounded and complete.</text>
+
+    <rect x="372" y="276" width="352" height="60" rx="6" fill="#e1f3ea" stroke="#257852"/>
+    <text x="548" y="296" text-anchor="middle" font-size="9.6" font-weight="700" fill="#257852">Why Fewer Notes Make Better Music:</text>
+    <text x="548" y="314" text-anchor="middle" font-size="9" fill="#19212a">Limiting pitches forces you to invent memorable rhythm,</text>
+    <text x="548" y="327" text-anchor="middle" font-size="9" fill="#19212a">dynamics, and phrasing instead of wandering aimlessly.</text>
+    
+  </g>
+</svg>

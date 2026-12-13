@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 398" width="760" height="398" role="img" aria-label="Ocarina Condensation Clearing and Material Care">
+  <title>Ocarina Condensation Clearing and Material Care</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="397" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#2e856e"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Clearing Windway Condensation &amp; Material Care Guide</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Warm breath condenses inside cool windways — clear droplets safely without ever scratching the labium</text>
+    <rect x="20" y="68" width="352" height="314" rx="8" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.5"/>
+    <text x="196" y="91" text-anchor="middle" font-size="12.5" font-weight="700" fill="#11445c">1. Quick Windway Condensation Clear</text>
+    <rect x="34" y="104" width="324" height="106" rx="6" fill="#ffffff" stroke="#1e6b8c"/>
+    <!-- Mini cutaway showing droplet + finger covering voicing window -->
+    <polygon points="56,162 178,130 184,146 62,178" fill="#d9a075" stroke="#873b18" stroke-width="1.4"/>
+    <polygon points="58,167 176,136 179,143 61,174" fill="#ffffff"/>
+    <!-- Blue water droplet inside windway -->
+    <circle cx="132" cy="151" r="5" fill="#2c9bd4"/>
+    <text x="132" y="124" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1e6b8c">Trapped water droplet</text>
+    <!-- Finger pressing over voicing window -->
+    <ellipse cx="192" cy="166" rx="16" ry="10" fill="#f0c8a8" stroke="#873b18" stroke-width="1.4"/>
+    <text x="272" y="138" text-anchor="middle" font-size="9.2" font-weight="700" fill="#11445c">Sharp Silent Puff</text>
+    <text x="272" y="154" text-anchor="middle" font-size="8.5" fill="#1a2229">1. Cover voicing window</text>
+    <text x="272" y="167" text-anchor="middle" font-size="8.5" fill="#1a2229">   firmly with 1 finger.</text>
+    <text x="272" y="180" text-anchor="middle" font-size="8.5" fill="#1a2229">2. Blow 1 crisp short puff</text>
+    <text x="272" y="193" text-anchor="middle" font-size="8.5" fill="#1a2229">   to clear droplet into chamber.</text>
+
+    <rect x="34" y="220" width="324" height="72" rx="6" fill="#ddf2ec" stroke="#2e856e"/>
+    <text x="48" y="239" font-size="10" font-weight="700" fill="#2e856e">✓ Safe Paper-Strip Wicking &amp; Prevention</text>
+    <text x="48" y="256" font-size="8.9" fill="#1a2229">• Warm instrument in hands 60 sec before playing.</text>
+    <text x="48" y="271" font-size="8.9" fill="#1a2229">• Slide thin unprinted paper strip gently into windway</text>
+    <text x="48" y="284" font-size="8.9" fill="#1a2229">  to blot moisture (stops short of the sharp labium).</text>
+
+    <rect x="34" y="302" width="324" height="66" rx="6" fill="#fae2e2" stroke="#b83b3b"/>
+    <text x="48" y="321" font-size="10" font-weight="700" fill="#b83b3b">✗ NEVER Insert Metal, Pins, or Hard Brushes!</text>
+    <text x="48" y="338" font-size="8.9" fill="#1a2229">Even a tiny scratch on the labium wedge permanently</text>
+    <text x="48" y="353" font-size="8.9" fill="#1a2229">creates permanent breath hiss and ruins intonation.</text>
+
+    <!-- Right: Material Care Matrix -->
+    <rect x="388" y="68" width="352" height="314" rx="8" fill="#f2eadb" stroke="#d3c6b2" stroke-width="1.4"/>
+    <text x="564" y="91" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1a2229">2. Care by Instrument Material</text>
+    <rect x="402" y="104" width="324" height="60" rx="6" fill="#dceef6" stroke="#1e6b8c"/><text x="414" y="122" font-size="10" font-weight="700" fill="#1a2229">Glazed Ceramic / Porcelain</text><text x="414" y="138" font-size="8.7" fill="#1a2229">• Wipe mouthpiece with damp cloth or alcohol wipe.</text><text x="414" y="153" font-size="8.7" fill="#4d5d6b">• Avoid dropping (use neck cord/padded pouch); never dishwash.</text><rect x="402" y="172" width="324" height="60" rx="6" fill="#f9e6db" stroke="#c45d2c"/><text x="414" y="190" font-size="10" font-weight="700" fill="#1a2229">Unglazed Terracotta / Straw-Fired</text><text x="414" y="206" font-size="8.7" fill="#1a2229">• Porous clay absorbs moisture naturally — air dry standing up.</text><text x="414" y="221" font-size="8.7" fill="#4d5d6b">• NEVER soak in water or use soap (traps moisture &amp; breeds mold).</text><rect x="402" y="240" width="324" height="60" rx="6" fill="#ddf2ec" stroke="#2e856e"/><text x="414" y="258" font-size="10" font-weight="700" fill="#1a2229">ABS / Polycarbonate Plastic</text><text x="414" y="274" font-size="8.7" fill="#1a2229">• Wash gently in lukewarm mild soapy water; rinse &amp; air dry.</text><text x="414" y="289" font-size="8.7" fill="#4d5d6b">• Ideal for travel, cold weather, and condensation-prone climates.</text><rect x="402" y="308" width="324" height="60" rx="6" fill="#fbf0d9" stroke="#c78524"/><text x="414" y="326" font-size="10" font-weight="700" fill="#1a2229">Hardwood (Maple, Pear, Walnut)</text><text x="414" y="342" font-size="8.7" fill="#1a2229">• Wipe dry immediately after playing; never submerge in water.</text><text x="414" y="357" font-size="8.7" fill="#4d5d6b">• Oil sparingly with maker-approved bore oil; avoid dry heaters.</text>
+  </g>
+</svg>

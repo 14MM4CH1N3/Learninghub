@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img">
+  <title>Debt Avalanche vs Debt Snowball Repayment Comparison</title>
+  
+  <rect x="0" y="0" width="760" height="340" rx="8" fill="#faf6ec"/>
+  <rect x="6" y="6" width="748" height="328" rx="5" fill="none" stroke="#c5b592" stroke-width="1.2"/>
+  <line x1="24" y1="62" x2="736" y2="62" stroke="#9c7624" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="736" y2="66" stroke="#c5b592" stroke-width="0.8"/>
+  <text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#17241e">Debt Avalanche vs. Debt Snowball</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475a50">Both pay minimums on all debts and roll freed payments into the next target</text>
+
+
+  <rect x="28" y="84" width="342" height="232" rx="6" fill="#f0e9d8" stroke="#1f6a52" stroke-width="1.5"/>
+  <rect x="28" y="84" width="342" height="34" rx="6" fill="#1f6a52"/>
+  <text x="199" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#ffffff">Debt Avalanche (Highest APR First)</text>
+  <text x="44" y="138" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#17241e">Target Order (by interest rate):</text>
+  <rect x="44" y="148" width="310" height="30" rx="3" fill="#f4dedb" stroke="#9c4338" stroke-width="1"/>
+  <text x="54" y="167" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9c4338">1st: Card A &#8212; 24.9% APR ($4,200)</text>
+  <rect x="44" y="184" width="310" height="30" rx="3" fill="#f7ebd2" stroke="#9c7624" stroke-width="1"/>
+  <text x="54" y="203" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#17241e">2nd: Card B &#8212; 18.5% APR ($1,100)</text>
+  <rect x="44" y="220" width="310" height="30" rx="3" fill="#dcebf4" stroke="#2a5d7c" stroke-width="1"/>
+  <text x="54" y="239" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2a5d7c">3rd: Auto   &#8212; 6.2% APR ($6,500)</text>
+  <text x="44" y="274" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#124233">Lowest total interest paid &amp; fastest payoff</text>
+  <text x="44" y="294" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">Trade-off: first account may take longer to close.</text>
+
+  <rect x="390" y="84" width="342" height="232" rx="6" fill="#f0e9d8" stroke="#2a5d7c" stroke-width="1.5"/>
+  <rect x="390" y="84" width="342" height="34" rx="6" fill="#2a5d7c"/>
+  <text x="561" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="700" fill="#ffffff">Debt Snowball (Smallest Balance First)</text>
+  <text x="406" y="138" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#17241e">Target Order (by balance size):</text>
+  <rect x="406" y="148" width="310" height="30" rx="3" fill="#f7ebd2" stroke="#9c7624" stroke-width="1"/>
+  <text x="416" y="167" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#17241e">1st: Card B &#8212; $1,100 (18.5% APR)</text>
+  <rect x="406" y="184" width="310" height="30" rx="3" fill="#f4dedb" stroke="#9c4338" stroke-width="1"/>
+  <text x="416" y="203" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#9c4338">2nd: Card A &#8212; $4,200 (24.9% APR)</text>
+  <rect x="406" y="220" width="310" height="30" rx="3" fill="#dcebf4" stroke="#2a5d7c" stroke-width="1"/>
+  <text x="416" y="239" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#2a5d7c">3rd: Auto   &#8212; $6,500 (6.2% APR)</text>
+  <text x="406" y="274" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#2a5d7c">Quickest early win &amp; cash-flow relief</text>
+  <text x="406" y="294" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">Trade-off: slightly more interest than Avalanche.</text>
+</svg>

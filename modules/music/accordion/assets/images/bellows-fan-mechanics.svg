@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" role="img" aria-label="Bellows Fan Mechanics and Smooth Reversals">
+  <title>Bellows Fan Mechanics and Smooth Reversals</title>
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9354d"/>
+      <stop offset="55%" stop-color="#9e2034"/>
+      <stop offset="100%" stop-color="#6b1322"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d184"/>
+      <stop offset="50%" stop-color="#c88a22"/>
+      <stop offset="100%" stop-color="#87560d"/>
+    </linearGradient>
+    <linearGradient id="pearlGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e8edf2"/>
+      <stop offset="100%" stop-color="#c2ccd6"/>
+    </linearGradient>
+    <linearGradient id="bellowsGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#221d24"/>
+      <stop offset="50%" stop-color="#3a323e"/>
+      <stop offset="100%" stop-color="#1a151c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="799" height="379" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="798" height="54" rx="9" fill="#1c161e"/>
+    <rect x="1" y="44" width="798" height="11" fill="#1c161e"/>
+    <rect x="1" y="53" width="798" height="3" fill="#a8263b"/>
+    <text x="20" y="26" font-size="16" font-weight="700" fill="#fdf6ec">Bellows Control: The Top-Opening Fan Motion &amp; Silent Reversals</text>
+    <text x="20" y="44" font-size="11.5" fill="#d8c8be">The bellows are the lungs of the accordion — open in a V-shaped fan pivoting from the bottom corner</text>
+<rect x="20" y="72" width="460" height="288" rx="8" fill="#fbf0d9" stroke="#b87918" stroke-width="1.5"/>
+<text x="250" y="96" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b87918">Top-Opening "Fan / Book" Bellows Geometry</text>
+<rect x="34" y="108" width="432" height="176" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<rect x="280" y="130" width="38" height="122" rx="5" fill="url(#crimsonGrad)" stroke="#1c161e" stroke-width="1.5"/>
+<polygon points="280,136 168,120 220,250 280,250" fill="#2e2633" stroke="#e5b869" stroke-width="1.8"/>
+<line x1="261.3" y1="133.3" x2="270.0" y2="250" stroke="#e5b869" stroke-width="1.2"/>
+<line x1="242.7" y1="130.7" x2="260.0" y2="250" stroke="#e5b869" stroke-width="1.2"/>
+<line x1="224.0" y1="128.0" x2="250.0" y2="250" stroke="#e5b869" stroke-width="1.2"/>
+<line x1="205.3" y1="125.3" x2="240.0" y2="250" stroke="#e5b869" stroke-width="1.2"/>
+<line x1="186.7" y1="122.7" x2="230.0" y2="250" stroke="#e5b869" stroke-width="1.2"/>
+<g transform="translate(154,122) rotate(-22)"><rect x="0" y="0" width="34" height="126" rx="5" fill="url(#crimsonGrad)" stroke="#1c161e" stroke-width="1.5"/></g>
+<circle cx="250" cy="252" r="7" fill="#23704d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="250" y="274" text-anchor="middle" font-size="9.5" font-weight="700" fill="#23704d">Bottom Pivot Point (Stays Compact)</text>
+<path d="M268,118 Q216,104 166,114" fill="none" stroke="#a8263b" stroke-width="2.4"/>
+<polygon points="160,115 170,109 170,120" fill="#a8263b"/>
+<text x="218" y="102" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a8263b">Top opens wide (Gravity helps!)</text>
+<rect x="330" y="132" width="126" height="114" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="340" y="150" font-size="9.5" font-weight="700" fill="#1c161e">Why Fan Opening?</text>
+<text x="340" y="167" font-size="8.6" fill="#594e56">1. Gravity assists</text>
+<text x="348" y="179" font-size="8.6" fill="#594e56">smooth steady pull.</text>
+<text x="340" y="196" font-size="8.6" fill="#594e56">2. Prevents bellows</text>
+<text x="348" y="208" font-size="8.6" fill="#594e56">sagging onto knees.</text>
+<text x="340" y="225" font-size="8.6" fill="#594e56">3. Keeps treble still</text>
+<text x="348" y="237" font-size="8.6" fill="#594e56">against your chest.</text>
+<text x="36" y="304" font-size="10" font-weight="700" fill="#1c161e">Air Pressure = Volume &amp; Articulation:</text>
+<text x="36" y="322" font-size="9.5" fill="#1c161e">• Pressing a key harder does NOT make it louder — ONLY bellows pressure controls volume.</text>
+<text x="36" y="339" font-size="9.5" fill="#1c161e">• Never push/pull the bellows while NO key or air valve is open (strains wax &amp; gaskets).</text>
+<rect x="496" y="72" width="284" height="288" rx="8" fill="#e0f2f2" stroke="#1d7373" stroke-width="1.5"/>
+<text x="638" y="96" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d7373">Smooth Reversals &amp; Dynamics</text>
+<rect x="510" y="108" width="256" height="176" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<text x="522" y="126" font-size="9.4" font-weight="700" fill="#a8263b">BAD: Jerky reversal (gap + spike)</text>
+<polyline points="522,162 612,162 622,174 632,140 644,162 752,162" fill="none" stroke="#a8263b" stroke-width="2.2"/>
+<text x="632" y="135" text-anchor="middle" font-size="8.2" fill="#a8263b">Harsh "hiccup"</text>
+<text x="522" y="200" font-size="9.4" font-weight="700" fill="#23704d">GOOD: Reverse cleanly on phrase/rest</text>
+<path d="M522,248 Q575,216 626,248 Q686,216 752,248" fill="none" stroke="#23704d" stroke-width="2.5"/>
+<line x1="626" y1="210" x2="626" y2="262" stroke="#2d5284" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="572" y="268" text-anchor="middle" font-size="8.6" font-weight="700" fill="#2d5284">PULL (Phrase 1)</text>
+<text x="690" y="268" text-anchor="middle" font-size="8.6" font-weight="700" fill="#b87918">PUSH (Phrase 2)</text>
+<text x="512" y="304" font-size="9.6" font-weight="700" fill="#1c161e">Essential Techniques:</text>
+<text x="512" y="321" font-size="9.2" fill="#1c161e">• Reversals: change direction between phrases.</text>
+<text x="512" y="337" font-size="9.2" fill="#1c161e">• Air button: silent reset before running empty.</text>
+<text x="512" y="353" font-size="9.2" fill="#1c161e">• Bellows shake: rapid wrist push/pull pulses.</text>
+  </g>
+</svg>

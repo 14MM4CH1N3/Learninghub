@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 384" width="760" height="384" role="img" aria-label="Exercise 5.3 Visual: Left/Right Hand Equality &amp; Tone Matching">
+  <title>Exercise 5.3 Visual: Left/Right Hand Equality &amp; Tone Matching</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="383" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 5.3 Visual: Left/Right Hand Equality &amp; Tone Matching</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Match rebound height, strike spot, and volume across symmetrical left and right tonefield pairs</text>
+    
+    <text x="34" y="88" font-size="11.2" font-weight="700" fill="#19212a">Play 8 steady alternating strokes (L-R-L-R-L-R-L-R) on each matched left/right pair:</text>
+    
+        <rect x="34" y="104" width="692" height="44" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="44" y="112" width="78" height="28" rx="5" fill="#161d26"/>
+        <text x="83" y="130" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">Pair 1</text>
+        <text x="142" y="130" font-size="10.5" font-weight="700" fill="#19212a">1 (L) ↔ 2 (R)</text>
+        <!-- Equal meters -->
+        <text x="278" y="122" font-size="8.6" font-weight="700" fill="#1d7a7d">LEFT</text>
+        <rect x="314" y="113" width="118" height="10" rx="5" fill="#1d7a7d"/>
+        <text x="278" y="138" font-size="8.6" font-weight="700" fill="#c87d32">RIGHT</text>
+        <rect x="314" y="129" width="118" height="10" rx="5" fill="#c87d32"/>
+        <text x="454" y="130" font-size="9.6" font-weight="700" fill="#257852">= Match Volume &amp; Brightness!</text>
+        <text x="646" y="130" font-size="9" fill="#4f5c69">(Low Warmth)</text>
+        
+        <rect x="34" y="158" width="692" height="44" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="44" y="166" width="78" height="28" rx="5" fill="#161d26"/>
+        <text x="83" y="184" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">Pair 2</text>
+        <text x="142" y="184" font-size="10.5" font-weight="700" fill="#19212a">3 (L) ↔ 4 (R)</text>
+        <!-- Equal meters -->
+        <text x="278" y="176" font-size="8.6" font-weight="700" fill="#1d7a7d">LEFT</text>
+        <rect x="314" y="167" width="118" height="10" rx="5" fill="#1d7a7d"/>
+        <text x="278" y="192" font-size="8.6" font-weight="700" fill="#c87d32">RIGHT</text>
+        <rect x="314" y="183" width="118" height="10" rx="5" fill="#c87d32"/>
+        <text x="454" y="184" font-size="9.6" font-weight="700" fill="#257852">= Match Volume &amp; Brightness!</text>
+        <text x="646" y="184" font-size="9" fill="#4f5c69">(Mid Balance)</text>
+        
+        <rect x="34" y="212" width="692" height="44" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="44" y="220" width="78" height="28" rx="5" fill="#161d26"/>
+        <text x="83" y="238" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">Pair 3</text>
+        <text x="142" y="238" font-size="10.5" font-weight="700" fill="#19212a">5 (L) ↔ 6 (R)</text>
+        <!-- Equal meters -->
+        <text x="278" y="230" font-size="8.6" font-weight="700" fill="#1d7a7d">LEFT</text>
+        <rect x="314" y="221" width="118" height="10" rx="5" fill="#1d7a7d"/>
+        <text x="278" y="246" font-size="8.6" font-weight="700" fill="#c87d32">RIGHT</text>
+        <rect x="314" y="237" width="118" height="10" rx="5" fill="#c87d32"/>
+        <text x="454" y="238" font-size="9.6" font-weight="700" fill="#257852">= Match Volume &amp; Brightness!</text>
+        <text x="646" y="238" font-size="9" fill="#4f5c69">(Upper Clarity)</text>
+        
+        <rect x="34" y="266" width="692" height="44" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="44" y="274" width="78" height="28" rx="5" fill="#161d26"/>
+        <text x="83" y="292" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">Pair 4</text>
+        <text x="142" y="292" font-size="10.5" font-weight="700" fill="#19212a">7 (L) ↔ 8 (R)</text>
+        <!-- Equal meters -->
+        <text x="278" y="284" font-size="8.6" font-weight="700" fill="#1d7a7d">LEFT</text>
+        <rect x="314" y="275" width="118" height="10" rx="5" fill="#1d7a7d"/>
+        <text x="278" y="300" font-size="8.6" font-weight="700" fill="#c87d32">RIGHT</text>
+        <rect x="314" y="291" width="118" height="10" rx="5" fill="#c87d32"/>
+        <text x="454" y="292" font-size="9.6" font-weight="700" fill="#257852">= Match Volume &amp; Brightness!</text>
+        <text x="646" y="292" font-size="9" fill="#4f5c69">(High Precision)</text>
+        
+    <rect x="34" y="326" width="692" height="44" rx="6" fill="#e2f3f3" stroke="#1d7a7d"/>
+    <text x="380" y="345" text-anchor="middle" font-size="9.8" font-weight="700" fill="#1d7a7d">Weak-Hand Cure: Start every second bar with your non-dominant hand leading (L-R-L-R instead of R-L-R-L).</text>
+    <text x="380" y="361" text-anchor="middle" font-size="9.2" fill="#19212a">Close your eyes—a listener should not be able to tell which hand is your dominant hand!</text>
+    
+  </g>
+</svg>

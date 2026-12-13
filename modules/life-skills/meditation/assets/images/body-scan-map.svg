@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 354" width="780" height="354" role="img" aria-label="The MBSR Body Scan Sequence from Feet to Crown">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="352" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">The MBSR Body Scan Sequence</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">Systematic, non-judgmental somatic investigation from toes to crown (Jon Kabat-Zinn / MBSR)</text>
+
+  <!-- Horizontal supine body outline -->
+  <rect x="34" y="84" width="712" height="148" rx="12" fill="#ffffff" stroke="#d0cabd" stroke-width="1.5"/>
+  <!-- Soft scan wave arrow -->
+  <path d="M 80 112 L 690 112" fill="none" stroke="#4a735c" stroke-width="2.5" marker-end="url(#arrSage)"/>
+  <text x="385" y="104" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#2f5740">Direction of Curiously Moving Attention (10–30 minutes)</text>
+
+  <!-- 6 sequential region pills -->
+  <rect x="52" y="132" width="98" height="78" rx="10" fill="#e5efe9" stroke="#4a735c" stroke-width="1.6"/>
+  <text x="101" y="156" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#244030">1. Feet &amp; Toes</text>
+  <text x="101" y="176" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#324a3c">Contact, warmth,</text>
+  <text x="101" y="192" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#324a3c">tingling, air</text>
+
+  <rect x="166" y="132" width="98" height="78" rx="10" fill="#e6eff3" stroke="#3d6b7a" stroke-width="1.6"/>
+  <text x="215" y="156" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#244854">2. Legs</text>
+  <text x="215" y="176" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#2c414a">Calves, knees,</text>
+  <text x="215" y="192" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#2c414a">thighs, weight</text>
+
+  <rect x="280" y="132" width="98" height="78" rx="10" fill="#f3eee0" stroke="#8a6d3b" stroke-width="1.6"/>
+  <text x="329" y="156" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#5e4822">3. Pelvis &amp; Belly</text>
+  <text x="329" y="176" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#473a22">Hips, low back,</text>
+  <text x="329" y="192" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#473a22">breath movement</text>
+
+  <rect x="394" y="132" width="98" height="78" rx="10" fill="#f5eae7" stroke="#9a5d52" stroke-width="1.6"/>
+  <text x="443" y="156" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#6b3b33">4. Chest &amp; Back</text>
+  <text x="443" y="176" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#3d2724">Ribs, heartbeat,</text>
+  <text x="443" y="192" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#3d2724">shoulder blades</text>
+
+  <rect x="508" y="132" width="98" height="78" rx="10" fill="#eceef6" stroke="#5d6896" stroke-width="1.6"/>
+  <text x="557" y="156" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#323b61">5. Arms &amp; Hands</text>
+  <text x="557" y="176" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#2c334a">Shoulders, palms,</text>
+  <text x="557" y="192" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#2c334a">pulsing fingers</text>
+
+  <rect x="622" y="132" width="106" height="78" rx="10" fill="#ece9f4" stroke="#6b5a8a" stroke-width="1.6"/>
+  <text x="675" y="156" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#463861">6. Neck &amp; Head</text>
+  <text x="675" y="176" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#322942">Jaw, eyes, brow,</text>
+  <text x="675" y="192" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#322942">whole-body field</text>
+
+  <!-- Principles footer -->
+  <rect x="34" y="250" width="712" height="82" rx="10" fill="#e5efe9" stroke="#b9cfc2" stroke-width="1.5"/>
+  <text x="56" y="276" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#244030">Key MBSR Principle: Investigation, Not Forced Relaxation</text>
+  <text x="56" y="298" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#25332b">• Feeling nothing or numbness is a valid observation — simply notice the absence of sensation.</text>
+  <text x="56" y="318" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#25332b">• If lying flat triggers sleepiness or discomfort, practice seated in a chair or with eyes open.</text>
+
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 392" width="760" height="392" role="img" aria-label="Handpan Care, Oiling Routine &amp; Hazard Prevention">
+  <title>Handpan Care, Oiling Routine &amp; Hazard Prevention</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="391" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Handpan Care, Oiling Routine &amp; Hazard Prevention</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Protect nitrided, stainless, and ember steel against rust, moisture, and thermal detuning</text>
+    
+    
+        <rect x="20" y="72" width="170" height="148" rx="8" fill="#e2f3f3" stroke="#1d7a7d" stroke-width="1.5"/>
+        <circle cx="105" cy="102" r="18" fill="#1d7a7d"/>
+        <text x="105" y="108" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">1</text>
+        <text x="105" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#1d7a7d">Wipe After Play</text>
+        <text x="105" y="158" text-anchor="middle" font-size="9" fill="#19212a">Wash hands before playing.</text>
+        <text x="105" y="173" text-anchor="middle" font-size="9" fill="#19212a">Wipe top, rim &amp; bottom dry</text>
+        <text x="105" y="188" text-anchor="middle" font-size="9" fill="#19212a">with clean microfiber cloth.</text>
+        <line x1="192" y1="146" x2="202" y2="146" stroke="#4f5c69" stroke-width="2" marker-end="url(#arrInk)"/>
+        <rect x="204" y="72" width="170" height="148" rx="8" fill="#e7ebf8" stroke="#4a5c9e" stroke-width="1.5"/>
+        <circle cx="289" cy="102" r="18" fill="#4a5c9e"/>
+        <text x="289" y="108" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">2</text>
+        <text x="289" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#4a5c9e">Deep Clean First</text>
+        <text x="289" y="158" text-anchor="middle" font-size="9" fill="#19212a">Before oiling, wipe with</text>
+        <text x="289" y="173" text-anchor="middle" font-size="9" fill="#19212a">70% isopropyl alcohol to</text>
+        <text x="289" y="188" text-anchor="middle" font-size="9" fill="#19212a">remove sweat salts &amp; old oil.</text>
+        <line x1="376" y1="146" x2="386" y2="146" stroke="#4f5c69" stroke-width="2" marker-end="url(#arrInk)"/>
+        <rect x="388" y="72" width="170" height="148" rx="8" fill="#f8ece0" stroke="#c87d32" stroke-width="1.5"/>
+        <circle cx="473" cy="102" r="18" fill="#c87d32"/>
+        <text x="473" y="108" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">3</text>
+        <text x="473" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#c87d32">Apply 4–6 Drops</text>
+        <text x="473" y="158" text-anchor="middle" font-size="9" fill="#19212a">Use Phoenix, Ballistol, or</text>
+        <text x="473" y="173" text-anchor="middle" font-size="9" fill="#19212a">maker-approved oil on cloth.</text>
+        <text x="473" y="188" text-anchor="middle" font-size="9" fill="#19212a">Coat top, rim &amp; Gu lightly.</text>
+        <line x1="560" y1="146" x2="570" y2="146" stroke="#4f5c69" stroke-width="2" marker-end="url(#arrInk)"/>
+        <rect x="572" y="72" width="170" height="148" rx="8" fill="#e1f3ea" stroke="#257852" stroke-width="1.5"/>
+        <circle cx="657" cy="102" r="18" fill="#257852"/>
+        <text x="657" y="108" text-anchor="middle" font-size="14" font-weight="800" fill="#ffffff">4</text>
+        <text x="657" y="138" text-anchor="middle" font-size="11" font-weight="800" fill="#257852">Buff Bone-Dry</text>
+        <text x="657" y="158" text-anchor="middle" font-size="9" fill="#19212a">Buff off ALL excess oil with</text>
+        <text x="657" y="173" text-anchor="middle" font-size="9" fill="#19212a">a second dry microfiber so</text>
+        <text x="657" y="188" text-anchor="middle" font-size="9" fill="#19212a">dust &amp; lint never stick.</text>
+        
+    <rect x="20" y="236" width="720" height="140" rx="8" fill="#fae7e7" stroke="#b83d3d" stroke-width="1.5"/>
+    <text x="38" y="260" font-size="12" font-weight="800" fill="#b83d3d">⚠ Four Major Handpan Hazards (Prevent Rust &amp; Detuning)</text>
+    <text x="38" y="284" font-size="9.8" fill="#19212a">1. <tspan font-weight="700">Zipped Cases Trap Moisture:</tspan> Never store long-term inside a closed bag—let the steel breathe on a stand/shelf.</text>
+    <text x="38" y="306" font-size="9.8" fill="#19212a">2. <tspan font-weight="700">Thermal Shock &amp; Direct Sun:</tspan> Hot cars or blazing sun expand steel, stressing tonefields out of tune within minutes.</text>
+    <text x="38" y="328" font-size="9.8" fill="#19212a">3. <tspan font-weight="700">Heavy Impact / Mallets / Rings:</tspan> Never use drumsticks or wear metal rings; drop impacts require professional retuning.</text>
+    <text x="38" y="350" font-size="9.8" fill="#19212a">4. <tspan font-weight="700">DIY Hammering:</tspan> Never try to retune a sour note yourself—contact the original maker or a certified handpan tuner.</text>
+    
+  </g>
+</svg>

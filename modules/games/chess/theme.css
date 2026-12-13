@@ -1,0 +1,515 @@
+/* The look of chess, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="chess"> is set. */
+/* ==========================================================================
+   Chess Module Theme — Tournament Baize, Alabaster Ivory & Burnished Brass
+   Original theme designed specifically for the Chess Learning Hub module.
+   Full dark mode (:root), light mode (:root[data-theme="light"]), and print.
+   ========================================================================== */
+
+html[data-skin="chess"] {
+  color-scheme: dark;
+  --display: "Plex Serif", Georgia, "Palatino Linotype", "Book Antiqua", serif;
+  --body-font: "Plex Serif", Georgia, "Times New Roman", serif;
+  --ui-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Subtle dark tournament chessboard canvas */
+  --check-a: #0f1512;
+  --check-b: #131b16;
+  --sheet: #161f1a;
+  --band: #1c2821;
+
+  /* Typography */
+  --ink: #efeae0;
+  --ink-2: #b9c7be;
+  --ink-3: #8ea396;
+
+  /* Lines & accents */
+  --line: #2a3c32;
+  --line-2: #3d5748;
+  --link: #69c99b;
+  --focus: #e2be53;
+  --brass: #d4af37;
+  --brass-soft: rgba(212, 175, 55, 0.16);
+  --emerald-soft: rgba(45, 106, 79, 0.24);
+
+  /* Key caps & highlights */
+  --key-bg: #202f27;
+  --key-edge: #4e6e5c;
+  --mark: #5e4b14;
+  --frame: #3f5c4b;
+
+  /* Left navigation rail (dark) */
+  --rail: #0d1310;
+  --rail-2: #19241e;
+  --rail-ink: #efeae0;
+  --rail-ink-2: #9db2a5;
+  --rail-line: #27382e;
+
+  /* Picture mats & status */
+  --mat-a: #f3efe4;
+  --mat-b: #e2dccb;
+  --icon-bg: #ebe5d5;
+  --ok: #6ad39a;
+  --hue: #2d6a4f;
+}
+
+html[data-skin="chess"][data-theme="light"] {
+  color-scheme: light;
+  --check-a: #ece7da;
+  --check-b: #e3dccb;
+  --sheet: #fcfaf4;
+  --band: #f2ede0;
+
+  --ink: #17231c;
+  --ink-2: #3e5246;
+  --ink-3: #5b7063;
+
+  --line: #d4cebe;
+  --line-2: #b4baa8;
+  --link: #1f5c41;
+  --focus: #9a7411;
+  --brass: #9e7814;
+  --brass-soft: rgba(158, 120, 20, 0.12);
+  --emerald-soft: rgba(31, 92, 65, 0.10);
+
+  --key-bg: #ebe6d8;
+  --key-edge: #8d9a8e;
+  --mark: #f6df85;
+  --frame: #2b4738;
+
+  /* Left navigation rail (LIGHT — follows Dark mode toggle) */
+  --rail: #e7ebe0;
+  --rail-2: #d8e0d0;
+  --rail-ink: #17231c;
+  --rail-ink-2: #415548;
+  --rail-line: #bcc7b6;
+
+  --mat-a: #ffffff;
+  --mat-b: #eae4d4;
+  --icon-bg: #e7e1d0;
+  --ok: #1d6f42;
+  --hue: #2d6a4f;
+}
+
+@media print {
+  html[data-skin="chess"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f4f3ef;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #999999;
+    --link: #000000;
+    --frame: #333333;
+    --rail: #ffffff;
+    --rail-2: #eeeeee;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #999999;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Chess Canvas Backdrop: Large subtle 64px tournament board tiles
+   -------------------------------------------------------------------------- */
+:where(html[data-skin="chess"]) .canvas {
+  background-color: var(--check-a);
+  background-image:
+    linear-gradient(45deg, var(--check-b) 25%, transparent 25%),
+    linear-gradient(-45deg, var(--check-b) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--check-b) 75%),
+    linear-gradient(-45deg, transparent 75%, var(--check-b) 75%);
+  background-size: 64px 64px;
+  background-position: 0 0, 0 32px, 32px -32px, -32px 0;
+}
+
+/* --------------------------------------------------------------------------
+   Sheet, Hero & Cards — Refined Tournament Ledger Geometry (no pixel shadows)
+   -------------------------------------------------------------------------- */
+:where(html[data-skin="chess"]) .sheet {
+  border: 1px solid var(--line-2);
+  border-top: 4px solid var(--accent);
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.24);
+  font-family: var(--body-font);
+}
+
+html[data-skin="chess"][data-theme="light"] .sheet {
+  box-shadow: 0 8px 24px rgba(20, 38, 28, 0.09);
+}
+
+:where(html[data-skin="chess"]) .sheet-head {
+  border-bottom: 1px solid var(--line-2);
+  padding-bottom: 1rem;
+}
+
+:where(html[data-skin="chess"]) .sheet-head h1, :where(html[data-skin="chess"]) .module-hero h1, :where(html[data-skin="chess"]) .doc-body h2, :where(html[data-skin="chess"]) .guide-body h2, :where(html[data-skin="chess"]) .doc-body h3, :where(html[data-skin="chess"]) .guide-body h3 {
+  font-family: var(--display);
+  letter-spacing: -0.01em;
+}
+
+:where(html[data-skin="chess"]) .doc-body h2, :where(html[data-skin="chess"]) .guide-body h2 {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.35rem;
+}
+
+:where(html[data-skin="chess"]) .module-hero {
+  border: 1px solid var(--line-2);
+  border-top: 4px solid var(--brass);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(160deg, var(--sheet) 0%, var(--band) 100%);
+}
+
+html[data-skin="chess"][data-theme="light"] .module-hero {
+  box-shadow: 0 8px 24px rgba(23, 35, 28, 0.08);
+}
+
+:where(html[data-skin="chess"]) .card, :where(html[data-skin="chess"]) .lesson-card, :where(html[data-skin="chess"]) .chapter-card, :where(html[data-skin="chess"]) .practice, :where(html[data-skin="chess"]) .ex, :where(html[data-skin="chess"]) .startfrom, :where(html[data-skin="chess"]) .check {
+  border-width: 1px;
+  border-radius: 7px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+}
+
+html[data-skin="chess"][data-theme="light"] .card, html[data-skin="chess"][data-theme="light"] .lesson-card, html[data-skin="chess"][data-theme="light"] .chapter-card, html[data-skin="chess"][data-theme="light"] .practice, html[data-skin="chess"][data-theme="light"] .ex {
+  box-shadow: 0 2px 6px rgba(23, 35, 28, 0.06);
+}
+
+/* --------------------------------------------------------------------------
+   Buttons, Chips & Smooth Progress Bars (replacing stepped pixel bars)
+   -------------------------------------------------------------------------- */
+:where(html[data-skin="chess"]) .btn, :where(html[data-skin="chess"]) .bar-btn {
+  border-width: 1.5px;
+  border-radius: 6px;
+  box-shadow: none;
+  font-family: var(--ui-font);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+:where(html[data-skin="chess"]) .btn:hover, :where(html[data-skin="chess"]) .bar-btn:hover {
+  transform: translateY(-1px);
+}
+
+:where(html[data-skin="chess"]) .chip {
+  border-width: 1px;
+  border-radius: 999px;
+  font-family: var(--ui-font);
+  font-size: 0.82rem;
+  box-shadow: none;
+}
+
+:where(html[data-skin="chess"]) .bar {
+  border-width: 1px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--band);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.22);
+}
+
+:where(html[data-skin="chess"]) .bar::after {
+  display: none;
+}
+
+:where(html[data-skin="chess"]) .bar > i {
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--brass) 100%);
+}
+
+/* Exercise callouts */
+:where(html[data-skin="chess"]) .startfrom {
+  border-left: 4px solid var(--brass);
+  background: var(--brass-soft);
+}
+
+:where(html[data-skin="chess"]) .check {
+  border-left: 4px solid var(--ok);
+  background: var(--emerald-soft);
+}
+
+/* Sidebar refinement */
+:where(html[data-skin="chess"]) .rail {
+  border-right: 1px solid var(--rail-line);
+}
+
+:where(html[data-skin="chess"]) .rail-tabs button, :where(html[data-skin="chess"]) .rail-tabs a {
+  border-radius: 5px;
+  font-family: var(--ui-font);
+}
+
+/* --------------------------------------------------------------------------
+   Converted Docs Layout Safeguards & Chess Diagram Styling
+   -------------------------------------------------------------------------- */
+:where(html[data-skin="chess"]) .table-wrap {
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+
+:where(html[data-skin="chess"]) .table-wrap th {
+  white-space: normal;
+  font-family: var(--ui-font);
+  background: var(--band);
+}
+
+:where(html[data-skin="chess"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="chess"]) figure {
+  max-width: 100%;
+  margin: 1.25rem auto;
+}
+
+:where(html[data-skin="chess"]) figure.shot {
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  padding: 0.75rem;
+  background: var(--band);
+  text-align: center;
+}
+
+:where(html[data-skin="chess"]) figure.shot img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+:where(html[data-skin="chess"]) figure.shot figcaption {
+  margin-top: 0.6rem;
+  font-family: var(--ui-font);
+  font-size: 0.88rem;
+  color: var(--ink-2);
+}
+
+/* Official FIDE inline piece icons and compact board diagrams */
+:where(html[data-skin="chess"]) img.fide-piece {
+  display: inline-block;
+  vertical-align: middle;
+  width: 24px;
+  height: 24px;
+  margin: 0 2px;
+  background: #f5f2e8;
+  border-radius: 3px;
+  padding: 1px;
+  border: 1px solid var(--line-2);
+}
+
+:where(html[data-skin="chess"]) figure.fide-diagram {
+  display: inline-block;
+  margin: 0.75rem 0.9rem 0.75rem 0;
+  padding: 0.5rem;
+  background: #f5f2e8;
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  text-align: center;
+  vertical-align: top;
+}
+
+:where(html[data-skin="chess"]) figure.fide-diagram img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="chess"]) figure.fide-diagram figcaption {
+  margin-top: 0.35rem;
+  font-family: var(--ui-font);
+  font-size: 0.8rem;
+  color: #1f2e25;
+}
+
+:where(html[data-skin="chess"]) .chess-callout {
+  border: 1px solid var(--line-2);
+  border-left: 4px solid var(--brass);
+  background: var(--band);
+  border-radius: 6px;
+  padding: 0.85rem 1.05rem;
+  margin: 1rem 0;
+}
+
+:where(html[data-skin="chess"]) .chess-callout strong {
+  color: var(--ink);
+}
+
+/* Clickable Puzzle Hint & Solution Reveal Boxes (pure HTML5 <details>) */
+:where(html[data-skin="chess"]) details.puzzle-hint, :where(html[data-skin="chess"]) details.puzzle-reveal {
+  margin: 0.75rem 0 1.25rem;
+  border: 1px solid var(--line-2);
+  border-radius: 8px;
+  background: var(--band);
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+:where(html[data-skin="chess"]) details.puzzle-reveal {
+  border-left: 4px solid var(--brass);
+}
+
+:where(html[data-skin="chess"]) details.puzzle-hint {
+  border-left: 4px solid var(--accent);
+}
+
+:where(html[data-skin="chess"]) details.puzzle-hint > summary, :where(html[data-skin="chess"]) details.puzzle-reveal > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.72rem 1rem;
+  font-family: var(--ui-font);
+  font-weight: 700;
+  font-size: 0.94rem;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  user-select: none;
+}
+
+:where(html[data-skin="chess"]) details.puzzle-hint > summary::-webkit-details-marker, :where(html[data-skin="chess"]) details.puzzle-reveal > summary::-webkit-details-marker {
+  display: none;
+}
+
+:where(html[data-skin="chess"]) details.puzzle-hint > summary::before, :where(html[data-skin="chess"]) details.puzzle-reveal > summary::before {
+  content: "▸";
+  display: inline-block;
+  font-size: 1rem;
+  color: var(--brass);
+  transition: transform 0.15s ease;
+}
+
+:where(html[data-skin="chess"]) details.puzzle-hint > summary::before {
+  color: var(--link);
+}
+
+:where(html[data-skin="chess"]) details.puzzle-hint[open] > summary::before, :where(html[data-skin="chess"]) details.puzzle-reveal[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+:where(html[data-skin="chess"]) details.puzzle-hint > summary:hover, :where(html[data-skin="chess"]) details.puzzle-reveal > summary:hover {
+  background: var(--brass-soft);
+}
+
+:where(html[data-skin="chess"]) details.puzzle-hint > .reveal-body, :where(html[data-skin="chess"]) details.puzzle-reveal > .reveal-body {
+  padding: 0.85rem 1.1rem 1rem;
+  border-top: 1px solid var(--line);
+  background: var(--sheet);
+}
+
+:where(html[data-skin="chess"]) details.puzzle-reveal > .reveal-body p:first-child, :where(html[data-skin="chess"]) details.puzzle-hint > .reveal-body p:first-child {
+  margin-top: 0;
+}
+
+:where(html[data-skin="chess"]) details.puzzle-reveal > .reveal-body p:last-child, :where(html[data-skin="chess"]) details.puzzle-hint > .reveal-body p:last-child {
+  margin-bottom: 0;
+}
+
+:where(html[data-skin="chess"]) .puzzle-moves {
+  font-family: "Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-weight: 700;
+  color: var(--link);
+  background: var(--emerald-soft);
+  padding: 0.25rem 0.55rem;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+:where(html[data-skin="chess"]) .puzzle-card {
+  border: 1px solid var(--line-2);
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+  margin: 1.4rem 0;
+  background: var(--sheet);
+}
+
+/* Embedded Interactive Chess Lab (Guide exercises & Famous Puzzles) */
+:where(html[data-skin="chess"]) .chess-lab-wrap {
+  margin: 1rem 0 1.15rem;
+  border: 1.5px solid var(--line-2);
+  border-top: 3px solid var(--brass);
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--sheet);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
+
+html[data-skin="chess"][data-theme="light"] .chess-lab-wrap {
+  box-shadow: 0 4px 14px rgba(23, 35, 28, 0.08);
+}
+
+:where(html[data-skin="chess"]) iframe.chess-lab {
+  display: block;
+  width: 100%;
+  height: 445px;
+  border: 0;
+  background: transparent;
+}
+
+@media (max-width: 700px) {
+  :where(html[data-skin="chess"]) iframe.chess-lab {
+    height: 650px;
+  }
+}
+
+:where(html[data-skin="chess"]) details.puzzle-try {
+  margin: 0.75rem 0 0.85rem;
+  border: 1px solid var(--line-2);
+  border-left: 4px solid var(--ok);
+  border-radius: 8px;
+  background: var(--band);
+  overflow: hidden;
+}
+
+:where(html[data-skin="chess"]) details.puzzle-try > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.72rem 1rem;
+  font-family: var(--ui-font);
+  font-weight: 700;
+  font-size: 0.94rem;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  user-select: none;
+}
+
+:where(html[data-skin="chess"]) details.puzzle-try > summary::-webkit-details-marker {
+  display: none;
+}
+
+:where(html[data-skin="chess"]) details.puzzle-try > summary::before {
+  content: "♟";
+  display: inline-block;
+  font-size: 1.05rem;
+  color: var(--ok);
+}
+
+:where(html[data-skin="chess"]) details.puzzle-try > summary:hover {
+  background: var(--emerald-soft);
+}
+
+:where(html[data-skin="chess"]) details.puzzle-try .chess-lab-wrap {
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+:where(html[data-skin="chess"]) .page-source {
+  margin-top: 2rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.88rem;
+  color: var(--ink-2);
+}
+
+:where(html[data-skin="chess"]) code {
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+

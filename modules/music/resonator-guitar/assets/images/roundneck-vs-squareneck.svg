@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-label="Roundneck vs Squareneck Resonator Guitar">
+  <title>Roundneck vs Squareneck Resonator Guitar</title>
+  <defs>
+    <linearGradient id="alumGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="48%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#9ca6b2"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8be78"/>
+      <stop offset="50%" stop-color="#c47a2c"/>
+      <stop offset="100%" stop-color="#874c14"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="419" rx="10" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c1f24">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#22252a"/>
+<rect x="1" y="42" width="758" height="11" fill="#22252a"/>
+<rect x="1" y="51" width="758" height="3" fill="#b86f24"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#f7f4ee">Two Playing Styles: Roundneck Bottleneck vs. Squareneck Lap Steel</text>
+<text x="20" y="43" font-size="11.5" fill="#c7ccd4">Comparing posture, neck profile, string height, and left/right hand gear</text>
+
+    <rect x="20" y="70" width="350" height="330" rx="8" fill="#f7ebd6" stroke="#b86f24" stroke-width="1.5"/>
+    <text x="195" y="95" text-anchor="middle" font-size="14.5" font-weight="700" fill="#4a2a14">1. Roundneck — Bottleneck Slide Style</text>
+    <!-- Guitar angled slightly -->
+    <g transform="translate(55, 118) rotate(-10)">
+      <ellipse cx="75" cy="52" rx="54" ry="38" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.8"/>
+      <circle cx="68" cy="52" r="24" fill="url(#brassGrad)" stroke="#1c1f24" stroke-width="1.2"/>
+      <rect x="122" y="42" width="128" height="20" rx="2" fill="#4a2a14" stroke="#1c1f24" stroke-width="1.2"/>
+      <rect x="250" y="38" width="28" height="28" rx="3" fill="#8c5228"/>
+      <!-- Bottleneck tube on fretboard -->
+      <rect x="172" y="37" width="14" height="30" rx="5" fill="#7fd0e8" fill-opacity="0.72" stroke="#4b6278" stroke-width="2"/>
+    </g>
+    <!-- Neck cross-section -->
+    <rect x="38" y="218" width="142" height="72" rx="6" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+    <text x="109" y="234" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Rounded C / V Neck Profile</text>
+    <path d="M74,256 L144,256 C144,282 74,282 74,256 Z" fill="#c88d55" stroke="#4a2a14" stroke-width="1.8"/>
+    <rect x="74" y="250" width="70" height="6" fill="#2b2623"/>
+    <circle cx="88" cy="245" r="2" fill="#1c1f24"/><circle cx="109" cy="245" r="2" fill="#1c1f24"/><circle cx="130" cy="245" r="2" fill="#1c1f24"/>
+    <text x="109" y="285" text-anchor="middle" font-size="9.5" fill="#545b66">Low/Medium Action (frettable)</text>
+    <!-- Summary box -->
+    <rect x="190" y="218" width="164" height="72" rx="6" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+    <text x="200" y="235" font-size="10.5" font-weight="700" fill="#b86f24">Key Gear &amp; Tunings</text>
+    <text x="200" y="251" font-size="10" fill="#1c1f24">• Glass or Brass Bottleneck</text>
+    <text x="200" y="265" font-size="10" fill="#1c1f24">• Bare fingers or thumbpick</text>
+    <text x="200" y="279" font-size="10" fill="#1c1f24">• Open G (DGDGBD), Open D</text>
+    <!-- Bottom notes -->
+    <text x="38" y="314" font-size="11" font-weight="700" fill="#1c1f24">Held upright against torso (like a normal guitar)</text>
+    <text x="38" y="332" font-size="10.5" fill="#545b66">• Slide worn on ring or pinky; free fingers fret chords</text>
+    <text x="38" y="348" font-size="10.5" fill="#545b66">• Signature sound: Delta blues, Piedmont, roots rock</text>
+    <text x="38" y="364" font-size="10.5" fill="#545b66">• Usually Biscuit-bridge or Tricone (metal or wood body)</text>
+    <text x="38" y="384" font-size="10.5" font-weight="600" fill="#b86f24">Tip: Add a clip-on nut extender to try lap style!</text>
+    
+    <rect x="390" y="70" width="350" height="330" rx="8" fill="#e4edf5" stroke="#4b6278" stroke-width="1.5"/>
+    <text x="565" y="95" text-anchor="middle" font-size="14.5" font-weight="700" fill="#4b6278">2. Squareneck — Lap Steel / Dobro Style</text>
+    <!-- Guitar flat horizontally -->
+    <g transform="translate(425, 106)">
+      <ellipse cx="75" cy="48" rx="54" ry="38" fill="url(#woodGrad)" stroke="#1c1f24" stroke-width="1.8"/>
+      <circle cx="70" cy="48" r="24" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.4"/>
+      <rect x="122" y="37" width="128" height="22" rx="1" fill="#4a2a14" stroke="#1c1f24" stroke-width="1.2"/>
+      <rect x="250" y="33" width="28" height="30" rx="2" fill="#8c5228"/>
+      <!-- Heavy steel tone bar -->
+      <rect x="174" y="31" width="14" height="34" rx="3" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="2"/>
+      <!-- Lap support line -->
+      <line x1="12" y1="88" x2="282" y2="88" stroke="#4b6278" stroke-width="2" stroke-dasharray="6 4"/>
+      <text x="148" y="101" text-anchor="middle" font-size="9.5" fill="#4b6278">Flat across lap (strings facing ceiling)</text>
+    </g>
+    <!-- Neck cross-section -->
+    <rect x="408" y="218" width="142" height="72" rx="6" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+    <text x="479" y="234" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Thick Square Neck Profile</text>
+    <rect x="444" y="254" width="70" height="24" rx="2" fill="#c88d55" stroke="#4a2a14" stroke-width="1.8"/>
+    <rect x="444" y="248" width="70" height="6" fill="#2b2623"/>
+    <!-- High action gap -->
+    <line x1="444" y1="241" x2="514" y2="241" stroke="#b83b2a" stroke-width="1" stroke-dasharray="2 2"/>
+    <circle cx="458" cy="239" r="2.2" fill="#1c1f24"/><circle cx="479" cy="239" r="2.2" fill="#1c1f24"/><circle cx="500" cy="239" r="2.2" fill="#1c1f24"/>
+    <text x="479" y="287" text-anchor="middle" font-size="9.5" fill="#b83b2a">High Action (~3/8"–1/2")</text>
+    <!-- Summary box -->
+    <rect x="560" y="218" width="164" height="72" rx="6" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+    <text x="570" y="235" font-size="10.5" font-weight="700" fill="#4b6278">Key Gear &amp; Tunings</text>
+    <text x="570" y="251" font-size="10" fill="#1c1f24">• Stevens / Shubb / Bullet Bar</text>
+    <text x="570" y="265" font-size="10" fill="#1c1f24">• Thumbpick + 2 Metal Picks</text>
+    <text x="570" y="279" font-size="10" fill="#1c1f24">• High-Bass Open G (GBDGBD)</text>
+    <!-- Bottom notes -->
+    <text x="408" y="314" font-size="11" font-weight="700" fill="#1c1f24">Played flat on the lap or suspended on a Dobro strap</text>
+    <text x="408" y="332" font-size="10.5" fill="#545b66">• Strings never touch frets; heavy steel bar presses from above</text>
+    <text x="408" y="348" font-size="10.5" fill="#545b66">• Signature sound: Bluegrass Dobro, country, Hawaiian, swing</text>
+    <text x="408" y="364" font-size="10.5" fill="#545b66">• Usually Spider-bridge (wood body) or Squareneck Tricone</text>
+    <text x="408" y="384" font-size="10.5" font-weight="600" fill="#4b6278">Built to handle heavy .016–.056 High-Bass G tension!</text>
+    
+  </g>
+</svg>

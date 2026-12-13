@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="Handpan Steel Alloys: Nitrided vs. Stainless vs. Ember Steel">
+  <title>Handpan Steel Alloys: Nitrided vs. Stainless vs. Ember Steel</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="399" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Handpan Steel Alloys: Nitrided vs. Stainless vs. Ember Steel</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">How alloy choice shapes sustain length, percussive clarity, and rust maintenance</text>
+    
+        <rect x="20" y="68" width="230" height="314" rx="8" fill="#eef3f8" stroke="#3e556e" stroke-width="1.6"/>
+        <rect x="20" y="68" width="230" height="34" rx="8" fill="#3e556e"/>
+        <rect x="20" y="92" width="230" height="10" fill="#3e556e"/>
+        <text x="135" y="90" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Nitrided Steel</text>
+        <text x="135" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#3e556e">Classic / Dry / Percussive</text>
+
+        <text x="34" y="144" font-size="9.5" font-weight="700" fill="#19212a">Sustain Length</text>
+        <rect x="34" y="150" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="34" y="150" width="111" height="10" rx="5" fill="#3e556e"/>
+        <text x="34" y="173" font-size="9" fill="#4f5c69">Short–Medium (2–4 s)</text>
+
+        <text x="34" y="196" font-size="9.5" font-weight="700" fill="#19212a">Percussive Articulation</text>
+        <rect x="34" y="202" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="34" y="202" width="185" height="10" rx="5" fill="#3e556e"/>
+        <text x="34" y="225" font-size="9" fill="#4f5c69">High (crisp note separation)</text>
+
+        <text x="34" y="248" font-size="9.5" font-weight="700" fill="#19212a">Corrosion Resistance</text>
+        <rect x="34" y="254" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="34" y="254" width="84" height="10" rx="5" fill="#3e556e"/>
+        <text x="34" y="277" font-size="9" fill="#4f5c69">Low–Moderate (oil every 2–4 wks)</text>
+
+        <rect x="32" y="294" width="206" height="74" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+        <text x="42" y="313" font-size="9.5" font-weight="700" fill="#19212a">Best Suited For:</text>
+        <text x="42" y="331" font-size="9.2" fill="#4f5c69">Fast rhythmic grooves &amp; clas</text>
+        <text x="42" y="346" font-size="9.2" fill="#4f5c69">sic Hang sound</text>
+        
+        <rect x="266" y="68" width="230" height="314" rx="8" fill="#e2f3f3" stroke="#1d7a7d" stroke-width="1.6"/>
+        <rect x="266" y="68" width="230" height="34" rx="8" fill="#1d7a7d"/>
+        <rect x="266" y="92" width="230" height="10" fill="#1d7a7d"/>
+        <text x="381" y="90" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Stainless Steel</text>
+        <text x="381" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#1d7a7d">Shimmering / Lush / Harp-like</text>
+
+        <text x="280" y="144" font-size="9.5" font-weight="700" fill="#19212a">Sustain Length</text>
+        <rect x="280" y="150" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="280" y="150" width="191" height="10" rx="5" fill="#1d7a7d"/>
+        <text x="280" y="173" font-size="9" fill="#4f5c69">Long–Very Long (5–8+ s)</text>
+
+        <text x="280" y="196" font-size="9.5" font-weight="700" fill="#19212a">Percussive Articulation</text>
+        <rect x="280" y="202" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="280" y="202" width="131" height="10" rx="5" fill="#1d7a7d"/>
+        <text x="280" y="225" font-size="9" fill="#4f5c69">Moderate (easy to overlap)</text>
+
+        <text x="280" y="248" font-size="9.5" font-weight="700" fill="#19212a">Corrosion Resistance</text>
+        <rect x="280" y="254" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="280" y="254" width="185" height="10" rx="5" fill="#1d7a7d"/>
+        <text x="280" y="277" font-size="9" fill="#4f5c69">Very High (oil every 2–6 mos)</text>
+
+        <rect x="278" y="294" width="206" height="74" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+        <text x="288" y="313" font-size="9.5" font-weight="700" fill="#19212a">Best Suited For:</text>
+        <text x="288" y="331" font-size="9.2" fill="#4f5c69">Meditative ambient flow &amp; co</text>
+        <text x="288" y="346" font-size="9.2" fill="#4f5c69">astal climates</text>
+        
+        <rect x="512" y="68" width="230" height="314" rx="8" fill="#f8ece0" stroke="#b66824" stroke-width="1.6"/>
+        <rect x="512" y="68" width="230" height="34" rx="8" fill="#b66824"/>
+        <rect x="512" y="92" width="230" height="10" fill="#b66824"/>
+        <text x="627" y="90" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">Ember Steel</text>
+        <text x="627" y="120" text-anchor="middle" font-size="10" font-weight="700" fill="#b66824">Warm / Ceramic / Balanced</text>
+
+        <text x="526" y="144" font-size="9.5" font-weight="700" fill="#19212a">Sustain Length</text>
+        <rect x="526" y="150" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="526" y="150" width="157" height="10" rx="5" fill="#b66824"/>
+        <text x="526" y="173" font-size="9" fill="#4f5c69">Medium–Long (4–6 s)</text>
+
+        <text x="526" y="196" font-size="9.5" font-weight="700" fill="#19212a">Percussive Articulation</text>
+        <rect x="526" y="202" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="526" y="202" width="165" height="10" rx="5" fill="#b66824"/>
+        <text x="526" y="225" font-size="9" fill="#4f5c69">High (warm fundamental + bloom)</text>
+
+        <text x="526" y="248" font-size="9.5" font-weight="700" fill="#19212a">Corrosion Resistance</text>
+        <rect x="526" y="254" width="202" height="10" rx="5" fill="#ffffff" stroke="#d8cfc2"/>
+        <rect x="526" y="254" width="171" height="10" rx="5" fill="#b66824"/>
+        <text x="526" y="277" font-size="9" fill="#4f5c69">High (oil every 1–3 mos)</text>
+
+        <rect x="524" y="294" width="206" height="74" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+        <text x="534" y="313" font-size="9.5" font-weight="700" fill="#19212a">Best Suited For:</text>
+        <text x="534" y="331" font-size="9.2" fill="#4f5c69">All-around solo playing &amp; nu</text>
+        <text x="534" y="346" font-size="9.2" fill="#4f5c69">anced dynamics</text>
+        
+  </g>
+</svg>

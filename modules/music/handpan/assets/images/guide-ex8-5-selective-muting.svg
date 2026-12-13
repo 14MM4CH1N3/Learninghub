@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 354" width="760" height="354" role="img" aria-label="Exercise 8.5 Visual: Selective Sustain Muting &amp; Ding Harmonics">
+  <title>Exercise 8.5 Visual: Selective Sustain Muting &amp; Ding Harmonics</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="353" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 8.5 Visual: Selective Sustain Muting &amp; Ding Harmonics</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Prevent dissonant neighbor-note overlap and coax glassy overtone chimes from the central dome</text>
+    
+    <rect x="20" y="68" width="350" height="270" rx="8" fill="#f4e8f2" stroke="#864c7a" stroke-width="1.4"/>
+    <text x="195" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#864c7a">1. Selective Muting (Crisp Chord Changes)</text>
+    <rect x="34" y="104" width="322" height="140" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+    <ellipse cx="135" cy="174" rx="52" ry="34" fill="url(#tfRight)" stroke="#c87d32" stroke-width="2"/>
+    <text x="135" y="178" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">RINGING</text>
+    <line x1="196" y1="174" x2="226" y2="174" stroke="#864c7a" stroke-width="2.5" marker-end="url(#arrInk)"/>
+    <ellipse cx="282" cy="174" rx="52" ry="34" fill="url(#tfIdle)" stroke="#864c7a" stroke-width="2"/>
+    <ellipse cx="282" cy="174" rx="28" ry="18" fill="#f0c7a2" stroke="#996840" stroke-width="1.5"/>
+    <text x="282" y="178" text-anchor="middle" font-size="8.8" font-weight="800" fill="#864c7a">SOFT STOP</text>
+    <text x="36" y="266" font-size="9.4" fill="#19212a">• Strike Note 2 (Bb3), let ring 2 beats, then touch lightly with</text>
+    <text x="36" y="282" font-size="9.4" fill="#19212a">  thumb pad right as you play Note 3 (C4) so Bb &amp; C don't clash!</text>
+    <text x="36" y="304" font-size="9.4" font-weight="700" fill="#864c7a">Essential on long-sustain stainless steel handpans.</text>
+
+    <rect x="390" y="68" width="350" height="270" rx="8" fill="#f8ece0" stroke="#c87d32" stroke-width="1.4"/>
+    <text x="565" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7d4916">2. Ding Shoulder Octave &amp; Fifth Chime</text>
+    <rect x="404" y="104" width="322" height="140" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+    <circle cx="565" cy="174" r="56" fill="url(#panShell)" stroke="#c87d32" stroke-width="2"/>
+    <circle cx="565" cy="174" r="36" fill="url(#dingDome)" stroke="#f5d49c" stroke-width="2"/>
+    <!-- Left finger damping center dome -->
+    <circle cx="565" cy="174" r="11" fill="#f0c7a2" stroke="#b83d3d" stroke-width="2"/>
+    <text x="565" y="177.5" text-anchor="middle" font-size="7.5" font-weight="800" fill="#b83d3d">HOLD</text>
+    <!-- Right tap on shoulder ring -->
+    <circle cx="608" cy="174" r="11" fill="#1d7a7d" stroke="#ffffff" stroke-width="2"/>
+    <text x="608" y="177.5" text-anchor="middle" font-size="7.5" font-weight="800" fill="#ffffff">TAP</text>
+    <text x="406" y="266" font-size="9.4" fill="#19212a">• Rest 1 fingertip gently at exact center apex of the Ding dome.</text>
+    <text x="406" y="282" font-size="9.4" fill="#19212a">• Flick the curved shoulder border around the Ding with the other hand.</text>
+    <text x="406" y="304" font-size="9.4" font-weight="700" fill="#7d4916">Result: Ethereal high D4 / A4 bell chime ideal for intros &amp; outros!</text>
+    
+  </g>
+</svg>

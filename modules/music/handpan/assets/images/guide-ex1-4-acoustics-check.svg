@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" role="img" aria-label="Exercise 1.4 Visual: Safety, Pitch &amp; Cross-Talk Audit">
+  <title>Exercise 1.4 Visual: Safety, Pitch &amp; Cross-Talk Audit</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="361" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 1.4 Visual: Safety, Pitch &amp; Cross-Talk Audit</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Prepare your hands and establish an acoustic baseline for every tonefield</text>
+    
+    <rect x="20" y="68" width="310" height="278" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <text x="175" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#19212a">Test Sequence: D → 1 → 2 → … → 8</text>
+    <circle cx="175" cy="215" r="94" fill="#000000" opacity="0.14"/>
+<circle cx="175" cy="212" r="94" fill="#7f5b37" stroke="#182028" stroke-width="1.5"/>
+<circle cx="175" cy="212" r="89.5" fill="url(#panShell)" stroke="#8898aa" stroke-width="0.9"/>
+<circle cx="175" cy="212" r="84.64" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
+<circle cx="175" cy="212" r="29.140000000000004" fill="none" stroke="#9aa9b8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="175" cy="212" r="24.840000000000003" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="1.8"/>
+<circle cx="175" cy="212" r="10.4328" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+<text x="175" y="211" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">D</text>
+<text x="175" y="222" text-anchor="middle" font-size="8" font-weight="600" fill="#fef3e2">D3</text>
+<g transform="translate(152.5,266.4) rotate(202.5)">
+<ellipse cx="0" cy="0" rx="20.0" ry="15.2" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="7.2" ry="5.5" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="152.5" y="269.9" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">1</text>
+<g transform="translate(197.5,266.4) rotate(157.5)">
+<ellipse cx="0" cy="0" rx="19.2" ry="14.8" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.9" ry="5.3" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="197.5" y="269.9" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">2</text>
+<g transform="translate(120.6,234.5) rotate(247.5)">
+<ellipse cx="0" cy="0" rx="18.0" ry="14.0" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.5" ry="5.0" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="120.6" y="238.0" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">3</text>
+<g transform="translate(229.4,234.5) rotate(112.5)">
+<ellipse cx="0" cy="0" rx="17.2" ry="13.6" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.2" ry="4.9" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="229.4" y="238.0" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">4</text>
+<g transform="translate(120.6,189.5) rotate(292.5)">
+<ellipse cx="0" cy="0" rx="16.4" ry="12.8" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.9" ry="4.6" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="120.6" y="193.0" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">5</text>
+<g transform="translate(229.4,189.5) rotate(427.5)">
+<ellipse cx="0" cy="0" rx="15.6" ry="12.4" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.6" ry="4.5" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="229.4" y="193.0" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">6</text>
+<g transform="translate(152.5,157.6) rotate(337.5)">
+<ellipse cx="0" cy="0" rx="14.8" ry="11.6" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.3" ry="4.2" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="152.5" y="161.1" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">7</text>
+<g transform="translate(197.5,157.6) rotate(382.5)">
+<ellipse cx="0" cy="0" rx="14.0" ry="11.2" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.0" ry="4.0" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="197.5" y="161.1" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">8</text>
+    <text x="175" y="330" text-anchor="middle" font-size="9.2" fill="#4f5c69">Tap each note softly, wait 4 seconds, listen for clean decay.</text>
+
+    <rect x="346" y="68" width="394" height="278" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <text x="543" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#19212a">Pre-Play Safety &amp; Acoustic Audit</text>
+
+    <rect x="362" y="106" width="362" height="52" rx="6" fill="#fae7e7" stroke="#b83d3d"/>
+    <text x="374" y="124" font-size="10" font-weight="700" fill="#b83d3d">1. Zero-Metal Hand Check</text>
+    <text x="374" y="142" font-size="9.2" fill="#19212a">Remove rings, watches, bracelets; trim nails; wash &amp; dry hands.</text>
+
+    <rect x="362" y="168" width="362" height="52" rx="6" fill="#f8ece0" stroke="#c87d32"/>
+    <text x="374" y="186" font-size="10" font-weight="700" fill="#7d4916">2. Tuner Pitch Check (Optional Chromatic Tuner App)</text>
+    <text x="374" y="204" font-size="9.2" fill="#19212a">Verify whether your pan is tuned to 440 Hz or 432 Hz reference.</text>
+
+    <rect x="362" y="230" width="362" height="52" rx="6" fill="#e2f3f3" stroke="#1d7a7d"/>
+    <text x="374" y="248" font-size="10" font-weight="700" fill="#1d7a7d">3. Cross-Talk vs. Clean Sympathetic Ring</text>
+    <text x="374" y="266" font-size="9.2" fill="#19212a">Octaves/5ths shimmer softly (normal); harsh wobbling = note it down.</text>
+
+    <rect x="362" y="292" width="362" height="40" rx="6" fill="#e1f3ea" stroke="#257852"/>
+    <text x="543" y="316" text-anchor="middle" font-size="9.6" font-weight="700" fill="#257852">Record your exact scale name &amp; note count in your practice log.</text>
+    
+  </g>
+</svg>

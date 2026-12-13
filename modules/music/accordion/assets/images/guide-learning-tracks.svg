@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" width="800" height="350" role="img" aria-label="Accordion Guide Learning Tracks Roadmap">
+  <title>Accordion Guide Learning Tracks Roadmap</title>
+  <rect x="0.5" y="0.5" width="799" height="349" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="798" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="798" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="798" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Accordion Guide Roadmap: Shared Foundation &amp; Dual-Tradition Tracks</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Start together in Lessons 1–4, branch into Diatonic or Chromatic (or master both!), and converge in Lessons 9–10 + Capstone</text>
+<rect x="24" y="128" width="184" height="128" rx="8" fill="#fbf0d9" stroke="#b87918" stroke-width="1.8"/>
+<text x="116" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#b87918">Shared Foundation</text>
+<text x="116" y="172" text-anchor="middle" font-size="10" font-weight="700" fill="#1c161e">Lessons 1 – 4</text>
+<text x="116" y="192" text-anchor="middle" font-size="9" fill="#594e56">L01: Audit &amp; Reeds</text>
+<text x="116" y="208" text-anchor="middle" font-size="9" fill="#594e56">L02: Registers &amp; Tone</text>
+<text x="116" y="224" text-anchor="middle" font-size="9" fill="#594e56">L03: Straps &amp; Bellows</text>
+<text x="116" y="240" text-anchor="middle" font-size="9" fill="#594e56">L04: Staff &amp; Push/Pull Tab</text>
+<path d="M208,170 C244,170 244,122 276,122" fill="none" stroke="#23704d" stroke-width="2.5"/>
+<path d="M208,214 C244,214 244,262 276,262" fill="none" stroke="#2d5284" stroke-width="2.5"/>
+<rect x="276" y="76" width="224" height="96" rx="8" fill="#e1f3ea" stroke="#23704d" stroke-width="1.8"/>
+<text x="388" y="98" text-anchor="middle" font-size="12" font-weight="700" fill="#23704d">Track A: Diatonic Button</text>
+<text x="388" y="116" text-anchor="middle" font-size="9.6" font-weight="700" fill="#1c161e">Lessons 5 &amp; 6 (2-Row / 3-Row / B/C)</text>
+<text x="388" y="135" text-anchor="middle" font-size="8.8" fill="#594e56">L05: Push-Pull Scales &amp; Btn-7 Reversal</text>
+<text x="388" y="152" text-anchor="middle" font-size="8.8" fill="#594e56">L06: Cross-Row, 8-Bass &amp; Folk Ornaments</text>
+<rect x="276" y="210" width="224" height="96" rx="8" fill="#e4eef9" stroke="#2d5284" stroke-width="1.8"/>
+<text x="388" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#2d5284">Track B: Chromatic (Piano &amp; CBA)</text>
+<text x="388" y="250" text-anchor="middle" font-size="9.6" font-weight="700" fill="#1c161e">Lessons 7 &amp; 8 (Unisonoric + Stradella)</text>
+<text x="388" y="269" text-anchor="middle" font-size="8.8" fill="#594e56">L07: Piano Thumb-Under / CBA 3-Shapes</text>
+<text x="388" y="286" text-anchor="middle" font-size="8.8" fill="#594e56">L08: Blind Stradella, Grooves &amp; Jazz</text>
+<path d="M500,122 C532,122 532,170 564,170" fill="none" stroke="#23704d" stroke-width="2.5"/>
+<path d="M500,262 C532,262 532,214 564,214" fill="none" stroke="#2d5284" stroke-width="2.5"/>
+<rect x="564" y="114" width="212" height="156" rx="8" fill="#fae8eb" stroke="#a8263b" stroke-width="1.8"/>
+<text x="670" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#a8263b">Mastery &amp; Capstone</text>
+<text x="670" y="158" text-anchor="middle" font-size="9.6" font-weight="700" fill="#1c161e">Lessons 9 – 10 + Capstone</text>
+<text x="670" y="180" text-anchor="middle" font-size="8.9" fill="#594e56">L09: Leak Audit, Care &amp; Storage</text>
+<text x="670" y="198" text-anchor="middle" font-size="8.9" fill="#594e56">L10: Bellows Shake &amp; Dynamics</text>
+<text x="670" y="218" text-anchor="middle" font-size="9.2" font-weight="700" fill="#a8263b">Capstone Etude A (Diatonic)</text>
+<text x="670" y="236" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2d5284">Capstone Etude B (Chromatic)</text>
+<text x="670" y="256" text-anchor="middle" font-size="8.6" fill="#594e56">+ Recording &amp; Maintenance Log</text>
+<text x="400" y="334" text-anchor="middle" font-size="9.5" font-weight="700" fill="#594e56">Tip: You can complete your primary instrument track first, then return to explore the other tradition anytime.</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-label="Keyboard Layout and Enharmonic Accidentals">
+  <rect width="760" height="290" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="278" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="270" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">Keyboard Layout, Accidentals &amp; Enharmonic Equivalents</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Adjacent keys = 1 half step (semitone); skip one key = 1 whole step (2 semitones)</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <rect x="40" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="62.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">C4</text>
+  <rect x="85" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="107.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">D4</text>
+  <rect x="130" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="152.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">E4</text>
+  <rect x="175" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="197.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">F4</text>
+  <rect x="220" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="242.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">G4</text>
+  <rect x="265" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="287.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">A4</text>
+  <rect x="310" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="332.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">B4</text>
+  <rect x="355" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="377.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">C5</text>
+  <rect x="400" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="422.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">D5</text>
+  <rect x="445" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="467.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">E5</text>
+  <rect x="490" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="512.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">F5</text>
+  <rect x="535" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="557.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">G5</text>
+  <rect x="580" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="602.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">A5</text>
+  <rect x="625" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="647.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">B5</text>
+  <rect x="670" y="86" width="45" height="140" fill="#ffffff" stroke="#1a1d28" stroke-width="1.3"/>
+  <text x="692.5" y="212" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#1a1d28">C6</text>
+  <line x1="175" y1="184" x2="175" y2="224" stroke="#9e3640" stroke-width="3"/>
+  <text x="175" y="242" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#9e3640">H</text>
+  <line x1="355" y1="184" x2="355" y2="224" stroke="#9e3640" stroke-width="3"/>
+  <text x="355" y="242" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#9e3640">H</text>
+  <line x1="490" y1="184" x2="490" y2="224" stroke="#9e3640" stroke-width="3"/>
+  <text x="490" y="242" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#9e3640">H</text>
+  <line x1="670" y1="184" x2="670" y2="224" stroke="#9e3640" stroke-width="3"/>
+  <text x="670" y="242" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#9e3640">H</text>
+  <rect x="71.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="85.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">C♯</text>
+  <text x="85.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">D♭</text>
+  <rect x="116.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="130.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">D♯</text>
+  <text x="130.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">E♭</text>
+  <rect x="206.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="220.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">F♯</text>
+  <text x="220.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">G♭</text>
+  <rect x="251.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="265.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">G♯</text>
+  <text x="265.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">A♭</text>
+  <rect x="296.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="310.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">A♯</text>
+  <text x="310.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">B♭</text>
+  <rect x="386.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="400.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">C♯</text>
+  <text x="400.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">D♭</text>
+  <rect x="431.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="445.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">D♯</text>
+  <text x="445.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">E♭</text>
+  <rect x="521.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="535.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">F♯</text>
+  <text x="535.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">G♭</text>
+  <rect x="566.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="580.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">G♯</text>
+  <text x="580.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">A♭</text>
+  <rect x="611.0" y="86" width="28" height="86" rx="2" fill="#1a1d28" stroke="#1a1d28"/>
+  <text x="625.0" y="118" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" font-weight="700" fill="#f7e2b2">A♯</text>
+  <text x="625.0" y="136" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#d9e6f7">B♭</text>
+  <rect x="40" y="250" width="680" height="26" rx="3" fill="#f2ecdc" stroke="#c7bea8"/>
+  <text x="380" y="267" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#1a1d28">Natural half steps: <tspan font-weight="700" fill="#9e3640">E–F</tspan> and <tspan font-weight="700" fill="#9e3640">B–C</tspan> (no black key between)  |  Enharmonic examples: C♯ = D♭, E♯ = F, F♭ = E, B♯ = C, C𝄪 = D</text>
+
+</svg>

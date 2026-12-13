@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="Note and Rest Subdivision Tree">
+  <rect width="760" height="320" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="308" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="300" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">Rhythmic Subdivision Tree &amp; Augmentation Dots</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Each level divides cleanly in half; a dot adds half the note's own duration (× 1.5)</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="28" y="94" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#2e548a">Whole (1)</text>
+  <text x="28" y="108" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">4 beats (in 4/4)</text>
+  <rect x="187.0" y="78" width="531.0" height="28" rx="3" fill="#dce6f5" stroke="#2e548a" stroke-width="1.2"/>
+  <text x="452.5" y="96" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#2e548a">1</text>
+  <text x="28" y="142" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#246b6e">Half (1/2)</text>
+  <text x="28" y="156" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">2 beats</text>
+  <rect x="187.0" y="126" width="263.5" height="28" rx="3" fill="#d9eded" stroke="#246b6e" stroke-width="1.2"/>
+  <text x="318.75" y="144" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#246b6e">1/2</text>
+  <rect x="454.5" y="126" width="263.5" height="28" rx="3" fill="#d9eded" stroke="#246b6e" stroke-width="1.2"/>
+  <text x="586.25" y="144" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#246b6e">1/2</text>
+  <text x="28" y="190" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#3f6e4b">Quarter (1/4)</text>
+  <text x="28" y="204" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">1 beat</text>
+  <rect x="187.0" y="174" width="129.75" height="28" rx="3" fill="#dcece0" stroke="#3f6e4b" stroke-width="1.2"/>
+  <text x="251.875" y="192" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#3f6e4b">1/4</text>
+  <rect x="320.75" y="174" width="129.75" height="28" rx="3" fill="#dcece0" stroke="#3f6e4b" stroke-width="1.2"/>
+  <text x="385.625" y="192" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#3f6e4b">1/4</text>
+  <rect x="454.5" y="174" width="129.75" height="28" rx="3" fill="#dcece0" stroke="#3f6e4b" stroke-width="1.2"/>
+  <text x="519.375" y="192" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#3f6e4b">1/4</text>
+  <rect x="588.25" y="174" width="129.75" height="28" rx="3" fill="#dcece0" stroke="#3f6e4b" stroke-width="1.2"/>
+  <text x="653.125" y="192" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#3f6e4b">1/4</text>
+  <text x="28" y="238" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#b07d24">Eighth (1/8)</text>
+  <text x="28" y="252" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">1/2 beat</text>
+  <rect x="187.0" y="222" width="62.875" height="28" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="218.4375" y="240" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">1/8</text>
+  <rect x="253.875" y="222" width="62.875" height="28" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="285.3125" y="240" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">1/8</text>
+  <rect x="320.75" y="222" width="62.875" height="28" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="352.1875" y="240" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">1/8</text>
+  <rect x="387.625" y="222" width="62.875" height="28" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="419.0625" y="240" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">1/8</text>
+  <rect x="454.5" y="222" width="62.875" height="28" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="485.9375" y="240" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">1/8</text>
+  <rect x="521.375" y="222" width="62.875" height="28" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="552.8125" y="240" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">1/8</text>
+  <rect x="588.25" y="222" width="62.875" height="28" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="619.6875" y="240" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">1/8</text>
+  <rect x="655.125" y="222" width="62.875" height="28" rx="3" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="686.5625" y="240" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">1/8</text>
+  <text x="28" y="286" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#9e3640">Sixteenth (1/16)</text>
+  <text x="28" y="300" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">1/4 beat</text>
+  <rect x="187.0" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="201.71875" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="220.4375" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="235.15625" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="253.875" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="268.59375" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="287.3125" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="302.03125" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="320.75" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="335.46875" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="354.1875" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="368.90625" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="387.625" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="402.34375" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="421.0625" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="435.78125" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="454.5" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="469.21875" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="487.9375" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="502.65625" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="521.375" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="536.09375" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="554.8125" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="569.53125" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="588.25" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="602.96875" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="621.6875" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="636.40625" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="655.125" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="669.84375" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+  <rect x="688.5625" y="270" width="29.4375" height="28" rx="3" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.2"/>
+  <text x="703.28125" y="288" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#9e3640">16</text>
+
+</svg>

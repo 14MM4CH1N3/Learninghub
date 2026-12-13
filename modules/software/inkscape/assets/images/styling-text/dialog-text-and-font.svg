@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<metadata>
+<rdf:RDF>
+<cc:Work rdf:about="">
+<dc:format>image/svg+xml</dc:format>
+<dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+</cc:Work>
+</rdf:RDF>
+</metadata>
+<defs>
+<linearGradient id="a" y2="215.9465" gradientUnits="userSpaceOnUse" x2="143.2251" y1="214.8174" x1="148">
+<stop offset="0"/>
+<stop stop-color="#7f7f7f" offset=".35076979"/>
+<stop stop-color="#bfbfbf" offset=".59668732"/>
+<stop stop-color="#dfdfdf" offset=".78382427"/>
+<stop stop-color="#fff" offset="1"/>
+</linearGradient>
+</defs>
+<g transform="translate(-140,-205)" fill-rule="evenodd">
+<path d="m144 220 2-2v-11h-3l-2 2h-1v-4h16v4h-1l-2-2h-3v11l2 2v1h-8v-1z"/>
+<path fill="url(#a)" d="m146 220 1-1v-12h2v12l1 1h-4z"/>
+</g>
+</svg>

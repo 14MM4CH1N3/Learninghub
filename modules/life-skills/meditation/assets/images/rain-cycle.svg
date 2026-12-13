@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" role="img" aria-label="The RAIN Framework: Recognize, Allow, Investigate, and Nurture">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="328" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">The RAIN Framework for Difficult Emotions</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">Four mindful steps popularized by Michele McDonald and Tara Brach</text>
+
+  <!-- R -->
+  <rect x="26" y="88" width="166" height="196" rx="11" fill="#e6eff3" stroke="#3d6b7a" stroke-width="2"/>
+  <circle cx="109" cy="122" r="22" fill="#3d6b7a"/>
+  <text x="109" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#ffffff">R</text>
+  <text x="109" y="164" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#244854">Recognize</text>
+  <text x="109" y="188" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#26363d">Pause and gently</text>
+  <text x="109" y="205" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#26363d">name what is here:</text>
+  <text x="109" y="226" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-style="italic" fill="#3d6b7a">"Anger is here."</text>
+  <text x="109" y="244" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-style="italic" fill="#3d6b7a">"Worry is present."</text>
+
+  <path d="M 196 186 L 214 186" fill="none" stroke="#46584f" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- A -->
+  <rect x="216" y="88" width="166" height="196" rx="11" fill="#e5efe9" stroke="#4a735c" stroke-width="2"/>
+  <circle cx="299" cy="122" r="22" fill="#4a735c"/>
+  <text x="299" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#ffffff">A</text>
+  <text x="299" y="164" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#244030">Allow</text>
+  <text x="299" y="188" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#213329">Let the feeling be</text>
+  <text x="299" y="205" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#213329">present without</text>
+  <text x="299" y="222" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#213329">fixing or fighting it.</text>
+  <text x="299" y="246" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-style="italic" fill="#4a735c">"This belongs right now."</text>
+
+  <path d="M 386 186 L 404 186" fill="none" stroke="#46584f" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- I -->
+  <rect x="406" y="88" width="166" height="196" rx="11" fill="#f3eee0" stroke="#8a6d3b" stroke-width="2"/>
+  <circle cx="489" cy="122" r="22" fill="#8a6d3b"/>
+  <text x="489" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#ffffff">I</text>
+  <text x="489" y="164" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#5e4822">Investigate</text>
+  <text x="489" y="188" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3b3120">Sense kindly in the</text>
+  <text x="489" y="205" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3b3120">body: tightness, heat,</text>
+  <text x="489" y="222" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3b3120">core belief or need.</text>
+  <text x="489" y="246" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-style="italic" fill="#8a6d3b">"Where do I feel this?"</text>
+
+  <path d="M 576 186 L 594 186" fill="none" stroke="#46584f" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <!-- N -->
+  <rect x="596" y="88" width="158" height="196" rx="11" fill="#f5eae7" stroke="#9a5d52" stroke-width="2"/>
+  <circle cx="675" cy="122" r="22" fill="#9a5d52"/>
+  <text x="675" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#ffffff">N</text>
+  <text x="675" y="164" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#6b3b33">Nurture</text>
+  <text x="675" y="188" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#362522">Offer warmth and</text>
+  <text x="675" y="205" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#362522">non-identification:</text>
+  <text x="675" y="222" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#362522">hand on heart, ease.</text>
+  <text x="675" y="246" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-style="italic" fill="#9a5d52">"Not my whole self."</text>
+
+  <text x="390" y="310" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4c5c54">Tip: Start with mild, everyday frustrations (3/10 intensity) before applying RAIN to heavier distress.</text>
+
+</svg>

@@ -1,0 +1,364 @@
+/* The look of python, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="python"> is set. */
+/* ------------------------------------------------------------------------------------------
+   Python 3.15 module look: inspired by docs.python.org & Python Software Foundation identity.
+   - Clean modern sans-serif UI & reading typography paired with crisp monospace code blocks
+   - Official Python Blue (#3776ab / #4b8bbe) and Python Gold (#ffd43b) dual-tone accents
+   - Soft rounded cards, subtle 1px borders, smooth rounded progress bars (replaces Aseprite
+     pixel-art checkerboard, hard offset shadows, square corners, and stepped pixel bars)
+   - Full Sphinx/Pygments syntax highlighting, API signature cards (dl.py), and admonitions
+   - Complete dark mode, light mode (including light --rail sidebar tokens), and print support
+   - Converted-docs responsive layout guards for tables, figures, signatures, and narrow widths
+   ------------------------------------------------------------------------------------------ */
+
+html[data-skin="python"] {
+  color-scheme: dark;
+  --display: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --body-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: "Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+
+  --check-a: #0f1722;
+  --check-b: #0f1722;
+  --sheet: #151f2e;
+  --band: #1b283b;
+  --ink: #e7eef8;
+  --ink-2: #9db0c9;
+  --ink-3: #6c82a0;
+  --line: #24354c;
+  --line-2: #344d6e;
+  --link: #70b5f9;
+  --focus: #ffd43b;
+  --key-bg: #1e2d42;
+  --key-edge: #3e5b80;
+  --mark: #4c3f14;
+  --frame: #2b4260;
+
+  --rail: #0c131d;
+  --rail-2: #162233;
+  --rail-ink: #e4ecf7;
+  --rail-ink-2: #8fa6c4;
+  --rail-line: #21324a;
+
+  --mat-a: #182334;
+  --mat-b: #1e2c41;
+  --icon-bg: transparent;
+  --ok: #3fd084;
+  --hue: #3776ab;
+  --py-gold: #ffd43b;
+  --py-blue: #4b8bbe;
+  --code-bg: #0d1520;
+  --code-border: #22344d;
+  --sig-bg: #18263a;
+  --sig-border: #3776ab;
+  --tick: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3.2 8.4l3.1 3.2L13 4.8' fill='none' stroke='%23ffffff' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+}
+
+html[data-skin="python"][data-theme="light"] {
+  color-scheme: light;
+  --check-a: #eef3f8;
+  --check-b: #eef3f8;
+  --sheet: #ffffff;
+  --band: #f4f7fb;
+  --ink: #1a2433;
+  --ink-2: #4b5f78;
+  --ink-3: #6b7f98;
+  --line: #d8e2ee;
+  --line-2: #b9cadf;
+  --link: #255d8f;
+  --focus: #2b5b84;
+  --key-bg: #edf2f8;
+  --key-edge: #b7c8dd;
+  --mark: #fff0a8;
+  --frame: #c5d4e6;
+
+  --rail: #e9eff6;
+  --rail-2: #dce6f2;
+  --rail-ink: #182434;
+  --rail-ink-2: #4b617b;
+  --rail-line: #c7d6e8;
+
+  --mat-a: #f3f6fa;
+  --mat-b: #e8eef5;
+  --icon-bg: transparent;
+  --ok: #1b8a52;
+  --hue: #2b5b84;
+  --py-gold: #c99200;
+  --py-blue: #306998;
+  --code-bg: #f6f8fb;
+  --code-border: #d5e0ec;
+  --sig-bg: #eef4fb;
+  --sig-border: #3776ab;
+}
+
+@media print {
+  html[data-skin="python"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f5f7fa;
+    --ink: #111827;
+    --ink-2: #374151;
+    --ink-3: #6b7280;
+    --line: #d1d5db;
+    --line-2: #9ca3af;
+    --link: #1d4ed8;
+    --focus: #1d4ed8;
+    --key-bg: #f3f4f6;
+    --key-edge: #9ca3af;
+    --mark: #fef08a;
+    --frame: #cbd5e1;
+    --rail: #f3f6fa;
+    --rail-2: #e5ecf4;
+    --rail-ink: #111827;
+    --rail-ink-2: #4b5563;
+    --rail-line: #cbd5e1;
+    --mat-a: #f8fafc;
+    --mat-b: #f1f5f9;
+    --ok: #15803d;
+    --hue: #2b5b84;
+  }
+}
+
+/* Override inherited Aseprite pixel-art geometry with clean docs.python.org styling */
+:where(html[data-skin="python"]) body {
+  font-family: var(--body-font);
+  letter-spacing: 0;
+}
+
+:where(html[data-skin="python"]) .canvas {
+  background-color: var(--check-a);
+  background-image: radial-gradient(circle at 18% 0%, rgba(55, 118, 171, 0.14), transparent 46%),
+                    radial-gradient(circle at 86% 100%, rgba(255, 212, 59, 0.08), transparent 42%);
+  background-size: auto;
+}
+
+html[data-skin="python"][data-theme="light"] .canvas {
+  background-image: radial-gradient(circle at 18% 0%, rgba(55, 118, 171, 0.08), transparent 48%),
+                    radial-gradient(circle at 86% 100%, rgba(255, 212, 59, 0.09), transparent 44%);
+}
+
+:where(html[data-skin="python"]) .sheet, :where(html[data-skin="python"]) .module-hero, :where(html[data-skin="python"]) .card, :where(html[data-skin="python"]) .ex, :where(html[data-skin="python"]) .start-card {
+  border-width: 1px;
+  border-color: var(--frame);
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(7, 13, 24, 0.22);
+}
+
+html[data-skin="python"][data-theme="light"] .sheet, html[data-skin="python"][data-theme="light"] .module-hero, html[data-skin="python"][data-theme="light"] .card, html[data-skin="python"][data-theme="light"] .ex, html[data-skin="python"][data-theme="light"] .start-card {
+  box-shadow: 0 2px 12px rgba(24, 42, 68, 0.07);
+}
+
+/* Subtle Python Blue -> Gold accent bar across top of main sheet and hero */
+:where(html[data-skin="python"]) .sheet, :where(html[data-skin="python"]) .module-hero {
+  position: relative;
+  overflow-wrap: break-word;
+}
+
+:where(html[data-skin="python"]) .sheet::before, :where(html[data-skin="python"]) .module-hero::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 10px 10px 0 0;
+  background: linear-gradient(90deg, #306998 0%, #4b8bbe 64%, #ffd43b 64%, #ffe873 100%);
+  pointer-events: none;
+}
+
+/* Smooth modern buttons, chips, and badges */
+:where(html[data-skin="python"]) .btn, :where(html[data-skin="python"]) button, :where(html[data-skin="python"]) .chip, :where(html[data-skin="python"]) .pill, :where(html[data-skin="python"]) .tab {
+  border-radius: 7px;
+  box-shadow: none;
+}
+
+:where(html[data-skin="python"]) .btn {
+  border-width: 1px;
+}
+
+:where(html[data-skin="python"]) .btn.primary, :where(html[data-skin="python"]) .btn-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+
+/* Smooth rounded progress bars instead of stepped pixel bars */
+:where(html[data-skin="python"]) .bar {
+  border-radius: 999px;
+  border-width: 1px;
+  overflow: hidden;
+  background: var(--band);
+}
+
+:where(html[data-skin="python"]) .bar > i {
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent) 0%, #4b8bbe 78%, var(--py-gold) 100%);
+}
+
+:where(html[data-skin="python"]) .bar::after {
+  display: none;
+}
+
+:where(html[data-skin="python"]) .sw {
+  border-radius: 4px;
+  clip-path: none;
+}
+
+/* Rail refinement */
+:where(html[data-skin="python"]) .rail {
+  border-right: 1px solid var(--rail-line);
+}
+
+/* Code blocks and inline code */
+:where(html[data-skin="python"]) code, :where(html[data-skin="python"]) pre, :where(html[data-skin="python"]) kbd {
+  font-family: var(--mono);
+}
+
+:where(html[data-skin="python"]) .body code, :where(html[data-skin="python"]) article code {
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+  font-size: 0.88em;
+}
+
+:where(html[data-skin="python"]) pre, :where(html[data-skin="python"]) div.highlight pre {
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: 8px;
+  padding: 0.9em 1.05em;
+  overflow-x: auto;
+  max-width: 100%;
+  line-height: 1.5;
+  font-size: 0.88em;
+}
+
+:where(html[data-skin="python"]) pre code, :where(html[data-skin="python"]) div.highlight pre code {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* Sphinx API signatures (dl.py > dt.sig) */
+:where(html[data-skin="python"]) dl.py > dt.sig, :where(html[data-skin="python"]) dl.c > dt.sig, :where(html[data-skin="python"]) dl.describe > dt.sig, :where(html[data-skin="python"]) dl.std > dt.sig {
+  background: var(--sig-bg);
+  border-left: 3px solid var(--sig-border);
+  border-radius: 0 6px 6px 0;
+  padding: 0.45em 0.8em;
+  margin-top: 1.15em;
+  font-family: var(--mono);
+  font-size: 0.9em;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+:where(html[data-skin="python"]) dl.py > dd, :where(html[data-skin="python"]) dl.std > dd {
+  margin-left: 1.2em;
+  margin-top: 0.5em;
+  margin-bottom: 1em;
+}
+
+:where(html[data-skin="python"]) .sig-name {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+:where(html[data-skin="python"]) .sig-prename {
+  color: var(--ink-2);
+}
+
+:where(html[data-skin="python"]) em.property {
+  color: var(--py-gold);
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* Sphinx admonitions (note, warning, seealso, important, admonition-tip) */
+:where(html[data-skin="python"]) div.admonition, :where(html[data-skin="python"]) div.versionadded, :where(html[data-skin="python"]) div.versionchanged, :where(html[data-skin="python"]) div.deprecated {
+  background: var(--band);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--py-blue);
+  border-radius: 0 8px 8px 0;
+  padding: 0.8em 1em;
+  margin: 1em 0;
+}
+
+:where(html[data-skin="python"]) div.admonition.warning, :where(html[data-skin="python"]) div.admonition.caution, :where(html[data-skin="python"]) div.admonition.danger, :where(html[data-skin="python"]) div.deprecated {
+  border-left-color: #d97706;
+}
+
+:where(html[data-skin="python"]) div.admonition.important, :where(html[data-skin="python"]) div.admonition.admonition-tip, :where(html[data-skin="python"]) div.versionadded {
+  border-left-color: var(--ok);
+}
+
+:where(html[data-skin="python"]) div.admonition.seealso {
+  border-left-color: var(--py-gold);
+}
+
+:where(html[data-skin="python"]) p.admonition-title {
+  font-weight: 700;
+  margin: 0 0 0.4em 0;
+  color: var(--ink);
+}
+
+/* Pygments syntax highlighting — Dark mode */
+:where(html[data-skin="python"]) .highlight .k, :where(html[data-skin="python"]) .highlight .kd, :where(html[data-skin="python"]) .highlight .kn, :where(html[data-skin="python"]) .highlight .kp, :where(html[data-skin="python"]) .highlight .kr, :where(html[data-skin="python"]) .highlight .kt { color: #7cc4fa; font-weight: 600; }
+:where(html[data-skin="python"]) .highlight .nb, :where(html[data-skin="python"]) .highlight .bp { color: #ffd43b; }
+:where(html[data-skin="python"]) .highlight .nf, :where(html[data-skin="python"]) .highlight .fm, :where(html[data-skin="python"]) .highlight .nc { color: #6ee7b7; font-weight: 600; }
+:where(html[data-skin="python"]) .highlight .s, :where(html[data-skin="python"]) .highlight .s1, :where(html[data-skin="python"]) .highlight .s2, :where(html[data-skin="python"]) .highlight .sa, :where(html[data-skin="python"]) .highlight .sb, :where(html[data-skin="python"]) .highlight .sc, :where(html[data-skin="python"]) .highlight .sd, :where(html[data-skin="python"]) .highlight .se, :where(html[data-skin="python"]) .highlight .si, :where(html[data-skin="python"]) .highlight .sr { color: #f6b26b; }
+:where(html[data-skin="python"]) .highlight .c, :where(html[data-skin="python"]) .highlight .c1, :where(html[data-skin="python"]) .highlight .ch, :where(html[data-skin="python"]) .highlight .cm, :where(html[data-skin="python"]) .highlight .cp { color: #7c93b0; font-style: italic; }
+:where(html[data-skin="python"]) .highlight .m, :where(html[data-skin="python"]) .highlight .mi, :where(html[data-skin="python"]) .highlight .mf, :where(html[data-skin="python"]) .highlight .mh, :where(html[data-skin="python"]) .highlight .mo { color: #d8a6ff; }
+:where(html[data-skin="python"]) .highlight .o, :where(html[data-skin="python"]) .highlight .ow { color: #93c5fd; }
+:where(html[data-skin="python"]) .highlight .gp { color: #ffd43b; font-weight: 700; user-select: none; }
+:where(html[data-skin="python"]) .highlight .go { color: #9db0c9; }
+:where(html[data-skin="python"]) .highlight .nd { color: #fbbf24; }
+:where(html[data-skin="python"]) .highlight .ne { color: #fca5a5; font-weight: 600; }
+
+/* Pygments syntax highlighting — Light mode */
+html[data-skin="python"][data-theme="light"] .highlight .k, html[data-skin="python"][data-theme="light"] .highlight .kd, html[data-skin="python"][data-theme="light"] .highlight .kn, html[data-skin="python"][data-theme="light"] .highlight .kp, html[data-skin="python"][data-theme="light"] .highlight .kr, html[data-skin="python"][data-theme="light"] .highlight .kt { color: #1d5b93; font-weight: 600; }
+html[data-skin="python"][data-theme="light"] .highlight .nb, html[data-skin="python"][data-theme="light"] .highlight .bp { color: #8c5a00; }
+html[data-skin="python"][data-theme="light"] .highlight .nf, html[data-skin="python"][data-theme="light"] .highlight .fm, html[data-skin="python"][data-theme="light"] .highlight .nc { color: #0f766e; font-weight: 600; }
+html[data-skin="python"][data-theme="light"] .highlight .s, html[data-skin="python"][data-theme="light"] .highlight .s1, html[data-skin="python"][data-theme="light"] .highlight .s2, html[data-skin="python"][data-theme="light"] .highlight .sa, html[data-skin="python"][data-theme="light"] .highlight .sb, html[data-skin="python"][data-theme="light"] .highlight .sc, html[data-skin="python"][data-theme="light"] .highlight .sd, html[data-skin="python"][data-theme="light"] .highlight .se, html[data-skin="python"][data-theme="light"] .highlight .si, html[data-skin="python"][data-theme="light"] .highlight .sr { color: #a14415; }
+html[data-skin="python"][data-theme="light"] .highlight .c, html[data-skin="python"][data-theme="light"] .highlight .c1, html[data-skin="python"][data-theme="light"] .highlight .ch, html[data-skin="python"][data-theme="light"] .highlight .cm, html[data-skin="python"][data-theme="light"] .highlight .cp { color: #5b6e84; font-style: italic; }
+html[data-skin="python"][data-theme="light"] .highlight .m, html[data-skin="python"][data-theme="light"] .highlight .mi, html[data-skin="python"][data-theme="light"] .highlight .mf, html[data-skin="python"][data-theme="light"] .highlight .mh, html[data-skin="python"][data-theme="light"] .highlight .mo { color: #6d28d9; }
+html[data-skin="python"][data-theme="light"] .highlight .o, html[data-skin="python"][data-theme="light"] .highlight .ow { color: #2b5b84; }
+html[data-skin="python"][data-theme="light"] .highlight .gp { color: #2b5b84; font-weight: 700; user-select: none; }
+html[data-skin="python"][data-theme="light"] .highlight .go { color: #475569; }
+html[data-skin="python"][data-theme="light"] .highlight .nd { color: #9a5b00; }
+html[data-skin="python"][data-theme="light"] .highlight .ne { color: #b91c1c; font-weight: 600; }
+
+/* Converted-docs layout guards (prevent clipped tables and overflow on narrow screens) */
+:where(html[data-skin="python"]) .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+:where(html[data-skin="python"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="python"]) .table-wrap th {
+  white-space: normal;
+}
+
+:where(html[data-skin="python"]) figure {
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+:where(html[data-skin="python"]) figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 640px) {
+  :where(html[data-skin="python"]) dl.py > dd, :where(html[data-skin="python"]) dl.std > dd {
+    margin-left: 0.6em;
+  }
+}
+

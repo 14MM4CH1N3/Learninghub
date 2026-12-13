@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 390" width="740" height="390" role="img">
+  <title>Anatomy of a Shogi Piece</title>
+  <defs>
+    <linearGradient id="kaya" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebd09a"/>
+      <stop offset="50%" stop-color="#e2bd76"/>
+      <stop offset="100%" stop-color="#d7ab5e"/>
+    </linearGradient>
+    <linearGradient id="koma" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf3dc"/>
+      <stop offset="100%" stop-color="#eed7a8"/>
+    </linearGradient>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#b33b28"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#256d57"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1a130d"/>
+    </marker>
+  </defs>
+  <rect width="740" height="390" rx="10" fill="#faf4e8" stroke="#cbb48b" stroke-width="1.5"/>
+  <text x="370.0" y="28" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="700" fill="#231a12">Anatomy of a Shogi Piece (Koma): Ownership, Flipping &amp; Sizing</text>
+  <rect x="24" y="48" width="334" height="190" rx="8" fill="#f2e6d0" stroke="#cbb48b"/>
+  <text x="191" y="70" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13.5" font-weight="700" fill="#231a12">1. Head (Unpromoted) vs. Tail (Promoted)</text>
+  <g transform="translate(102.0,148.0) rotate(0)">
+    <polygon points="0.0,-42.3 30.9,-22.0 39.6,42.3 -39.6,42.3 -30.9,-22.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="44.2" font-weight="700" fill="#1a130d">飛</text>
+    
+  </g>
+
+  <text x="102" y="210" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.5" font-weight="700" fill="#1a130d">Head: Rook (飛 / Hisha)</text>
+  <text x="102" y="226" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.5" fill="#5e4b38">Black ink · Starting &amp; dropped state</text>
+  <path d="M166,144 Q191,122 216,144" fill="none" stroke="#b33b28" stroke-width="2.4" marker-end="url(#arr-red)"/>
+  <text x="191" y="122" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.5" font-weight="700" fill="#b33b28">Flip (Naru)</text>
+  <g transform="translate(280.0,148.0) rotate(0)">
+    <polygon points="0.0,-42.3 30.9,-22.0 39.6,42.3 -39.6,42.3 -30.9,-22.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="44.2" font-weight="700" fill="#b8291d">龍</text>
+    
+  </g>
+
+  <text x="280" y="210" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.5" font-weight="700" fill="#b8291d">Tail: Dragon (龍 / Ryū)</text>
+  <text x="280" y="226" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.5" fill="#5e4b38">Vermilion ink · Reverts on capture</text>
+  <rect x="382" y="48" width="334" height="190" rx="8" fill="#f2e6d0" stroke="#cbb48b"/>
+  <text x="549" y="70" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13.5" font-weight="700" fill="#231a12">2. Direction Shows Ownership (Same Color Wood)</text>
+  <g transform="translate(468.0,148.0) rotate(0)">
+    <polygon points="0.0,-39.6 28.8,-20.6 37.0,39.6 -37.0,39.6 -28.8,-20.6" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="41.3" font-weight="700" fill="#1a130d">銀</text>
+    
+  </g>
+
+  <line x1="468" y1="96" x2="468" y2="80" stroke="#256d57" stroke-width="2.5" marker-end="url(#arr-teal)"/>
+  <text x="468" y="210" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.5" font-weight="700" fill="#256d57">Sente (Black / ▲)</text>
+  <text x="468" y="226" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.5" fill="#5e4b38">Tip points UP toward opponent</text>
+  <g transform="translate(630.0,148.0) rotate(180)">
+    <polygon points="0.0,-39.6 28.8,-20.6 37.0,39.6 -37.0,39.6 -28.8,-20.6" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="41.3" font-weight="700" fill="#1a130d">銀</text>
+    
+  </g>
+
+  <line x1="630" y1="200" x2="630" y2="216" stroke="#b33b28" stroke-width="2.5" marker-end="url(#arr-red)"/>
+  <text x="630" y="100" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.5" font-weight="700" fill="#b33b28">Gote (White / △)</text>
+  <text x="630" y="229" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.5" fill="#5e4b38">Tip points DOWN toward Sente</text>
+  <rect x="24" y="252" width="692" height="122" rx="8" fill="#f2e6d0" stroke="#cbb48b"/>
+  <text x="370" y="274" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13.5" font-weight="700" fill="#231a12">3. Traditional Relative Sizing (Largest to Smallest) &amp; the Two Kings</text>
+  <g transform="translate(64.0,316.0) rotate(0)">
+    <polygon points="0.0,-28.5 20.8,-14.8 26.7,28.5 -26.7,28.5 -20.8,-14.8" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="29.8" font-weight="700" fill="#1a130d">王</text>
+    
+  </g>
+
+  <text x="64" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">王 Ōshō</text>
+  <text x="64" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">Senior</text>
+  <g transform="translate(140.0,316.0) rotate(0)">
+    <polygon points="0.0,-28.5 20.8,-14.8 26.7,28.5 -26.7,28.5 -20.8,-14.8" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="29.8" font-weight="700" fill="#1a130d">玉</text>
+    
+  </g>
+
+  <text x="140" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">玉 Gyokushō</text>
+  <text x="140" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">Junior</text>
+  <g transform="translate(216.0,316.0) rotate(0)">
+    <polygon points="0.0,-26.7 19.5,-13.9 24.9,26.7 -24.9,26.7 -19.5,-13.9" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="27.8" font-weight="700" fill="#1a130d">飛</text>
+    
+  </g>
+
+  <text x="216" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">飛 Rook</text>
+  <text x="216" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">5 pts</text>
+  <g transform="translate(292.0,316.0) rotate(0)">
+    <polygon points="0.0,-26.7 19.5,-13.9 24.9,26.7 -24.9,26.7 -19.5,-13.9" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="27.8" font-weight="700" fill="#1a130d">角</text>
+    
+  </g>
+
+  <text x="292" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">角 Bishop</text>
+  <text x="292" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">5 pts</text>
+  <g transform="translate(368.0,316.0) rotate(0)">
+    <polygon points="0.0,-24.8 18.1,-12.9 23.2,24.8 -23.2,24.8 -18.1,-12.9" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="25.9" font-weight="700" fill="#1a130d">金</text>
+    
+  </g>
+
+  <text x="368" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">金 Gold</text>
+  <text x="368" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">1 pt</text>
+  <g transform="translate(444.0,316.0) rotate(0)">
+    <polygon points="0.0,-24.8 18.1,-12.9 23.2,24.8 -23.2,24.8 -18.1,-12.9" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="25.9" font-weight="700" fill="#1a130d">銀</text>
+    
+  </g>
+
+  <text x="444" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">銀 Silver</text>
+  <text x="444" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">1 pt</text>
+  <g transform="translate(520.0,316.0) rotate(0)">
+    <polygon points="0.0,-22.5 16.4,-11.7 21.1,22.5 -21.1,22.5 -16.4,-11.7" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="23.5" font-weight="700" fill="#1a130d">桂</text>
+    
+  </g>
+
+  <text x="520" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">桂 Knight</text>
+  <text x="520" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">1 pt</text>
+  <g transform="translate(596.0,316.0) rotate(0)">
+    <polygon points="0.0,-21.2 15.4,-11.0 19.8,21.2 -19.8,21.2 -15.4,-11.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="22.1" font-weight="700" fill="#1a130d">香</text>
+    
+  </g>
+
+  <text x="596" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">香 Lance</text>
+  <text x="596" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">1 pt</text>
+  <g transform="translate(672.0,316.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">歩</text>
+    
+  </g>
+
+  <text x="672" y="354" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.2" font-weight="700" fill="#231a12">歩 Pawn</text>
+  <text x="672" y="367" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="9.5" fill="#5e4b38">1 pt</text>
+</svg>

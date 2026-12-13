@@ -1,0 +1,412 @@
+/* The look of handpan, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="handpan"> is set. */
+/* ==========================================================================================
+   Handpan Module Theme — "Hammered Nitrided Steel, Tempered Ember-Bronze & Harmonic Waves"
+   100% original visual identity built exclusively for the Handpan:
+   - Custom inline-SVG acoustic standing-wave & hammered tonefield canvas backdrop
+     (replaces the base checkerboard completely in dark and light modes).
+   - Sculpted circular emblem halo & curved resonant steel hero dome.
+   - Smooth harmonic pill progress bars with bronze-to-teal overtone gradients (no pixel steps).
+   - Circular/oval tonefield exercise cells with centered hammered dimple dots.
+   - Soft metallic hairline framing, refined humanist sans typography, full Dark mode,
+     Light mode (warm travertine / brushed-pewter light sidebar), and Print styles.
+   ========================================================================================== */
+
+html[data-skin="handpan"] {
+  color-scheme: dark;
+  --display: "Avenir Next", "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --serif: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --mono: "Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+
+  /* Dark Mode: Deep Heat-Blued Nitrided Steel, Ember Bronze & Patina Teal */
+  --check-a: #0e1319;
+  --check-b: #0e1319;
+  --sheet: #161d26;
+  --band: #1e2733;
+  --ink: #f3f0ea;
+  --ink-2: #c4cdd8;
+  --ink-3: #8c99a8;
+  --line: #2d3947;
+  --line-2: #48596d;
+  --link: #5cd4d6;
+  --focus: #ebb066;
+  --key-bg: #232e3c;
+  --key-edge: #6f8296;
+  --mark: #6b4616;
+  --frame: #85633f;
+
+  /* Dark Hammered-Slate Rail */
+  --rail: #0d1218;
+  --rail-2: #19222d;
+  --rail-ink: #f3f0ea;
+  --rail-ink-2: #a9b6c4;
+  --rail-line: #2b3847;
+
+  --mat-a: #1a232e;
+  --mat-b: #222d3b;
+  --icon-bg: transparent;
+  --ok: #58d69a;
+  --hue: #c87d32;
+
+  /* Handpan custom tokens */
+  --hp-bronze: #e29b4d;
+  --hp-bronze-dim: rgba(200, 125, 50, 0.22);
+  --hp-teal: #58cfd1;
+  --hp-teal-dim: rgba(88, 207, 209, 0.16);
+  --hp-steel-hi: rgba(190, 212, 235, 0.10);
+  --hp-shadow: 0 18px 42px rgba(4, 8, 13, 0.56);
+  --hp-shadow-sm: 0 6px 18px rgba(4, 8, 13, 0.34);
+  --hp-cell-idle: #24303e;
+  --tick: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3.2 8.4l3.1 3.2L13 4.8' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+}
+
+html[data-skin="handpan"][data-theme="light"] {
+  color-scheme: light;
+  /* Light Mode: Warm Studio Limestone, Brushed Satin Silver & Forged Bronze */
+  --check-a: #efeae1;
+  --check-b: #efeae1;
+  --sheet: #fdfcf9;
+  --band: #f4efe6;
+  --ink: #18212b;
+  --ink-2: #475564;
+  --ink-3: #6c7a89;
+  --line: #dcd3c4;
+  --line-2: #b9ad99;
+  --link: #126f72;
+  --focus: #b3671f;
+  --key-bg: #eee6d9;
+  --key-edge: #a7967f;
+  --mark: #f9db78;
+  --frame: #a78259;
+
+  /* Light Brushed-Pewter / Travertine Rail (required light set) */
+  --rail: #ebe5da;
+  --rail-2: #ded6c7;
+  --rail-ink: #18212b;
+  --rail-ink-2: #4a5765;
+  --rail-line: #c4b8a5;
+
+  --mat-a: #f7f3eb;
+  --mat-b: #ede6da;
+  --icon-bg: transparent;
+  --ok: #1b7c4e;
+  --hue: #b86c22;
+
+  --hp-bronze: #b86c22;
+  --hp-bronze-dim: rgba(184, 108, 34, 0.14);
+  --hp-teal: #15777a;
+  --hp-teal-dim: rgba(21, 119, 122, 0.12);
+  --hp-steel-hi: rgba(24, 33, 43, 0.05);
+  --hp-shadow: 0 14px 34px rgba(34, 42, 52, 0.12);
+  --hp-shadow-sm: 0 4px 12px rgba(34, 42, 52, 0.08);
+  --hp-cell-idle: #e3dbcd;
+}
+
+@media print {
+  html[data-skin="handpan"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f5f3ef;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #888888;
+    --link: #000000;
+    --focus: #000000;
+    --key-bg: #eeeeee;
+    --key-edge: #999999;
+    --mark: #eeeeee;
+    --frame: #444444;
+    --rail: #ffffff;
+    --rail-2: #f0f0f0;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #cccccc;
+    --mat-a: #ffffff;
+    --mat-b: #f5f5f5;
+    --icon-bg: transparent;
+    --ok: #1b7c4e;
+    --hue: #8a5018;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------
+   Canvas Backdrop: Concentric Standing-Wave Ripples & Hammered Steel Atmosphere
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) .canvas {
+  background-color: var(--check-a);
+  background-image:
+    radial-gradient(ellipse 760px 520px at 14% 8%, var(--hp-bronze-dim), transparent 68%),
+    radial-gradient(ellipse 680px 500px at 88% 82%, var(--hp-teal-dim), transparent 68%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'><g fill='none' stroke='%239cb0c4' stroke-opacity='0.09'><circle cx='110' cy='110' r='26' stroke-width='1.1'/><circle cx='110' cy='110' r='54' stroke-width='0.9' stroke-dasharray='6 6'/><circle cx='110' cy='110' r='86' stroke-width='0.8'/><ellipse cx='110' cy='56' rx='18' ry='12' stroke-width='0.8'/><ellipse cx='110' cy='164' rx='18' ry='12' stroke-width='0.8'/><ellipse cx='56' cy='110' rx='12' ry='18' stroke-width='0.8'/><ellipse cx='164' cy='110' rx='12' ry='18' stroke-width='0.8'/></g></svg>");
+  background-size: auto, auto, 220px 220px;
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-attachment: fixed;
+}
+
+html[data-skin="handpan"][data-theme="light"] .canvas {
+  background-image:
+    radial-gradient(ellipse 760px 520px at 14% 8%, rgba(184, 108, 34, 0.11), transparent 68%),
+    radial-gradient(ellipse 680px 500px at 88% 82%, rgba(21, 119, 122, 0.09), transparent 68%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'><g fill='none' stroke='%235a4b3a' stroke-opacity='0.075'><circle cx='110' cy='110' r='26' stroke-width='1.1'/><circle cx='110' cy='110' r='54' stroke-width='0.9' stroke-dasharray='6 6'/><circle cx='110' cy='110' r='86' stroke-width='0.8'/><ellipse cx='110' cy='56' rx='18' ry='12' stroke-width='0.8'/><ellipse cx='110' cy='164' rx='18' ry='12' stroke-width='0.8'/><ellipse cx='56' cy='110' rx='12' ry='18' stroke-width='0.8'/><ellipse cx='164' cy='110' rx='12' ry='18' stroke-width='0.8'/></g></svg>");
+}
+
+/* ------------------------------------------------------------------------------------------
+   Sidebar Rail: Sculpted Acoustic Edge
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) .rail {
+  background: linear-gradient(180deg, var(--rail) 0%, var(--rail-2) 100%);
+  border-right: 1px solid var(--rail-line);
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.22);
+}
+
+html[data-skin="handpan"][data-theme="light"] .rail {
+  box-shadow: 2px 0 16px rgba(34, 42, 52, 0.07);
+}
+
+:where(html[data-skin="handpan"]) .rail-tabs button, :where(html[data-skin="handpan"]) .rail-tabs a {
+  border-radius: 999px;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Main Sheet & Typography
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) .sheet {
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--hp-shadow);
+  font-family: var(--serif);
+}
+
+:where(html[data-skin="handpan"]) .sheet h1, :where(html[data-skin="handpan"]) .sheet h2, :where(html[data-skin="handpan"]) .sheet h3 {
+  font-family: var(--display);
+  letter-spacing: -0.015em;
+}
+
+:where(html[data-skin="handpan"]) .sheet-head {
+  border-bottom: 1px solid var(--line);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Module Hero: Curved Hammered-Steel Resonator Dome Banner
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) .module-hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1.5px solid var(--frame);
+  background:
+    radial-gradient(circle at 86% 42%, rgba(226, 155, 77, 0.22) 0%, rgba(226, 155, 77, 0.06) 24%, transparent 52%),
+    radial-gradient(circle at 86% 42%, transparent 28%, rgba(88, 207, 209, 0.14) 28.5%, transparent 30.5%),
+    radial-gradient(circle at 86% 42%, transparent 44%, rgba(226, 155, 77, 0.13) 44.5%, transparent 46.5%),
+    radial-gradient(circle at 86% 42%, transparent 60%, rgba(160, 184, 206, 0.08) 60.5%, transparent 62.5%),
+    linear-gradient(135deg, var(--band) 0%, var(--sheet) 100%);
+  box-shadow: var(--hp-shadow-sm);
+}
+
+:where(html[data-skin="handpan"]) .module-hero .emblem {
+  border-radius: 50%;
+  border: 2px solid var(--hp-bronze);
+  background: radial-gradient(circle, rgba(226, 155, 77, 0.18), rgba(14, 19, 25, 0.85));
+  box-shadow: 0 0 0 4px var(--hp-bronze-dim), 0 8px 20px rgba(0, 0, 0, 0.34);
+  padding: 4px;
+  overflow: hidden;
+}
+
+html[data-skin="handpan"][data-theme="light"] .module-hero .emblem {
+  background: radial-gradient(circle, rgba(255, 248, 236, 0.96), rgba(230, 221, 206, 0.96));
+  box-shadow: 0 0 0 4px var(--hp-bronze-dim), 0 6px 16px rgba(34, 42, 52, 0.14);
+}
+
+:where(html[data-skin="handpan"]) .module-hero .emblem img {
+  border-radius: 50%;
+  display: block;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Cards, Panels, Lesson Rows & Buttons (Soft Metallic Geometry — Zero Hard Pixel Shadows)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) .panel, :where(html[data-skin="handpan"]) .card, :where(html[data-skin="handpan"]) .lesson-row {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--band);
+  box-shadow: var(--hp-shadow-sm);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+:where(html[data-skin="handpan"]) .card:hover, :where(html[data-skin="handpan"]) .lesson-row:hover {
+  border-color: var(--hp-bronze);
+  transform: translateY(-2px);
+}
+
+:where(html[data-skin="handpan"]) .btn {
+  border-radius: 999px;
+  border: 1.5px solid var(--frame);
+  box-shadow: none;
+  font-family: var(--display);
+  font-weight: 600;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+:where(html[data-skin="handpan"]) .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px var(--hp-bronze-dim);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Harmonic Standing-Wave Progress Bars (Replaces Stepped Pixel Bar)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) .bar {
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: var(--hp-cell-idle);
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.28);
+}
+
+:where(html[data-skin="handpan"]) .bar::after {
+  display: none;
+  content: none;
+}
+
+:where(html[data-skin="handpan"]) .bar > i {
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent, #c87d32) 0%, #e4a657 52%, var(--hp-teal) 100%);
+  box-shadow: 0 0 10px var(--hp-bronze-dim);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Exercise Grid Cells: Hammered Tonefield Ovals With Central Dimple Dot
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) .cell {
+  position: relative;
+  border-radius: 999px;
+  border: 1.5px solid var(--line-2);
+  background: radial-gradient(circle at 42% 35%, var(--band), var(--hp-cell-idle));
+  box-shadow: none;
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+:where(html[data-skin="handpan"]) .cell::after {
+  content: "";
+  position: absolute;
+  inset: 34%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}
+
+:where(html[data-skin="handpan"]) .cell:hover {
+  border-color: var(--hp-bronze);
+  transform: scale(1.12);
+  box-shadow: 0 0 0 3px var(--hp-bronze-dim);
+}
+
+:where(html[data-skin="handpan"]) .cell.done {
+  border-color: var(--hp-teal);
+  background: radial-gradient(circle at 38% 32%, #f0b973 0%, var(--accent, #c87d32) 58%, #8f531a 100%);
+  box-shadow: 0 0 8px var(--hp-bronze-dim);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Guide Exercises, Callouts & Chips
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) .item {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--sheet);
+  box-shadow: var(--hp-shadow-sm);
+  padding: 1.15rem 1.3rem;
+}
+
+:where(html[data-skin="handpan"]) .item-head {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.65rem;
+}
+
+:where(html[data-skin="handpan"]) .item-num {
+  border-radius: 999px;
+  background: var(--hp-bronze-dim);
+  color: var(--hp-bronze);
+  border: 1px solid var(--frame);
+  padding: 0.12rem 0.65rem;
+  font-size: 0.78em;
+}
+
+:where(html[data-skin="handpan"]) .chip {
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: var(--band);
+}
+
+:where(html[data-skin="handpan"]) .startfrom {
+  border-left: 3.5px solid var(--hp-teal);
+  background: var(--hp-teal-dim);
+  border-radius: 0 10px 10px 0;
+  padding: 0.65rem 0.95rem;
+}
+
+:where(html[data-skin="handpan"]) .check {
+  border-left: 3.5px solid var(--ok);
+  background: rgba(88, 214, 154, 0.10);
+  border-radius: 0 10px 10px 0;
+  padding: 0.65rem 0.95rem;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Figures, Illustrations & Converted-Docs Responsive Table Safeguards
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="handpan"]) figure, :where(html[data-skin="handpan"]) figure.shot {
+  max-width: 100%;
+  margin: 1.15rem 0;
+  padding: 0.6rem;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--mat-a);
+}
+
+:where(html[data-skin="handpan"]) figure.shot img, :where(html[data-skin="handpan"]) .item img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 0 auto;
+}
+
+:where(html[data-skin="handpan"]) figure.shot figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.86rem;
+  color: var(--ink-2);
+  text-align: center;
+}
+
+:where(html[data-skin="handpan"]) .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+:where(html[data-skin="handpan"]) .table-wrap th {
+  white-space: normal;
+  background: var(--band);
+  color: var(--ink);
+  font-family: var(--display);
+}
+
+:where(html[data-skin="handpan"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Reduced-Motion / Animations-Off Compliance
+   ------------------------------------------------------------------------------------------ */
+html[data-skin="handpan"][data-anim="off"] .card, html[data-skin="handpan"][data-anim="off"] .lesson-row, html[data-skin="handpan"][data-anim="off"] .btn, html[data-skin="handpan"][data-anim="off"] .cell {
+  transition: none !important;
+  transform: none !important;
+}
+

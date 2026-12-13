@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 376" width="780" height="376" role="img" aria-label="Major Contemplative Traditions and Modern Clinical Meditation Programs">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="374" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">Major Contemplative &amp; Clinical Meditation Lineages</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">Historical roots and modern evidence-based adaptations share core attention and awareness skills</text>
+
+  <!-- Row 1: Historical roots -->
+  <rect x="28" y="84" width="228" height="114" rx="10" fill="#f3eee0" stroke="#8a6d3b" stroke-width="1.8"/>
+  <text x="142" y="108" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#5e4822">Early Buddhist (Pali)</text>
+  <text x="142" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3b3120">Anapanasati &amp; Satipatthana</text>
+  <text x="142" y="148" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3b3120">Samatha (calm) + Vipassana (insight)</text>
+  <text x="142" y="167" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3b3120">Metta &amp; Four Brahmaviharas</text>
+  <text x="142" y="187" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-style="italic" fill="#6e5730">~5th c. BCE onward</text>
+
+  <rect x="276" y="84" width="228" height="114" rx="10" fill="#ece9f4" stroke="#6b5a8a" stroke-width="1.8"/>
+  <text x="390" y="108" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#463861">Zen &amp; Tibetan Mahayana</text>
+  <text x="390" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#2a2436">Zazen, Shikantaza ("just sitting")</text>
+  <text x="390" y="148" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#2a2436">Koan inquiry, Kinhin walking</text>
+  <text x="390" y="167" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#2a2436">Tonglen compassion &amp; Open Presence</text>
+  <text x="390" y="187" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-style="italic" fill="#52456b">China, Japan, Korea, Tibet</text>
+
+  <rect x="524" y="84" width="228" height="114" rx="10" fill="#f5eae7" stroke="#9a5d52" stroke-width="1.8"/>
+  <text x="638" y="108" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#6b3b33">Classical Yoga (Patanjali)</text>
+  <text x="638" y="129" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#362522">Eight Limbs (Ashtanga Yoga)</text>
+  <text x="638" y="148" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#362522">Asana, Pranayama, Pratyahara</text>
+  <text x="638" y="167" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#362522">Dharana → Dhyana → Samadhi</text>
+  <text x="638" y="187" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-style="italic" fill="#75453d">Yoga Sutras (~2nd–4th c. CE)</text>
+
+  <!-- Downward arrows -->
+  <path d="M 142 200 L 240 242" fill="none" stroke="#46584f" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M 390 200 L 390 242" fill="none" stroke="#46584f" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M 638 200 L 540 242" fill="none" stroke="#46584f" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Row 2: Clinical & Secular -->
+  <rect x="88" y="248" width="604" height="106" rx="12" fill="#e5efe9" stroke="#4a735c" stroke-width="2"/>
+  <text x="390" y="274" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#244030">Modern Clinical &amp; Secular Evidence-Based Programs</text>
+  <text x="195" y="302" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#2c4a39">MBSR (1979)</text>
+  <text x="195" y="320" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#25332b">Kabat-Zinn: Stress &amp; pain</text>
+  <text x="195" y="336" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#25332b">Body scan, sitting, yoga</text>
+
+  <text x="390" y="302" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#2c4a39">MBCT (2000s)</text>
+  <text x="390" y="320" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#25332b">Segal, Williams, Teasdale</text>
+  <text x="390" y="336" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#25332b">Depression relapse prevention</text>
+
+  <text x="585" y="302" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#2c4a39">ACT, DBT &amp; Benson (1975)</text>
+  <text x="585" y="320" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#25332b">Relaxation Response, defusion,</text>
+  <text x="585" y="336" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#25332b">distress tolerance, values</text>
+
+</svg>

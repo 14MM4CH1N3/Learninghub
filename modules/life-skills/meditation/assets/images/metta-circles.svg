@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 398" width="780" height="398" role="img" aria-label="Five Expanding Circles of Loving-Kindness and the Four Brahmaviharas">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="396" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">Five Expanding Circles of Loving-Kindness (Metta)</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">Gradually extending goodwill from the easiest recipient outward to all beings</text>
+
+  <!-- Concentric rings on left -->
+  <circle cx="230" cy="232" r="144" fill="#e5efe9" stroke="#4a735c" stroke-width="1.8"/>
+  <circle cx="230" cy="232" r="115" fill="#ece9f4" stroke="#6b5a8a" stroke-width="1.8"/>
+  <circle cx="230" cy="232" r="86" fill="#f3eee0" stroke="#8a6d3b" stroke-width="1.8"/>
+  <circle cx="230" cy="232" r="57" fill="#f5eae7" stroke="#9a5d52" stroke-width="1.8"/>
+  <circle cx="230" cy="232" r="28" fill="#9a5d52"/>
+  <text x="230" y="236" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">1. Self</text>
+  <text x="230" y="194" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#6b3b33">2. Benefactor</text>
+  <text x="230" y="165" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#5e4822">3. Neutral Person</text>
+  <text x="230" y="136" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#463861">4. Difficult Person</text>
+  <text x="230" y="108" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#244030">5. All Beings</text>
+
+  <!-- Right side: Classical phrases & Four Brahmaviharas -->
+  <rect x="404" y="88" width="346" height="142" rx="11" fill="#ffffff" stroke="#d0cabd" stroke-width="1.5"/>
+  <text x="424" y="114" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#6b3b33">Traditional Metta Phrases</text>
+  <text x="424" y="140" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-style="italic" fill="#2c332e">"May I / you be safe and protected."</text>
+  <text x="424" y="164" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-style="italic" fill="#2c332e">"May I / you be healthy and strong."</text>
+  <text x="424" y="188" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-style="italic" fill="#2c332e">"May I / you be peaceful and happy."</text>
+  <text x="424" y="212" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" font-style="italic" fill="#2c332e">"May I / you live with ease."</text>
+
+  <rect x="404" y="246" width="346" height="126" rx="11" fill="#f5eae7" stroke="#9a5d52" stroke-width="1.5"/>
+  <text x="424" y="272" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#6b3b33">The Four Brahmaviharas (Sublime States)</text>
+  <text x="424" y="296" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#362522"><tspan font-weight="700">Metta:</tspan> Unconditional goodwill &amp; warmth</text>
+  <text x="424" y="317" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#362522"><tspan font-weight="700">Karuna:</tspan> Compassion meeting suffering</text>
+  <text x="424" y="338" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#362522"><tspan font-weight="700">Mudita:</tspan> Joy in others' well-being</text>
+  <text x="424" y="359" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#362522"><tspan font-weight="700">Upekkha:</tspan> Balanced, steady equanimity</text>
+
+</svg>

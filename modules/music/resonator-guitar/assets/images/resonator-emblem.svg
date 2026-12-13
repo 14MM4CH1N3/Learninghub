@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Resonator Guitar Emblem">
+  <title>Resonator Guitar Emblem</title>
+  <defs>
+    <radialGradient id="plate" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#f3f6fa"/>
+      <stop offset="45%" stop-color="#b8c2ce"/>
+      <stop offset="82%" stop-color="#6b7684"/>
+      <stop offset="100%" stop-color="#3c434d"/>
+    </radialGradient>
+    <radialGradient id="cone" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f8d89c"/>
+      <stop offset="55%" stop-color="#c47a2c"/>
+      <stop offset="100%" stop-color="#5e330d"/>
+    </radialGradient>
+    <clipPath id="plateClip">
+      <circle cx="64" cy="64" r="60"/>
+    </clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="url(#plate)" stroke="#d99a4e" stroke-width="3"/>
+  <g clip-path="url(#plateClip)">
+    <circle cx="64" cy="64" r="52" fill="none" stroke="#30363f" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <polygon points="98.7,80.5 103.7,71.5 108.7,80.5 103.7,89.5" transform="rotate(112.5 103.7 80.5)" fill="#181b20" stroke="#e4b36a" stroke-width="0.8"/><polygon points="75.5,103.7 80.5,94.7 85.5,103.7 80.5,112.7" transform="rotate(157.5 80.5 103.7)" fill="#181b20" stroke="#e4b36a" stroke-width="0.8"/><polygon points="42.5,103.7 47.5,94.7 52.5,103.7 47.5,112.7" transform="rotate(202.5 47.5 103.7)" fill="#181b20" stroke="#e4b36a" stroke-width="0.8"/><polygon points="19.3,80.5 24.3,71.5 29.3,80.5 24.3,89.5" transform="rotate(247.5 24.3 80.5)" fill="#181b20" stroke="#e4b36a" stroke-width="0.8"/><polygon points="19.3,47.5 24.3,38.5 29.3,47.5 24.3,56.5" transform="rotate(292.5 24.3 47.5)" fill="#181b20" stroke="#e4b36a" stroke-width="0.8"/><polygon points="42.5,24.3 47.5,15.3 52.5,24.3 47.5,33.3" transform="rotate(337.5 47.5 24.3)" fill="#181b20" stroke="#e4b36a" stroke-width="0.8"/><polygon points="75.5,24.3 80.5,15.3 85.5,24.3 80.5,33.3" transform="rotate(382.5 80.5 24.3)" fill="#181b20" stroke="#e4b36a" stroke-width="0.8"/><polygon points="98.7,47.5 103.7,38.5 108.7,47.5 103.7,56.5" transform="rotate(427.5 103.7 47.5)" fill="#181b20" stroke="#e4b36a" stroke-width="0.8"/>
+    <circle cx="64" cy="64" r="28" fill="url(#cone)" stroke="#23272d" stroke-width="2"/>
+    <circle cx="64" cy="64" r="20" fill="none" stroke="#fce2b0" stroke-width="1.2" opacity="0.72"/>
+    <circle cx="64" cy="64" r="11.5" fill="none" stroke="#fce2b0" stroke-width="1" opacity="0.62"/>
+    <line x1="46.0" y1="2" x2="46.0" y2="126" stroke="#f4ebd9" stroke-width="1.60" opacity="0.92"/><line x1="53.2" y1="2" x2="53.2" y2="126" stroke="#f4ebd9" stroke-width="1.46" opacity="0.92"/><line x1="60.4" y1="2" x2="60.4" y2="126" stroke="#f4ebd9" stroke-width="1.32" opacity="0.92"/><line x1="67.6" y1="2" x2="67.6" y2="126" stroke="#f4ebd9" stroke-width="1.18" opacity="0.92"/><line x1="74.8" y1="2" x2="74.8" y2="126" stroke="#f4ebd9" stroke-width="1.04" opacity="0.92"/><line x1="82.0" y1="2" x2="82.0" y2="126" stroke="#f4ebd9" stroke-width="0.90" opacity="0.92"/>
+    <!-- Bridge saddle & handrest -->
+    <rect x="33" y="59" width="62" height="10" rx="4" fill="#23272d" stroke="#e8be78" stroke-width="1.4"/>
+    <rect x="42" y="62.5" width="44" height="3" rx="1.5" fill="#f3d7a0"/>
+  </g>
+  <!-- Coverplate rim screws -->
+  <g fill="#23272d" stroke="#e4ebf2" stroke-width="0.7">
+    <circle cx="64" cy="8.5" r="2.2"/><circle cx="64" cy="119.5" r="2.2"/>
+    <circle cx="8.5" cy="64" r="2.2"/><circle cx="119.5" cy="64" r="2.2"/>
+    <circle cx="24.8" cy="24.8" r="2.2"/><circle cx="103.2" cy="24.8" r="2.2"/>
+    <circle cx="24.8" cy="103.2" r="2.2"/><circle cx="103.2" cy="103.2" r="2.2"/>
+  </g>
+</svg>

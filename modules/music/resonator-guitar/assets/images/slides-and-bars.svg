@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" role="img" aria-label="Slides, Tone Bars, Picks, and Nut Extender">
+  <title>Slides, Tone Bars, Picks, and Nut Extender</title>
+  <defs>
+    <linearGradient id="alumGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="48%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#9ca6b2"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8be78"/>
+      <stop offset="50%" stop-color="#c47a2c"/>
+      <stop offset="100%" stop-color="#874c14"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="389" rx="10" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c1f24">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#22252a"/>
+<rect x="1" y="42" width="758" height="11" fill="#22252a"/>
+<rect x="1" y="51" width="758" height="3" fill="#b86f24"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#f7f4ee">Essential Resonator Gear: Slides, Tone Bars, Picks &amp; Nut Extenders</text>
+<text x="20" y="43" font-size="11.5" fill="#c7ccd4">Choosing the right hardware for roundneck bottleneck or squareneck lap style</text>
+
+    <rect x="20" y="68" width="350" height="146" rx="8" fill="#f7ebd6" stroke="#b86f24" stroke-width="1.3"/>
+    <text x="34" y="90" font-size="13" font-weight="700" fill="#4a2a14">Roundneck Bottleneck Slides</text>
+    <!-- Glass slide -->
+    <rect x="38" y="106" width="84" height="28" rx="10" fill="#a8e0f0" fill-opacity="0.65" stroke="#4b6278" stroke-width="2"/>
+    <line x1="48" y1="113" x2="112" y2="113" stroke="#ffffff" stroke-width="2.5" opacity="0.8"/>
+    <text x="80" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Glass / Pyrex</text>
+    <text x="80" y="164" text-anchor="middle" font-size="9.5" fill="#545b66">Warm, smooth,</text>
+    <text x="80" y="176" text-anchor="middle" font-size="9.5" fill="#545b66">classic Delta voice</text>
+    <!-- Brass slide -->
+    <rect x="150" y="106" width="84" height="28" rx="10" fill="url(#brassGrad)" stroke="#4a2a14" stroke-width="1.8"/>
+    <line x1="160" y1="113" x2="224" y2="113" stroke="#fff2cc" stroke-width="2" opacity="0.7"/>
+    <text x="192" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Heavy Brass</text>
+    <text x="192" y="164" text-anchor="middle" font-size="9.5" fill="#545b66">Bright, gritty,</text>
+    <text x="192" y="176" text-anchor="middle" font-size="9.5" fill="#545b66">maximum sustain</text>
+    <!-- Ceramic / Steel -->
+    <rect x="262" y="106" width="84" height="28" rx="10" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.8"/>
+    <text x="304" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Steel / Ceramic</text>
+    <text x="304" y="164" text-anchor="middle" font-size="9.5" fill="#545b66">Steel: crisp cut</text>
+    <text x="304" y="176" text-anchor="middle" font-size="9.5" fill="#545b66">Ceramic: woody</text>
+    <text x="34" y="202" font-size="9.8" font-weight="600" fill="#4a2a14">Fit: Snug on ring or pinky finger — no wobble, never cuts circulation.</text>
+    
+    <rect x="390" y="68" width="350" height="146" rx="8" fill="#e4edf5" stroke="#4b6278" stroke-width="1.3"/>
+    <text x="404" y="90" font-size="13" font-weight="700" fill="#4b6278">Squareneck Steel Tone Bars</text>
+    <!-- Stevens bar -->
+    <path d="M408,134 L408,116 Q408,108 418,108 L478,108 Q490,108 494,118 L494,134 Z" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.8"/>
+    <path d="M420,108 Q450,118 480,108" fill="none" stroke="#4b6278" stroke-width="2"/>
+    <text x="451" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Stevens Bar</text>
+    <text x="451" y="164" text-anchor="middle" font-size="9.5" fill="#545b66">Grooved top,</text>
+    <text x="451" y="176" text-anchor="middle" font-size="9.5" fill="#545b66">pull-off &amp; slant king</text>
+    <!-- Shubb Pearse -->
+    <path d="M522,134 L522,114 Q522,107 532,107 L592,107 Q608,107 608,120 L608,134 Z" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.8"/>
+    <text x="565" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Shubb / Pearse</text>
+    <text x="565" y="164" text-anchor="middle" font-size="9.5" fill="#545b66">Extra mass &amp;</text>
+    <text x="565" y="176" text-anchor="middle" font-size="9.5" fill="#545b66">cutaway grip</text>
+    <!-- Bullet bar -->
+    <rect x="634" y="110" width="88" height="24" rx="12" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.8"/>
+    <text x="678" y="150" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Bullet Bar</text>
+    <text x="678" y="164" text-anchor="middle" font-size="9.5" fill="#545b66">Smooth tip,</text>
+    <text x="678" y="176" text-anchor="middle" font-size="9.5" fill="#545b66">Hawaiian / C6</text>
+    <text x="404" y="202" font-size="9.2" font-weight="600" fill="#4b6278">Heavy mass (~4–5.5 oz) drives the cone cleanly without squeezing.</text>
+    
+    <rect x="20" y="228" width="350" height="142" rx="8" fill="#f1ebe0" stroke="#cfc5b4" stroke-width="1.3"/>
+    <text x="34" y="250" font-size="13" font-weight="700" fill="#1c1f24">Thumbpick &amp; Metal Fingerpicks</text>
+    <!-- Thumbpick -->
+    <ellipse cx="82" cy="292" rx="22" ry="15" fill="none" stroke="#b86f24" stroke-width="7"/>
+    <path d="M98,298 L124,316 L104,316 Z" fill="#b86f24" stroke="#4a2a14" stroke-width="1.3"/>
+    <text x="90" y="338" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Thumbpick (T)</text>
+    <text x="90" y="352" text-anchor="middle" font-size="9.5" fill="#545b66">Plastic/celluloid blade</text>
+    <!-- Fingerpicks I and M -->
+    <g transform="translate(172, 266)">
+      <path d="M12,48 C2,32 6,10 22,8 C38,10 42,32 32,48 L22,22 Z" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.5"/>
+      <text x="22" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1f24">Index (I)</text>
+    </g>
+    <g transform="translate(232, 266)">
+      <path d="M12,48 C2,32 6,10 22,8 C38,10 42,32 32,48 L22,22 Z" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.5"/>
+      <text x="22" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1f24">Middle (M)</text>
+    </g>
+    <text x="224" y="352" text-anchor="middle" font-size="9.5" fill="#545b66">Blade curves WITH finger pad</text>
+    
+    <rect x="390" y="228" width="350" height="142" rx="8" fill="#dff2ef" stroke="#25756b" stroke-width="1.3"/>
+    <text x="404" y="250" font-size="13" font-weight="700" fill="#25756b">Nut Extender (Roundneck → Lap Conversion)</text>
+    <!-- Neck side view -->
+    <rect x="414" y="306" width="210" height="24" rx="2" fill="#c88d55" stroke="#4a2a14" stroke-width="1.5"/>
+    <rect x="444" y="300" width="180" height="6" fill="#2c2623"/>
+    <!-- Original nut -->
+    <rect x="438" y="294" width="6" height="12" fill="#ffffff" stroke="#1c1f24" stroke-width="1"/>
+    <!-- Clip-on Nut Extender -->
+    <path d="M432,306 L432,276 L450,276 L450,300 L444,300 L444,292 L438,292 L438,306 Z" fill="url(#brassGrad)" stroke="#4a2a14" stroke-width="1.6"/>
+    <!-- Raised string -->
+    <line x1="408" y1="296" x2="441" y2="276" stroke="#1c1f24" stroke-width="2"/>
+    <line x1="441" y1="276" x2="624" y2="276" stroke="#1c1f24" stroke-width="2"/>
+    <!-- Height arrow -->
+    <line x1="472" y1="277" x2="472" y2="299" stroke="#b83b2a" stroke-width="1.6"/>
+    <text x="480" y="291" font-size="9.5" font-weight="700" fill="#b83b2a">Raised +3/8" action!</text>
+    <text x="642" y="280" font-size="10" font-weight="700" fill="#1c1f24">No glue or mods:</text>
+    <text x="642" y="296" font-size="9.5" fill="#545b66">Slips over existing</text>
+    <text x="642" y="310" font-size="9.5" fill="#545b66">nut; held in place</text>
+    <text x="642" y="324" font-size="9.5" fill="#545b66">by string tension.</text>
+    <text x="404" y="347" font-size="9.3" font-weight="700" fill="#b83b2a">Warning: Use Low-Bass G or Open D on a roundneck —</text>
+    <text x="404" y="361" font-size="9.3" font-weight="600" fill="#b83b2a">never tune a roundneck up to High-Bass GBDGBD!</text>
+    
+  </g>
+</svg>

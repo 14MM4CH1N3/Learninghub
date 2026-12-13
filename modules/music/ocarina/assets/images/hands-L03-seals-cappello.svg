@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 398" width="760" height="398" role="img" aria-label="Lesson 3 Pad Imprint Seal Test and Cappello Shift">
+  <title>Lesson 3 Pad Imprint Seal Test and Cappello Shift</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="397" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Lesson 3 Step-by-Step Visual: Pad-Imprint Seal Test &amp; High-Note Shift</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Verify complete airtight finger rings on C5 and rehearse the silent thumb-slide transition to High F6</text>
+    <rect x="20" y="68" width="350" height="314" rx="8" fill="#ddf2ec" stroke="#2e856e" stroke-width="1.5"/>
+    <text x="195" y="90" text-anchor="middle" font-size="12.2" font-weight="700" fill="#2e856e">Exercise 3.3: 5-Second Pad-Imprint Audit</text>
+    <rect x="34" y="104" width="322" height="148" rx="6" fill="#ffffff" stroke="#2e856e"/>
+    <!-- Good finger pad with centered circle imprint -->
+    <rect x="64" y="122" width="108" height="112" rx="18" fill="#f0c8a8" stroke="#873b18" stroke-width="1.5"/>
+    <circle cx="118" cy="166" r="20" fill="none" stroke="#2e856e" stroke-width="2.8"/>
+    <text x="118" y="206" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2e856e">✓ Full Ring</text>
+    <text x="118" y="220" text-anchor="middle" font-size="8.2" fill="#4d5d6b">Centered on pad</text>
+    <!-- Bad finger pad with broken half-moon edge -->
+    <rect x="218" y="122" width="108" height="112" rx="18" fill="#f0c8a8" stroke="#b83b3b" stroke-width="1.5"/>
+    <path d="M236,144 A20,20 0 0,1 244,182" fill="none" stroke="#b83b3b" stroke-width="2.8" stroke-dasharray="4 3"/>
+    <text x="272" y="206" text-anchor="middle" font-size="9.2" font-weight="700" fill="#b83b3b">✗ Broken Arc</text>
+    <text x="272" y="220" text-anchor="middle" font-size="8.2" fill="#4d5d6b">Air leaks off edge!</text>
+
+    <text x="36" y="274" font-size="9.6" font-weight="700" fill="#1a2229">How to Run the Seal Check:</text>
+    <text x="36" y="293" font-size="9.2" fill="#1a2229">1. Cover all 10 main holes firmly for 5 seconds.</text>
+    <text x="36" y="310" font-size="9.2" fill="#1a2229">2. Flip hands palm-up: inspect every fingertip pad.</text>
+    <text x="36" y="327" font-size="9.2" fill="#1a2229">3. Any crescent or missing ring = adjust wrist angle!</text>
+    <text x="36" y="348" font-size="9.2" font-weight="700" fill="#2e856e">Goal: All 10 pads show centered, unbroken circles.</text>
+
+    <!-- Right: Silent Grip Drill C6 -> F6 -->
+    <rect x="390" y="68" width="350" height="314" rx="8" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.5"/>
+    <text x="565" y="90" text-anchor="middle" font-size="12.2" font-weight="700" fill="#11445c">Exercise 3.4: Silent High-Register Grip Drill</text>
+    <rect x="404" y="104" width="322" height="58" rx="6" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.3"/><text x="418" y="124" font-size="10.2" font-weight="700" fill="#1e6b8c">1. Start on High C6</text><text x="418" y="141" font-size="8.8" fill="#1a2229">LT + RT + L4 firmly closed; other 7 fingers hover </text><text x="418" y="154" font-size="8.8" fill="#1a2229">1 cm above holes.</text><rect x="404" y="170" width="322" height="58" rx="6" fill="#ffffff" stroke="#2e856e" stroke-width="1.3"/><text x="418" y="190" font-size="10.2" font-weight="700" fill="#2e856e">2. Slide LT Sideways (D6)</text><text x="418" y="207" font-size="8.8" fill="#1a2229">Do NOT yank thumb away — slide it onto smooth cera</text><text x="418" y="220" font-size="8.8" fill="#1a2229">mic beside hole.</text><rect x="404" y="236" width="322" height="58" rx="6" fill="#ffffff" stroke="#c78524" stroke-width="1.3"/><text x="418" y="256" font-size="10.2" font-weight="700" fill="#c78524">3. Slide RT Sideways (E6)</text><text x="418" y="273" font-size="8.8" fill="#1a2229">Cradle tail gently with R pinky/palm edge while L4</text><text x="418" y="286" font-size="8.8" fill="#1a2229">still anchors.</text><rect x="404" y="302" width="322" height="58" rx="6" fill="#ffffff" stroke="#c45d2c" stroke-width="1.3"/><text x="418" y="322" font-size="10.2" font-weight="700" fill="#c45d2c">4. Lift L4 (F6 Cappello)</text><text x="418" y="339" font-size="8.8" fill="#1a2229">3-point balance: Mouthpiece + L index palm side + </text><text x="418" y="352" font-size="8.8" fill="#1a2229">R palm cradle!</text>
+  </g>
+</svg>

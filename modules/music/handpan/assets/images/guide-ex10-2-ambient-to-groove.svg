@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 312" width="760" height="312" role="img" aria-label="Exercise 10.2 Visual: Seamless Rubato-to-Groove Transition">
+  <title>Exercise 10.2 Visual: Seamless Rubato-to-Groove Transition</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="311" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 10.2 Visual: Seamless Rubato-to-Groove Transition</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Bridge meditative free-time space into a locked rhythmic groove without abrupt tempo jumps</text>
+    
+    
+        <rect x="20" y="76" width="170" height="162" rx="8" fill="#e2f3f3" stroke="#1d7a7d" stroke-width="1.6"/>
+        <rect x="20" y="76" width="170" height="28" rx="8" fill="#1d7a7d"/>
+        <rect x="20" y="94" width="170" height="10" fill="#1d7a7d"/>
+        <text x="105" y="94" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">1. Rubato Free-Time</text>
+        <text x="105" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="#19212a">No strict tempo</text>
+        <text x="105" y="156" text-anchor="middle" font-size="9.2" fill="#4f5c69">Long Ding + 4 + 6</text>
+        <text x="105" y="180" text-anchor="middle" font-size="9.2" fill="#4f5c69">Wait 3–4 s per note</text>
+        <text x="105" y="218" text-anchor="middle" font-size="9.2" font-weight="800" fill="#1d7a7d">Bars 1–4</text>
+        <line x1="191" y1="156" x2="203" y2="156" stroke="#4f5c69" stroke-width="2" marker-end="url(#arrInk)"/>
+        <rect x="204" y="76" width="170" height="162" rx="8" fill="#e7ebf8" stroke="#4a5c9e" stroke-width="1.6"/>
+        <rect x="204" y="76" width="170" height="28" rx="8" fill="#4a5c9e"/>
+        <rect x="204" y="94" width="170" height="10" fill="#4a5c9e"/>
+        <text x="289" y="94" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">2. Ghost Pulse Enters</text>
+        <text x="289" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="#19212a">Whisper R-L-R-L</text>
+        <text x="289" y="156" text-anchor="middle" font-size="9.2" fill="#4f5c69">Lock 78 BPM clock</text>
+        <text x="289" y="180" text-anchor="middle" font-size="9.2" fill="#4f5c69">Keep volume pp</text>
+        <text x="289" y="218" text-anchor="middle" font-size="9.2" font-weight="800" fill="#4a5c9e">Bars 5–8</text>
+        <line x1="375" y1="156" x2="387" y2="156" stroke="#4f5c69" stroke-width="2" marker-end="url(#arrInk)"/>
+        <rect x="388" y="76" width="170" height="162" rx="8" fill="#f8ece0" stroke="#c87d32" stroke-width="1.6"/>
+        <rect x="388" y="76" width="170" height="28" rx="8" fill="#c87d32"/>
+        <rect x="388" y="94" width="170" height="10" fill="#c87d32"/>
+        <text x="473" y="94" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">3. Full Groove Blooms</text>
+        <text x="473" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="#19212a">Add Backbeat Slap</text>
+        <text x="473" y="156" text-anchor="middle" font-size="9.2" fill="#4f5c69">+ 3-3-2 Melody</text>
+        <text x="473" y="180" text-anchor="middle" font-size="9.2" fill="#4f5c69">Dynamic peak mf</text>
+        <text x="473" y="218" text-anchor="middle" font-size="9.2" font-weight="800" fill="#c87d32">Bars 9–12</text>
+        <line x1="559" y1="156" x2="571" y2="156" stroke="#4f5c69" stroke-width="2" marker-end="url(#arrInk)"/>
+        <rect x="572" y="76" width="170" height="162" rx="8" fill="#e1f3ea" stroke="#257852" stroke-width="1.6"/>
+        <rect x="572" y="76" width="170" height="28" rx="8" fill="#257852"/>
+        <rect x="572" y="94" width="170" height="10" fill="#257852"/>
+        <text x="657" y="94" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">4. Rubato Dissolve</text>
+        <text x="657" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="#19212a">Drop slaps &amp; ghosts</text>
+        <text x="657" y="156" text-anchor="middle" font-size="9.2" fill="#4f5c69">Stretch last 3 notes</text>
+        <text x="657" y="180" text-anchor="middle" font-size="9.2" fill="#4f5c69">Fade to Ding ring</text>
+        <text x="657" y="218" text-anchor="middle" font-size="9.2" font-weight="800" fill="#257852">Bars 13–16</text>
+        
+    <rect x="20" y="252" width="720" height="44" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+    <text x="380" y="278" text-anchor="middle" font-size="9.6" font-weight="700" fill="#19212a">The Secret Bridge: Introduce soft ghost notes DURING the fade of your last rubato note so the groove emerges organically.</text>
+    
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img">
+  <title>Compound Growth and Fee Drag Over 30 Years</title>
+  
+  <rect x="0" y="0" width="760" height="360" rx="8" fill="#faf6ec"/>
+  <rect x="6" y="6" width="748" height="348" rx="5" fill="none" stroke="#c5b592" stroke-width="1.2"/>
+  <line x1="24" y1="62" x2="736" y2="62" stroke="#9c7624" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="736" y2="66" stroke="#c5b592" stroke-width="0.8"/>
+  <text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#17241e">Compound Growth &amp; Expense Ratio Fee Drag ($500/mo, 30 Years)</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475a50">7.0% gross return before fees: comparing a 0.05% index fund vs. a 1.05% high-fee fund</text>
+
+
+  <line x1="80" y1="296" x2="610" y2="296" stroke="#475a50" stroke-width="1.2"/>
+  <line x1="80" y1="96" x2="80" y2="296" stroke="#475a50" stroke-width="1.2"/>
+  <line x1="80" y1="234" x2="610" y2="234" stroke="#c5b592" stroke-dasharray="3 3"/>
+  <line x1="80" y1="173" x2="610" y2="173" stroke="#c5b592" stroke-dasharray="3 3"/>
+  <line x1="80" y1="111" x2="610" y2="111" stroke="#c5b592" stroke-dasharray="3 3"/>
+
+  <text x="72" y="300" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475a50">$0</text>
+  <text x="72" y="238" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475a50">$200k</text>
+  <text x="72" y="177" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475a50">$400k</text>
+  <text x="72" y="115" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475a50">$600k</text>
+
+  <text x="80" y="315" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475a50">Yr 0</text>
+  <text x="257" y="315" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475a50">Yr 10</text>
+  <text x="433" y="315" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475a50">Yr 20</text>
+  <text x="610" y="315" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#475a50">Yr 30</text>
+
+  <polyline fill="none" stroke="#1f6a52" stroke-width="3.2" points="80.0,296.0 115.3,292.1 150.7,287.5 186.0,282.3 221.3,276.3 256.7,269.4 292.0,261.5 327.3,252.5 362.7,242.1 398.0,230.1 433.3,216.3 468.7,200.6 504.0,182.4 539.3,161.6 574.7,137.6 610.0,110.2"/>
+  <polyline fill="none" stroke="#9c4338" stroke-width="2.6" stroke-dasharray="6 3" points="80.0,296.0 115.3,292.1 150.7,287.7 186.0,282.7 221.3,277.1 256.7,270.9 292.0,263.8 327.3,255.8 362.7,246.8 398.0,236.7 433.3,225.3 468.7,212.5 504.0,198.1 539.3,181.8 574.7,163.5 610.0,142.9"/>
+  <polyline fill="none" stroke="#2a5d7c" stroke-width="2.2" points="80.0,296.0 115.3,292.3 150.7,288.6 186.0,284.9 221.3,281.2 256.7,277.5 292.0,273.8 327.3,270.2 362.7,266.5 398.0,262.8 433.3,259.1 468.7,255.4 504.0,251.7 539.3,248.0 574.7,244.3 610.0,240.6"/>
+
+  <circle cx="610" cy="110.2" r="4.5" fill="#1f6a52"/>
+  <text x="620" y="114.2" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#124233">~$604,000</text>
+  <text x="620" y="128.2" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#475a50">0.05% fee</text>
+
+  <circle cx="610" cy="142.9" r="4.5" fill="#9c4338"/>
+  <text x="620" y="146.9" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#9c4338">~$497,500</text>
+  <text x="620" y="160.9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#475a50">1.05% fee</text>
+
+  <circle cx="610" cy="240.6" r="4" fill="#2a5d7c"/>
+  <text x="620" y="244.6" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2a5d7c">$180,000</text>
+  <text x="620" y="258.6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#475a50">Cash put in</text>
+
+  <text x="380" y="340" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#17241e">A 1.0% annual fee difference costs roughly $106,500 over 30 years on the exact same contributions.</text>
+</svg>

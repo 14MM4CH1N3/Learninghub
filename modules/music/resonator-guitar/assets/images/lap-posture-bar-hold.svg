@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" role="img" aria-label="Squareneck Lap Posture and Bar Hold">
+  <title>Squareneck Lap Posture and Bar Hold</title>
+  <defs>
+    <linearGradient id="alumGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="48%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#9ca6b2"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8be78"/>
+      <stop offset="50%" stop-color="#c47a2c"/>
+      <stop offset="100%" stop-color="#874c14"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="449" rx="10" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c1f24">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#22252a"/>
+<rect x="1" y="42" width="758" height="11" fill="#22252a"/>
+<rect x="1" y="51" width="758" height="3" fill="#b86f24"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#f7f4ee">Squareneck Lap Posture, Tone-Bar Grip &amp; Bar Tipping</text>
+<text x="20" y="43" font-size="11.5" fill="#c7ccd4">Relaxed left-hand bar control with trailing-finger muting and single-string isolation</text>
+
+    <rect x="20" y="68" width="350" height="364" rx="8" fill="#e4edf5" stroke="#4b6278" stroke-width="1.4"/>
+    <text x="195" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b6278">1. Tone-Bar Hold (Top-Down View)</text>
+    <!-- Fretboard horizontal -->
+    <rect x="36" y="124" width="318" height="112" rx="4" fill="#2d2621" opacity="0.14"/>
+    <line x1="36" y1="136" x2="354" y2="136" stroke="#4b6278" stroke-width="1.00"/><line x1="36" y1="153" x2="354" y2="153" stroke="#4b6278" stroke-width="1.28"/><line x1="36" y1="170" x2="354" y2="170" stroke="#4b6278" stroke-width="1.56"/><line x1="36" y1="187" x2="354" y2="187" stroke="#4b6278" stroke-width="1.84"/><line x1="36" y1="204" x2="354" y2="204" stroke="#4b6278" stroke-width="2.12"/><line x1="36" y1="221" x2="354" y2="221" stroke="#4b6278" stroke-width="2.40"/><line x1="86" y1="124" x2="86" y2="236" stroke="#858f9b" stroke-width="2"/><line x1="174" y1="124" x2="174" y2="236" stroke="#858f9b" stroke-width="2"/><line x1="264" y1="124" x2="264" y2="236" stroke="#858f9b" stroke-width="2"/><line x1="332" y1="124" x2="332" y2="236" stroke="#858f9b" stroke-width="2"/>
+    <rect x="244" y="114" width="40" height="132" rx="9" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="2"/>
+    <line x1="264" y1="122" x2="264" y2="238" stroke="#b86f24" stroke-width="2" stroke-dasharray="4 3"/>
+    <!-- Finger contact pads -->
+    <rect x="247" y="142" width="34" height="72" rx="8" fill="#b86f24" opacity="0.92"/>
+    <text x="264" y="181" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">INDEX</text>
+    <ellipse cx="231" cy="212" rx="11" ry="17" fill="#4b6278" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="231" y="216" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff">T</text>
+    <ellipse cx="297" cy="186" rx="11" ry="17" fill="#4b6278" stroke="#ffffff" stroke-width="1.2"/>
+    <text x="297" y="190" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff">M</text>
+    <!-- Trailing ring & pinky behind bar -->
+    <rect x="92" y="130" width="120" height="98" rx="12" fill="#dff2ef" stroke="#25756b" stroke-width="2"/>
+    <text x="152" y="164" text-anchor="middle" font-size="10.5" font-weight="700" fill="#25756b">Ring &amp; Pinky</text>
+    <text x="152" y="182" text-anchor="middle" font-size="9.5" fill="#25756b">Lay flat behind bar</text>
+    <text x="152" y="197" text-anchor="middle" font-size="9.5" fill="#25756b">to mute overtones!</text>
+    <!-- Key points -->
+    <text x="36" y="278" font-size="11" font-weight="700" fill="#1c1f24">Finger Roles:</text>
+    <text x="36" y="300" font-size="10.1" fill="#1c1f24">• <tspan font-weight="700" fill="#b86f24">Index</tspan>: rests smoothly along top groove (light downward weight)</text>
+    <text x="36" y="320" font-size="10.1" fill="#1c1f24">• <tspan font-weight="700" fill="#4b6278">Thumb (T) &amp; Middle (M)</tspan>: guide bar sides &amp; slants</text>
+    <text x="36" y="340" font-size="10.1" fill="#1c1f24">• <tspan font-weight="700" fill="#25756b">Ring &amp; Pinky</tspan>: drag lightly behind bar — essential for clean tone</text>
+    <text x="36" y="372" font-size="10.2" font-weight="700" fill="#4a2a14">Vibrato: Roll wrist smoothly side-to-side over the fret wire.</text>
+    <text x="36" y="392" font-size="10" fill="#545b66">Avoid gripping tightly — bar mass does the work, not thumb squeeze.</text>
+    
+    <rect x="390" y="68" width="350" height="364" rx="8" fill="#f7ebd6" stroke="#b86f24" stroke-width="1.4"/>
+    <text x="565" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a2a14">2. Bar Tipping (End-On Neck View)</text>
+    <!-- Straight bar -->
+    <text x="410" y="118" font-size="11" font-weight="700" fill="#1c1f24">A. Flat Bar (all 6 strings stopped)</text>
+    <rect x="442" y="162" width="246" height="14" rx="2" fill="#4a2a14"/>
+    <circle cx="465" cy="148" r="4.2" fill="#4b6278"/><text x="465" y="191" text-anchor="middle" font-size="9.5" fill="#545b66">Str 6</text><circle cx="505" cy="148" r="3.9" fill="#4b6278"/><text x="505" y="191" text-anchor="middle" font-size="9.5" fill="#545b66">Str 5</text><circle cx="545" cy="148" r="3.5" fill="#4b6278"/><text x="545" y="191" text-anchor="middle" font-size="9.5" fill="#545b66">Str 4</text><circle cx="585" cy="148" r="3.2" fill="#4b6278"/><text x="585" y="191" text-anchor="middle" font-size="9.5" fill="#545b66">Str 3</text><circle cx="625" cy="148" r="2.8" fill="#4b6278"/><text x="625" y="191" text-anchor="middle" font-size="9.5" fill="#545b66">Str 2</text><circle cx="665" cy="148" r="2.5" fill="#4b6278"/><text x="665" y="191" text-anchor="middle" font-size="9.5" fill="#545b66">Str 1</text><rect x="448" y="128" width="234" height="14" rx="5" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.6"/>
+    <text x="410" y="222" font-size="11" font-weight="700" fill="#b86f24">B. Tipped Bar (nose touches String 1; 2–6 ring open!)</text>
+    <rect x="442" y="326" width="246" height="14" rx="2" fill="#4a2a14"/>
+    <circle cx="465" cy="312" r="4.2" fill="#25756b"/><text x="465" y="356" text-anchor="middle" font-size="9.5" font-weight="700" fill="#25756b">Open</text><circle cx="505" cy="312" r="3.9" fill="#25756b"/><text x="505" y="356" text-anchor="middle" font-size="9.5" font-weight="700" fill="#25756b">Open</text><circle cx="545" cy="312" r="3.5" fill="#25756b"/><text x="545" y="356" text-anchor="middle" font-size="9.5" font-weight="700" fill="#25756b">Open</text><circle cx="585" cy="312" r="3.2" fill="#25756b"/><text x="585" y="356" text-anchor="middle" font-size="9.5" font-weight="700" fill="#25756b">Open</text><circle cx="625" cy="312" r="2.8" fill="#25756b"/><text x="625" y="356" text-anchor="middle" font-size="9.5" font-weight="700" fill="#25756b">Open</text><circle cx="665" cy="312" r="2.5" fill="#b86f24"/><text x="665" y="356" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b86f24">BAR</text>
+    <g transform="translate(665, 306) rotate(13)">
+      <rect x="-220" y="-14" width="228" height="14" rx="5" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.8"/>
+    </g>
+    <text x="410" y="382" font-size="10.2" fill="#1c1f24">• Tilt the back (heel) of the bar UP ~15° so only the rounded nose</text>
+    <text x="418" y="398" font-size="10.2" fill="#1c1f24">touches string 1 (or strings 1–2) while bass strings ring open.</text>
+    <text x="410" y="418" font-size="10.2" font-weight="700" fill="#4a2a14">Unlocks open-string drones, bluegrass G-runs &amp; Em/Am chords!</text>
+    
+  </g>
+</svg>

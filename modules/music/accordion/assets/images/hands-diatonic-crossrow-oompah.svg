@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" width="780" height="350" role="img" aria-label="Diatonic Cross Row and 8 Bass Oom Pah Waltz">
+  <title>Diatonic Cross Row and 8 Bass Oom Pah Waltz</title>
+  <rect x="0.5" y="0.5" width="779" height="349" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="778" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="778" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="778" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Exercises 6.1–6.3 Visual: Cross-Row Borrowing &amp; 8-Bass Oom-Pah / Waltz Grids</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Coordinate left-hand bass + chord pulse cleanly across Push and Pull bellows changes</text>
+<rect x="20" y="70" width="360" height="260" rx="8" fill="#e1f3ea" stroke="#23704d" stroke-width="1.5"/>
+<text x="200" y="94" text-anchor="middle" font-size="12.5" font-weight="700" fill="#23704d">1. 2/4 Oom-Pah Pulse (Polka / March)</text>
+<rect x="34" y="110" width="76" height="92" rx="6" fill="#fffdf8" stroke="#2d5284" stroke-width="1.4"/>
+<text x="72" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#594e56">Beat 1</text>
+<circle cx="72" cy="156" r="18" fill="#2d5284"/>
+<text x="72" y="160" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">OOM</text>
+<text x="72" y="192" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">BASS (4)</text>
+<rect x="118" y="110" width="76" height="92" rx="6" fill="#fffdf8" stroke="#a8263b" stroke-width="1.4"/>
+<text x="156" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#594e56">&amp;</text>
+<circle cx="156" cy="156" r="18" fill="#a8263b"/>
+<text x="156" y="160" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">PAH</text>
+<text x="156" y="192" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">CHORD (3)</text>
+<rect x="202" y="110" width="76" height="92" rx="6" fill="#fffdf8" stroke="#2d5284" stroke-width="1.4"/>
+<text x="240" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#594e56">Beat 2</text>
+<circle cx="240" cy="156" r="18" fill="#2d5284"/>
+<text x="240" y="160" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">OOM</text>
+<text x="240" y="192" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">BASS (4)</text>
+<rect x="286" y="110" width="76" height="92" rx="6" fill="#fffdf8" stroke="#a8263b" stroke-width="1.4"/>
+<text x="324" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#594e56">&amp;</text>
+<circle cx="324" cy="156" r="18" fill="#a8263b"/>
+<text x="324" y="160" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">PAH</text>
+<text x="324" y="192" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">CHORD (3)</text>
+<text x="36" y="228" font-size="9.6" font-weight="700" fill="#1c161e">Practice Pair Switch (D/G box):</text>
+<text x="36" y="248" font-size="9.2" fill="#1c161e">• Bar 1 (PUSH): G Bass – G Maj – G Bass – G Maj</text>
+<text x="36" y="266" font-size="9.2" fill="#1c161e">• Bar 2 (PULL): D Bass – D Maj – D Bass – D Maj</text>
+<text x="36" y="286" font-size="9.2" font-weight="700" fill="#23704d">• Keep left-hand buttons CRISP &amp; SHORT (staccato!)</text>
+<text x="36" y="304" font-size="9.2" fill="#594e56">  so they never swallow the right-hand melody.</text>
+<rect x="400" y="70" width="360" height="260" rx="8" fill="#fbf0d9" stroke="#b87918" stroke-width="1.5"/>
+<text x="580" y="94" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b87918">2. 3/4 Folk Waltz (Oom-Pah-Pah) + Em</text>
+<rect x="424" y="110" width="96" height="92" rx="6" fill="#fffdf8" stroke="#2d5284" stroke-width="1.4"/>
+<text x="472" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#594e56">Beat 1</text>
+<circle cx="472" cy="156" r="18" fill="#2d5284"/>
+<text x="472" y="160" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">OOM</text>
+<text x="472" y="192" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">BASS (4)</text>
+<rect x="532" y="110" width="96" height="92" rx="6" fill="#fffdf8" stroke="#a8263b" stroke-width="1.4"/>
+<text x="580" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#594e56">Beat 2</text>
+<circle cx="580" cy="156" r="18" fill="#a8263b"/>
+<text x="580" y="160" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">PAH</text>
+<text x="580" y="192" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">CHORD (3)</text>
+<rect x="640" y="110" width="96" height="92" rx="6" fill="#fffdf8" stroke="#a8263b" stroke-width="1.4"/>
+<text x="688" y="128" text-anchor="middle" font-size="9.5" font-weight="700" fill="#594e56">Beat 3</text>
+<circle cx="688" cy="156" r="18" fill="#a8263b"/>
+<text x="688" y="160" text-anchor="middle" font-size="9.8" font-weight="700" fill="#ffffff">PAH</text>
+<text x="688" y="192" text-anchor="middle" font-size="8.6" font-weight="700" fill="#1c161e">CHORD (3)</text>
+<text x="416" y="228" font-size="9.6" font-weight="700" fill="#1c161e">4-Bar Waltz Progression (D/G or G/C):</text>
+<text x="416" y="248" font-size="9.2" fill="#1c161e">• Bar 1 (PUSH): G – g – g   |  Bar 2 (PULL): Em – em – em</text>
+<text x="416" y="266" font-size="9.2" fill="#1c161e">• Bar 3 (PULL): C – c – c   |  Bar 4 (PULL): D – d – d</text>
+<text x="416" y="286" font-size="9.2" font-weight="700" fill="#b87918">• Cross-row trick: Play G4 on Outer #5 PULL</text>
+<text x="416" y="304" font-size="9.2" fill="#594e56">  so you can hold Em or C chord underneath!</text>
+  </g>
+</svg>

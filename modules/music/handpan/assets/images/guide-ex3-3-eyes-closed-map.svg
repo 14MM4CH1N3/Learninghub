@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 374" width="760" height="374" role="img" aria-label="Exercise 3.3 Visual: Hub-and-Spoke Blind Navigation Drill">
+  <title>Exercise 3.3 Visual: Hub-and-Spoke Blind Navigation Drill</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="373" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 3.3 Visual: Hub-and-Spoke Blind Navigation Drill</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Build spatial muscle memory by radiating outward from the central Ding to every tonefield</text>
+    
+    <rect x="20" y="68" width="390" height="290" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <circle cx="215" cy="215" r="110" fill="#000000" opacity="0.14"/>
+<circle cx="215" cy="212" r="110" fill="#7f5b37" stroke="#182028" stroke-width="1.5"/>
+<circle cx="215" cy="212" r="105.5" fill="url(#panShell)" stroke="#8898aa" stroke-width="0.9"/>
+<circle cx="215" cy="212" r="99.36" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
+<circle cx="215" cy="212" r="33.760000000000005" fill="none" stroke="#9aa9b8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="215" cy="212" r="29.160000000000004" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="1.8"/>
+<circle cx="215" cy="212" r="12.247200000000001" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+<text x="215" y="211" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">D</text>
+<text x="215" y="222" text-anchor="middle" font-size="8" font-weight="600" fill="#fef3e2">D3</text>
+<g transform="translate(188.5,275.9) rotate(202.5)">
+<ellipse cx="0" cy="0" rx="23.5" ry="17.8" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="8.5" ry="6.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="188.5" y="279.4" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">1</text>
+<g transform="translate(241.5,275.9) rotate(157.5)">
+<ellipse cx="0" cy="0" rx="22.5" ry="17.4" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="8.1" ry="6.3" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="241.5" y="279.4" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">2</text>
+<g transform="translate(151.1,238.5) rotate(247.5)">
+<ellipse cx="0" cy="0" rx="21.1" ry="16.4" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="7.6" ry="5.9" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="151.1" y="242.0" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">3</text>
+<g transform="translate(278.9,238.5) rotate(112.5)">
+<ellipse cx="0" cy="0" rx="20.2" ry="16.0" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="7.3" ry="5.7" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="278.9" y="242.0" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">4</text>
+<g transform="translate(151.1,185.5) rotate(292.5)">
+<ellipse cx="0" cy="0" rx="19.3" ry="15.0" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.9" ry="5.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="151.1" y="189.0" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">5</text>
+<g transform="translate(278.9,185.5) rotate(427.5)">
+<ellipse cx="0" cy="0" rx="18.3" ry="14.6" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.6" ry="5.2" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="278.9" y="189.0" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">6</text>
+<g transform="translate(188.5,148.1) rotate(337.5)">
+<ellipse cx="0" cy="0" rx="17.4" ry="13.6" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.3" ry="4.9" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="188.5" y="151.6" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">7</text>
+<g transform="translate(241.5,148.1) rotate(382.5)">
+<ellipse cx="0" cy="0" rx="16.4" ry="13.1" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.9" ry="4.7" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="241.5" y="151.6" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">8</text>
+    <line x1="215" y1="212" x2="191.9" y2="267.9" stroke="#9cf0f2" stroke-width="2" stroke-dasharray="3 2"/><line x1="215" y1="212" x2="238.1" y2="267.9" stroke="#ffe0a8" stroke-width="2" stroke-dasharray="3 2"/><line x1="215" y1="212" x2="159.1" y2="235.1" stroke="#9cf0f2" stroke-width="2" stroke-dasharray="3 2"/><line x1="215" y1="212" x2="270.9" y2="235.1" stroke="#ffe0a8" stroke-width="2" stroke-dasharray="3 2"/><line x1="215" y1="212" x2="159.1" y2="188.9" stroke="#9cf0f2" stroke-width="2" stroke-dasharray="3 2"/><line x1="215" y1="212" x2="270.9" y2="188.9" stroke="#ffe0a8" stroke-width="2" stroke-dasharray="3 2"/><line x1="215" y1="212" x2="191.9" y2="156.1" stroke="#9cf0f2" stroke-width="2" stroke-dasharray="3 2"/><line x1="215" y1="212" x2="238.1" y2="156.1" stroke="#ffe0a8" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="215" y="344" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7d4916">Ding acts as your tactile "home compass" between every step</text>
+
+    <rect x="426" y="68" width="314" height="290" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <text x="583" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#19212a">Blind Spatial Navigation Pattern</text>
+    <rect x="442" y="108" width="282" height="58" rx="6" fill="#f8ece0" stroke="#c87d32"/>
+    <text x="583" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.2" font-weight="800" fill="#7d4916">D-1  D-2  D-3  D-4</text>
+    <text x="583" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.2" font-weight="800" fill="#7d4916">D-5  D-6  D-7  D-8</text>
+    <text x="442" y="190" font-size="9.6" font-weight="700" fill="#19212a">Drill Stages:</text>
+    <text x="442" y="210" font-size="9.4" fill="#19212a">1. Play slowly at 60 BPM looking at pan.</text>
+    <text x="442" y="230" font-size="9.4" fill="#19212a">2. Close eyes; feel the raised Ding dome</text>
+    <text x="442" y="245" font-size="9.4" fill="#19212a">   as your spatial anchor after every note.</text>
+    <text x="442" y="267" font-size="9.4" fill="#19212a">3. Reverse descending: D-8, D-7 ... D-1.</text>
+    <rect x="442" y="286" width="282" height="54" rx="6" fill="#e1f3ea" stroke="#257852"/>
+    <text x="583" y="306" text-anchor="middle" font-size="9.6" font-weight="700" fill="#257852">Target Goal:</text>
+    <text x="583" y="324" text-anchor="middle" font-size="9" fill="#19212a">Hit all 8 sweet spots cleanly eyes-closed</text>
+    <text x="583" y="336" text-anchor="middle" font-size="9" fill="#19212a">with zero dead-steel misfires!</text>
+    
+  </g>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="Grand Staff and Four Standard Clefs">
+  <rect width="760" height="320" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="308" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="300" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">The Four Standard Clefs &amp; Middle C (C4)</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Reference lines locate G4 (Treble), F3 (Bass), and C4 (Alto &amp; Tenor C-clefs)</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="137.5" y="88" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#246b6e">Treble (G Clef)</text>
+  <text x="137.5" y="103" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">2nd line = G4</text>
+  <line x1="55" y1="115" x2="220" y2="115" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="55" y1="128" x2="220" y2="128" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="55" y1="141" x2="220" y2="141" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="55" y1="154" x2="220" y2="154" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="55" y1="167" x2="220" y2="167" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="55" y1="154" x2="220" y2="154" stroke="#246b6e" stroke-width="2.2" opacity="0.7"/>
+  <rect x="63" y="121" width="32" height="40" rx="5" fill="#246b6e" opacity="0.14" stroke="#246b6e" stroke-width="1.3"/>
+  <text x="79" y="148" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="22" font-weight="700" fill="#246b6e">G</text>
+  <line x1="133" y1="180" x2="161" y2="180" stroke="#1a1d28" stroke-width="1.6"/>
+  <ellipse cx="147" cy="180" rx="6.5" ry="4.8" transform="rotate(-18 147 180)" fill="#b07d24" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="162" y="184" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">C4</text>
+  <text x="312.5" y="88" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#2e548a">Bass (F Clef)</text>
+  <text x="312.5" y="103" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">4th line = F3</text>
+  <line x1="230" y1="115" x2="395" y2="115" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="230" y1="128" x2="395" y2="128" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="230" y1="141" x2="395" y2="141" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="230" y1="154" x2="395" y2="154" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="230" y1="167" x2="395" y2="167" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="230" y1="128" x2="395" y2="128" stroke="#2e548a" stroke-width="2.2" opacity="0.7"/>
+  <rect x="238" y="121" width="32" height="40" rx="5" fill="#2e548a" opacity="0.14" stroke="#2e548a" stroke-width="1.3"/>
+  <text x="254" y="148" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="22" font-weight="700" fill="#2e548a">F</text>
+  <line x1="308" y1="102" x2="336" y2="102" stroke="#1a1d28" stroke-width="1.6"/>
+  <ellipse cx="322" cy="102" rx="6.5" ry="4.8" transform="rotate(-18 322 102)" fill="#b07d24" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="337" y="106" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">C4</text>
+  <text x="487.5" y="88" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#6e3d73">Alto (C Clef)</text>
+  <text x="487.5" y="103" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">3rd line = C4</text>
+  <line x1="405" y1="115" x2="570" y2="115" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="405" y1="128" x2="570" y2="128" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="405" y1="141" x2="570" y2="141" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="405" y1="154" x2="570" y2="154" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="405" y1="167" x2="570" y2="167" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="405" y1="141" x2="570" y2="141" stroke="#6e3d73" stroke-width="2.2" opacity="0.7"/>
+  <rect x="413" y="121" width="32" height="40" rx="5" fill="#6e3d73" opacity="0.14" stroke="#6e3d73" stroke-width="1.3"/>
+  <text x="429" y="148" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="22" font-weight="700" fill="#6e3d73">C</text>
+  <ellipse cx="497" cy="141" rx="6.5" ry="4.8" transform="rotate(-18 497 141)" fill="#b07d24" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="512" y="145" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">C4</text>
+  <text x="652.5" y="88" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#9e3640">Tenor (C Clef)</text>
+  <text x="652.5" y="103" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">4th line = C4</text>
+  <line x1="580" y1="115" x2="725" y2="115" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="580" y1="128" x2="725" y2="128" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="580" y1="141" x2="725" y2="141" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="580" y1="154" x2="725" y2="154" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="580" y1="167" x2="725" y2="167" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="580" y1="128" x2="725" y2="128" stroke="#9e3640" stroke-width="2.2" opacity="0.7"/>
+  <rect x="588" y="121" width="32" height="40" rx="5" fill="#9e3640" opacity="0.14" stroke="#9e3640" stroke-width="1.3"/>
+  <text x="604" y="148" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="22" font-weight="700" fill="#9e3640">C</text>
+  <ellipse cx="672" cy="128" rx="6.5" ry="4.8" transform="rotate(-18 672 128)" fill="#b07d24" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="687" y="132" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#b07d24">C4</text>
+  <text x="380" y="202" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#1a1d28">Grand Staff Pitch Continuity (F2 to G5)</text>
+  <line x1="65" y1="212" x2="65" y2="300" stroke="#1a1d28" stroke-width="2.5"/>
+  <line x1="65" y1="212" x2="700" y2="212" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="220" x2="700" y2="220" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="228" x2="700" y2="228" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="236" x2="700" y2="236" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="244" x2="700" y2="244" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="268" x2="700" y2="268" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="276" x2="700" y2="276" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="284" x2="700" y2="284" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="292" x2="700" y2="292" stroke="#1a1d28" stroke-width="1.1"/>
+  <line x1="65" y1="300" x2="700" y2="300" stroke="#1a1d28" stroke-width="1.1"/>
+  <text x="84" y="236" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#246b6e">G</text>
+  <text x="84" y="292" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#2e548a">F</text>
+  <ellipse cx="122" cy="300" rx="4.8" ry="3.4" transform="rotate(-18 122 300)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="122" y="314" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">G2</text>
+  <ellipse cx="150" cy="296" rx="4.8" ry="3.4" transform="rotate(-18 150 296)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="178" cy="292" rx="4.8" ry="3.4" transform="rotate(-18 178 292)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="178" y="314" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">B2</text>
+  <ellipse cx="206" cy="288" rx="4.8" ry="3.4" transform="rotate(-18 206 288)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="234" cy="284" rx="4.8" ry="3.4" transform="rotate(-18 234 284)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="234" y="314" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">D3</text>
+  <ellipse cx="262" cy="280" rx="4.8" ry="3.4" transform="rotate(-18 262 280)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="290" cy="276" rx="4.8" ry="3.4" transform="rotate(-18 290 276)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="290" y="314" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">F3</text>
+  <ellipse cx="318" cy="272" rx="4.8" ry="3.4" transform="rotate(-18 318 272)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="346" cy="268" rx="4.8" ry="3.4" transform="rotate(-18 346 268)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="346" y="314" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">A3</text>
+  <ellipse cx="374" cy="264" rx="4.8" ry="3.4" transform="rotate(-18 374 264)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <line x1="392" y1="256.0" x2="412" y2="256.0" stroke="#b07d24" stroke-width="1.6"/>
+  <ellipse cx="402" cy="256.0" rx="4.8" ry="3.4" transform="rotate(-18 402 256.0)" fill="#b07d24" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="402" y="270.0" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#b07d24">C4</text>
+  <ellipse cx="430" cy="248" rx="4.8" ry="3.4" transform="rotate(-18 430 248)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="458" cy="244" rx="4.8" ry="3.4" transform="rotate(-18 458 244)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="458" y="202" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">E4</text>
+  <ellipse cx="486" cy="240" rx="4.8" ry="3.4" transform="rotate(-18 486 240)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="514" cy="236" rx="4.8" ry="3.4" transform="rotate(-18 514 236)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="514" y="202" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">G4</text>
+  <ellipse cx="542" cy="232" rx="4.8" ry="3.4" transform="rotate(-18 542 232)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="570" cy="228" rx="4.8" ry="3.4" transform="rotate(-18 570 228)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="570" y="202" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">B4</text>
+  <ellipse cx="598" cy="224" rx="4.8" ry="3.4" transform="rotate(-18 598 224)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="626" cy="220" rx="4.8" ry="3.4" transform="rotate(-18 626 220)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="626" y="202" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">D5</text>
+  <ellipse cx="654" cy="216" rx="4.8" ry="3.4" transform="rotate(-18 654 216)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <ellipse cx="682" cy="212" rx="4.8" ry="3.4" transform="rotate(-18 682 212)" fill="#1a1d28" stroke="#1a1d28" stroke-width="1.2"/>
+  <text x="682" y="202" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9" fill="#4c5163">F5</text>
+
+</svg>

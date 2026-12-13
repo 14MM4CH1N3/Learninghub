@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="Roundneck Trailing-Finger Muting and Right-Hand Single-String Isolation">
+  <title>Roundneck Trailing-Finger Muting and Right-Hand Single-String Isolation</title>
+  <defs>
+    <linearGradient id="hAlum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7fa"/>
+      <stop offset="50%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#96a0ac"/>
+    </linearGradient>
+    <linearGradient id="hBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c478"/>
+      <stop offset="50%" stop-color="#c95e1a"/>
+      <stop offset="100%" stop-color="#873c0d"/>
+    </linearGradient>
+    <linearGradient id="hWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="379" rx="10" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1d1619">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#221a1e"/>
+<rect x="1" y="42" width="758" height="11" fill="#221a1e"/>
+<rect x="1" y="51" width="758" height="3" fill="#c95e1a"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#fdf6ec">Exercises 5.2 &amp; 5.3 Visual: Trailing-Finger Glide &amp; Single-String Isolation</text>
+<text x="20" y="43" font-size="11.5" fill="#d4c3b6">Keep left-hand trailing fingers gliding behind the bottleneck and right-hand fingers parked on unused strings</text>
+
+    <rect x="20" y="68" width="350" height="292" rx="8" fill="#dcf2ef" stroke="#177c72" stroke-width="1.5"/>
+    <text x="195" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#177c72">1. Ex 5.2: Trailing Fingers Follow Slide</text>
+    <rect x="36" y="106" width="318" height="148" rx="6" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+    <line x1="74" y1="122" x2="74" y2="226" stroke="#858f9b" stroke-width="1.8"/><text x="74" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">3</text><line x1="128" y1="122" x2="128" y2="226" stroke="#858f9b" stroke-width="1.8"/><text x="128" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">5</text><line x1="182" y1="122" x2="182" y2="226" stroke="#858f9b" stroke-width="1.8"/><text x="182" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">7</text><line x1="236" y1="122" x2="236" y2="226" stroke="#858f9b" stroke-width="1.8"/><text x="236" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">9</text><line x1="296" y1="122" x2="296" y2="226" stroke="#858f9b" stroke-width="1.8"/><text x="296" y="242" text-anchor="middle" font-size="9.5" font-weight="700" fill="#57484f">12</text><line x1="48" y1="132" x2="342" y2="132" stroke="#c95e1a" stroke-width="2.4"/><line x1="48" y1="149" x2="342" y2="149" stroke="#3b6594" stroke-width="1.2"/><line x1="48" y1="166" x2="342" y2="166" stroke="#3b6594" stroke-width="1.2"/><line x1="48" y1="183" x2="342" y2="183" stroke="#3b6594" stroke-width="1.2"/><line x1="48" y1="200" x2="342" y2="200" stroke="#3b6594" stroke-width="1.2"/><line x1="48" y1="217" x2="342" y2="217" stroke="#3b6594" stroke-width="1.2"/>
+    <rect x="64" y="124" width="44" height="96" rx="10" fill="#dcf2ef" stroke="#177c72" stroke-width="2"/>
+    <text x="86" y="166" text-anchor="middle" font-size="8.8" font-weight="700" fill="#177c72">1 &amp; 2</text>
+    <text x="86" y="180" text-anchor="middle" font-size="8.2" fill="#177c72">Brush</text>
+    <text x="86" y="191" text-anchor="middle" font-size="8.2" fill="#177c72">lightly!</text>
+
+    <rect x="114" y="120" width="28" height="104" rx="9" fill="url(#hBrass)" stroke="#4a2a18" stroke-width="2"/>
+    <text x="128" y="176" text-anchor="middle" font-size="8.5" font-weight="700" fill="#fff">SLIDE</text>
+
+    <!-- Glide travel path 5 -> 7 -> 12 -->
+    <line x1="146" y1="132" x2="286" y2="132" stroke="#c95e1a" stroke-width="3.2"/>
+    <polygon points="282,126 294,132 282,138" fill="#c95e1a"/>
+    <rect x="164" y="109" width="134" height="16" rx="4" fill="#fbead8" stroke="#c95e1a" stroke-width="0.9"/>
+    <text x="231" y="120" text-anchor="middle" font-size="8.8" font-weight="700" fill="#4a2a18">Glide together: 5 → 7 → 12</text>
+
+    <text x="36" y="274" font-size="10" font-weight="700" fill="#1d1619">Left-Hand Rule:</text>
+    <text x="36" y="292" font-size="9.6" fill="#1d1619">• Lay index &amp; middle gently on strings behind the bottleneck.</text>
+    <text x="36" y="308" font-size="9.6" fill="#1d1619">• NEVER press trailing fingers down to the fretboard wood!</text>
+    <text x="36" y="324" font-size="9.6" fill="#1d1619">• Move trailing fingers AND slide as one single relaxed unit.</text>
+    <text x="36" y="344" font-size="9.6" font-weight="700" fill="#177c72">Result: Behind-the-slide metallic hiss vanishes instantly!</text>
+    
+    <rect x="390" y="68" width="350" height="292" rx="8" fill="#fbead8" stroke="#c95e1a" stroke-width="1.5"/>
+    <text x="565" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#4a2a18">2. Ex 5.3: Right-Hand Isolation (2 States)</text>
+
+    <!-- State A: Pluck String 2 (I) while T mutes 4 & M mutes 1 -->
+    <rect x="406" y="106" width="318" height="104" rx="6" fill="#faf7f2" stroke="#257849" stroke-width="1.3"/>
+    <text x="418" y="122" font-size="10" font-weight="700" fill="#257849">State A: Pluck String 2 (B) — Slide 3/5 &amp; 5\3</text>
+    <line x1="454" y1="138" x2="712" y2="138" stroke="#bd3b2b" stroke-width="1.4"/><text x="418" y="141.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#bd3b2b">Str 1</text><circle cx="526" cy="138" r="8.5" fill="#bd3b2b" stroke="#fff" stroke-width="1.3"/><text x="526" y="141" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff">M</text><rect x="556" y="130" width="146" height="16" rx="4" fill="#fae1dd" stroke="#bd3b2b" stroke-width="0.9"/><text x="629" y="141" text-anchor="middle" font-size="8.8" font-weight="700" fill="#bd3b2b">MUTES Str 1</text><line x1="454" y1="158" x2="712" y2="158" stroke="#257849" stroke-width="2.4"/><text x="418" y="161.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#257849">Str 2</text><circle cx="526" cy="158" r="8.5" fill="#257849" stroke="#fff" stroke-width="1.3"/><text x="526" y="161" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff">I</text><rect x="556" y="150" width="146" height="16" rx="4" fill="#dff2e6" stroke="#257849" stroke-width="0.9"/><text x="629" y="161" text-anchor="middle" font-size="8.8" font-weight="700" fill="#257849">PLUCKS Str 2!</text><line x1="454" y1="178" x2="712" y2="178" stroke="#858f9b" stroke-width="1.4"/><text x="418" y="181.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#858f9b">Str 3</text><line x1="454" y1="198" x2="712" y2="198" stroke="#bd3b2b" stroke-width="1.4"/><text x="418" y="201.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#bd3b2b">Str 4</text><circle cx="526" cy="198" r="8.5" fill="#bd3b2b" stroke="#fff" stroke-width="1.3"/><text x="526" y="201" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff">T</text><rect x="556" y="190" width="146" height="16" rx="4" fill="#fae1dd" stroke="#bd3b2b" stroke-width="0.9"/><text x="629" y="201" text-anchor="middle" font-size="8.8" font-weight="700" fill="#bd3b2b">MUTES Str 4</text>
+    <rect x="406" y="218" width="318" height="104" rx="6" fill="#faf7f2" stroke="#3b6594" stroke-width="1.3"/>
+    <text x="418" y="234" font-size="10" font-weight="700" fill="#3b6594">State B: Pluck String 3 (G) — Slide 3/5</text>
+    <line x1="454" y1="250" x2="712" y2="250" stroke="#bd3b2b" stroke-width="1.4"/><text x="418" y="253.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#bd3b2b">Str 1</text><circle cx="526" cy="250" r="8.5" fill="#bd3b2b" stroke="#fff" stroke-width="1.3"/><text x="526" y="253" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff">M</text><rect x="556" y="242" width="146" height="16" rx="4" fill="#fae1dd" stroke="#bd3b2b" stroke-width="0.9"/><text x="629" y="253" text-anchor="middle" font-size="8.8" font-weight="700" fill="#bd3b2b">MUTES Str 1</text><line x1="454" y1="270" x2="712" y2="270" stroke="#bd3b2b" stroke-width="1.4"/><text x="418" y="273.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#bd3b2b">Str 2</text><circle cx="526" cy="270" r="8.5" fill="#bd3b2b" stroke="#fff" stroke-width="1.3"/><text x="526" y="273" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff">I</text><rect x="556" y="262" width="146" height="16" rx="4" fill="#fae1dd" stroke="#bd3b2b" stroke-width="0.9"/><text x="629" y="273" text-anchor="middle" font-size="8.8" font-weight="700" fill="#bd3b2b">MUTES Str 2</text><line x1="454" y1="290" x2="712" y2="290" stroke="#257849" stroke-width="2.4"/><text x="418" y="293.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#257849">Str 3</text><circle cx="526" cy="290" r="8.5" fill="#257849" stroke="#fff" stroke-width="1.3"/><text x="526" y="293" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff">T</text><rect x="556" y="282" width="146" height="16" rx="4" fill="#dff2e6" stroke="#257849" stroke-width="0.9"/><text x="629" y="293" text-anchor="middle" font-size="8.8" font-weight="700" fill="#257849">PLUCKS Str 3!</text><line x1="454" y1="310" x2="712" y2="310" stroke="#858f9b" stroke-width="1.4"/><text x="418" y="313.5" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#858f9b">Str 4</text><text x="565" y="344" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4a2a18">Alternate State A ↔ State B at 60 BPM — zero open-string bleed!</text>
+  </g>
+</svg>

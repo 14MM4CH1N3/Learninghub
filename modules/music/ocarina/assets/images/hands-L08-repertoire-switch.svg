@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 398" width="760" height="398" role="img" aria-label="Lesson 8 Repertoire Phrasing and Chamber Switching">
+  <title>Lesson 8 Repertoire Phrasing and Chamber Switching</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="397" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Lesson 8 Step-by-Step Visual: Folk Phrasing Arcs &amp; Chamber Switching</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Combine breath pacing, articulation, and accidentals in real melodies — plus multi-chamber slide drills</text>
+    <rect x="20" y="68" width="720" height="156" rx="8" fill="#ddf2ec" stroke="#2e856e" stroke-width="1.5"/>
+    <text x="36" y="90" font-size="11.5" font-weight="700" fill="#2e856e">Ex 8.1–8.3: Shaping Musical Phrase Arcs (Breathe ONLY at Phrase Commas!)</text>
+    <rect x="36" y="102" width="688" height="108" rx="6" fill="#ffffff" stroke="#2e856e"/>
+    <!-- Phrase arc 1 -->
+    <path d="M56,162 Q188,112 332,162" fill="none" stroke="#1e6b8c" stroke-width="2.6"/>
+    <text x="194" y="124" text-anchor="middle" font-size="9.2" font-weight="700" fill="#11445c">Phrase 1: Build smoothly into A5 peak</text>
+    <text x="194" y="178" text-anchor="middle" font-size="10.2" font-family="ui-monospace, monospace" font-weight="700" fill="#1a2229">D5— D5  A5— A5 | E5 F5 E5 D5—</text>
+    <!-- Breath comma -->
+    <circle cx="366" cy="154" r="14" fill="#f9e6db" stroke="#c45d2c" stroke-width="1.5"/>
+    <text x="366" y="159" text-anchor="middle" font-size="13" font-weight="700" fill="#873b18">,</text>
+    <text x="366" y="182" text-anchor="middle" font-size="8.2" font-weight="700" fill="#873b18">Quick Breath</text>
+    <!-- Phrase arc 2 -->
+    <path d="M402,162 Q552,108 704,162" fill="none" stroke="#2e856e" stroke-width="2.6"/>
+    <text x="553" y="122" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2e856e">Phrase 2: Lift into D6 + vibrato settle</text>
+    <text x="553" y="178" text-anchor="middle" font-size="10.2" font-family="ui-monospace, monospace" font-weight="700" fill="#1a2229">A5 C6 D6 C6 | A5 B5 G5 A5~</text>
+    <text x="380" y="200" text-anchor="middle" font-size="8.8" fill="#4d5d6b">Greensleeves tip: Prepare G♯5 (A5 + R2/R3 fork) one beat early; engage gentle Acute Bend on high E6–F6.</text>
+
+    <!-- Bottom: Ex 8.4 Chamber Switch Drill (or 12-Hole High Jump) -->
+    <rect x="20" y="236" width="720" height="148" rx="8" fill="#ebe7f7" stroke="#6e5ba8" stroke-width="1.5"/>
+    <text x="36" y="258" font-size="11.5" font-weight="700" fill="#6e5ba8">Ex 8.4: Multi-Chamber Horizontal Slide Drill (Single-Chamber Alternative Included)</text>
+    <rect x="34" y="272" width="166" height="72" rx="6" fill="#ffffff" stroke="#6e5ba8"/><text x="117" y="292" text-anchor="middle" font-size="10" font-weight="700" fill="#6e5ba8">1. Ch 1 E6 / F6</text><text x="117" y="311" text-anchor="middle" font-size="8.4" fill="#1a2229">Play clean top note on Cha</text><text x="117" y="324" text-anchor="middle" font-size="8.4" fill="#1a2229">mber 1; light lip touch.</text><line x1="200" y1="308" x2="209" y2="308" stroke="#6e5ba8" stroke-width="2" marker-end="url(#arrBlue)"/><rect x="210" y="272" width="166" height="72" rx="6" fill="#ffffff" stroke="#6e5ba8"/><text x="293" y="292" text-anchor="middle" font-size="10" font-weight="700" fill="#6e5ba8">2. Tongue Stop</text><text x="293" y="311" text-anchor="middle" font-size="8.4" fill="#1a2229">Quick silent 't' halts air</text><text x="293" y="324" text-anchor="middle" font-size="8.4" fill="#1a2229">for 50 ms during slide.</text><line x1="376" y1="308" x2="385" y2="308" stroke="#6e5ba8" stroke-width="2" marker-end="url(#arrBlue)"/><rect x="386" y="272" width="166" height="72" rx="6" fill="#ffffff" stroke="#6e5ba8"/><text x="469" y="292" text-anchor="middle" font-size="10" font-weight="700" fill="#6e5ba8">3. Slide 1 cm</text><text x="469" y="311" text-anchor="middle" font-size="8.4" fill="#1a2229">Move ocarina laterally to </text><text x="469" y="324" text-anchor="middle" font-size="8.4" fill="#1a2229">Ch 2 (head stays still!).</text><line x1="552" y1="308" x2="561" y2="308" stroke="#6e5ba8" stroke-width="2" marker-end="url(#arrBlue)"/><rect x="562" y="272" width="166" height="72" rx="6" fill="#ffffff" stroke="#6e5ba8"/><text x="645" y="292" text-anchor="middle" font-size="10" font-weight="700" fill="#6e5ba8">4. Ch 2 F6 / G6</text><text x="645" y="311" text-anchor="middle" font-size="8.4" fill="#1a2229">Isolate Ch 2 cleanly — zer</text><text x="645" y="324" text-anchor="middle" font-size="8.4" fill="#1a2229">o bleed into Ch 1!</text><text x="380" y="368" text-anchor="middle" font-size="9" font-weight="700" fill="#11445c">Single-Chamber 12-Hole Track? Drill clean octave-register leaps: C5 → C6 → D6 → E6 → F6 → C5 with Acute Bend!</text>
+  </g>
+</svg>

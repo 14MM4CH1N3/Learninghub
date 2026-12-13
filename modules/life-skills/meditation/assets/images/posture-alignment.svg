@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 396" width="780" height="396" role="img" aria-label="Seven-Point Seated Alignment for Floor Cushion and Chair Meditation">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="394" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">Seven-Point Seated Alignment: Cushion &amp; Chair</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">Upright, dignified, and relaxed — Patanjali's principle of sthira-sukham (steady and comfortable)</text>
+
+  <!-- Left panel: Cushion silhouette (side profile) -->
+  <rect x="28" y="78" width="230" height="294" rx="11" fill="#ffffff" stroke="#d0cabd" stroke-width="1.5"/>
+  <text x="143" y="102" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3a4c42">Floor / Zafu Cushion</text>
+  <!-- Vertical plumb line -->
+  <line x1="138" y1="118" x2="138" y2="332" stroke="#8ebc9f" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- Cushion & mat -->
+  <rect x="64" y="324" width="158" height="10" rx="4" fill="#d5cfc0"/>
+  <ellipse cx="128" cy="316" rx="34" ry="12" fill="#7a6845"/>
+  <!-- Stylized calm figure (side view) -->
+  <circle cx="138" cy="148" r="17" fill="#4a735c"/>
+  <path d="M 136 167 C 134 205, 132 246, 134 294 L 182 318 C 190 322, 186 326, 174 326 L 116 320 C 106 318, 108 302, 114 290 C 118 248, 120 205, 126 168 Z" fill="#5b7c68"/>
+  <!-- Arm resting -->
+  <path d="M 134 190 L 146 248 L 166 268" fill="none" stroke="#2c4a39" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="143" y="355" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4f5e56">Hips elevated slightly above knees</text>
+
+  <!-- Middle panel: Chair silhouette (side profile) -->
+  <rect x="275" y="78" width="230" height="294" rx="11" fill="#ffffff" stroke="#d0cabd" stroke-width="1.5"/>
+  <text x="390" y="102" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#3a4c42">Chair Sitting</text>
+  <!-- Plumb line -->
+  <line x1="378" y1="118" x2="378" y2="332" stroke="#8ebc9f" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- Chair -->
+  <path d="M 332 175 L 332 268 L 414 268 M 342 268 L 342 332 M 404 268 L 404 332" fill="none" stroke="#8a7a60" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Figure in chair -->
+  <circle cx="378" cy="144" r="17" fill="#3d6b7a"/>
+  <path d="M 378 163 L 374 252 L 434 254 L 434 322 L 450 326" fill="none" stroke="#3d6b7a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 378 184 L 392 232 L 418 242" fill="none" stroke="#254854" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="322" y1="334" x2="468" y2="334" stroke="#d5cfc0" stroke-width="4" stroke-linecap="round"/>
+  <text x="390" y="355" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#4f5e56">Feet flat, knees ~90°, back self-supported</text>
+
+  <!-- Right panel: 7-point checklist -->
+  <rect x="522" y="78" width="230" height="294" rx="11" fill="#e5efe9" stroke="#4a735c" stroke-width="1.5"/>
+  <text x="637" y="104" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#244030">Seven Alignment Checks</text>
+  <line x1="540" y1="116" x2="734" y2="116" stroke="#b9cfc2" stroke-width="1"/>
+  <text x="540" y="142" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#213329"><tspan font-weight="700">1. Base:</tspan> Stable hips &amp; tripod/feet</text>
+  <text x="540" y="172" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#213329"><tspan font-weight="700">2. Spine:</tspan> Natural S-curve, not rigid</text>
+  <text x="540" y="202" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#213329"><tspan font-weight="700">3. Shoulders:</tspan> Dropped &amp; wide</text>
+  <text x="540" y="232" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#213329"><tspan font-weight="700">4. Hands:</tspan> Resting on thighs or lap</text>
+  <text x="540" y="262" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#213329"><tspan font-weight="700">5. Chin:</tspan> Slightly tucked; long neck</text>
+  <text x="540" y="292" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#213329"><tspan font-weight="700">6. Jaw &amp; Tongue:</tspan> Soft, unclenched</text>
+  <text x="540" y="322" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12" fill="#213329"><tspan font-weight="700">7. Eyes:</tspan> Gently closed or soft gaze</text>
+  <text x="637" y="355" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-style="italic" fill="#3a5947">Adjust anytime pain arises</text>
+
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 396" width="760" height="396" role="img" aria-label="Acute Bend Technique for Ocarina High Notes">
+  <title>Acute Bend Technique for Ocarina High Notes</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="395" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#6e5ba8"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Mastering High D6, E6 &amp; F6: The Acute Bend Technique</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Bringing the voicing window 5–10 cm from your chest adds stabilizing acoustic impedance to clear airy high notes</text>
+    <rect x="20" y="68" width="350" height="312" rx="8" fill="#f2eadb" stroke="#d3c6b2" stroke-width="1.4"/>
+    <text x="195" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2229">Standard Upright (High Notes Airy)</text>
+    <rect x="36" y="102" width="318" height="176" rx="6" fill="#ffffff" stroke="#d3c6b2"/>
+    <circle cx="136" cy="136" r="18" fill="#efe2d0" stroke="#4d5d6b" stroke-width="1.5"/>
+    <path d="M116,162 Q136,154 156,162 L162,268 L110,268 Z" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.5"/>
+    <!-- Ocarina held far out horizontally -->
+    <g transform="translate(182,152) rotate(12)">
+      <ellipse cx="26" cy="0" rx="24" ry="12" fill="url(#cobaltGrad)"/>
+      <rect x="-26" y="-3.5" width="28" height="7" rx="2" fill="#11445c"/>
+    </g>
+    <!-- Unfocused escaping air puff -->
+    <path d="M202,168 L216,204 M206,166 L236,192 M198,170 L196,208" stroke="#c78524" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <rect x="218" y="206" width="124" height="46" rx="6" fill="#fbf0d9" stroke="#c78524"/>
+    <text x="280" y="224" text-anchor="middle" font-size="9.2" font-weight="700" fill="#87540f">Open Space Below</text>
+    <text x="280" y="239" text-anchor="middle" font-size="8.4" fill="#4d5d6b">High air jet disperses →</text>
+    <text x="280" y="249" text-anchor="middle" font-size="8.4" fill="#4d5d6b">hissy, breathy D6–F6</text>
+
+    <text x="36" y="299" font-size="9.6" fill="#1a2229">• Ideal for low &amp; mid notes (A4–C6).</text>
+    <text x="36" y="317" font-size="9.6" fill="#1a2229">• On D6–F6, nearly every hole is open and chamber</text>
+    <text x="36" y="333" font-size="9.6" fill="#1a2229">  resonance weakens unless breath pressure climbs high.</text>
+    <text x="36" y="355" font-size="9.6" font-weight="700" fill="#c78524">Symptom: Airy wind hiss masks the pure high pitch.</text>
+
+    <!-- Right: Acute Bend -->
+    <rect x="390" y="68" width="350" height="312" rx="8" fill="#ebe7f7" stroke="#6e5ba8" stroke-width="1.6"/>
+    <text x="565" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#6e5ba8">The Acute Bend (Clear High D6–F6)</text>
+    <rect x="406" y="102" width="318" height="176" rx="6" fill="#ffffff" stroke="#6e5ba8"/>
+    <!-- Head &amp; torso tilted gently forward -->
+    <circle cx="518" cy="144" r="18" fill="#efe2d0" stroke="#6e5ba8" stroke-width="1.6"/>
+    <path d="M490,170 Q514,158 536,168 L528,268 L476,268 Z" fill="#ebe7f7" stroke="#6e5ba8" stroke-width="1.6"/>
+    <!-- Ocarina tucked steeply downward ~70 deg close to chest -->
+    <g transform="translate(544,174) rotate(68)">
+      <ellipse cx="22" cy="0" rx="23" ry="12" fill="url(#cobaltGrad)"/>
+      <rect x="-24" y="-3.5" width="26" height="7" rx="2" fill="#11445c"/>
+    </g>
+    <!-- Acoustic bounce arrows between voicing window &amp; chest -->
+    <path d="M542,196 Q530,204 542,212" fill="none" stroke="#2e856e" stroke-width="2.2"/>
+    <path d="M535,192 Q520,204 535,216" fill="none" stroke="#2e856e" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <!-- Distance bracket -->
+    <rect x="580" y="142" width="132" height="52" rx="6" fill="#ddf2ec" stroke="#2e856e"/>
+    <text x="646" y="159" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2e856e">5–10 cm to Chest</text>
+    <text x="646" y="174" text-anchor="middle" font-size="8.4" fill="#1a2229">Slight bow + chin dip</text>
+    <text x="646" y="186" text-anchor="middle" font-size="8.4" fill="#1a2229">directs sound hole inward</text>
+
+    <rect x="580" y="206" width="132" height="46" rx="6" fill="#ebe7f7" stroke="#6e5ba8"/>
+    <text x="646" y="223" text-anchor="middle" font-size="9.2" font-weight="700" fill="#6e5ba8">Acoustic Impedance</text>
+    <text x="646" y="238" text-anchor="middle" font-size="8.4" fill="#1a2229">Chest reflection stabilizes</text>
+    <text x="646" y="248" text-anchor="middle" font-size="8.4" fill="#1a2229">high-frequency resonance</text>
+
+    <text x="406" y="299" font-size="9.6" fill="#1a2229">1. Slightly dip head and tuck ocarina toward sternum.</text>
+    <text x="406" y="317" font-size="9.6" fill="#1a2229">2. Do NOT press voicing window shut — keep 5–10 cm gap!</text>
+    <text x="406" y="335" font-size="9.6" fill="#1a2229">3. Maintain firm, focused breath stream (don't pinch throat).</text>
+    <text x="406" y="355" font-size="9.6" font-weight="700" fill="#2e856e">Result: Pure, bell-like High E6 &amp; F6 with zero hiss!</text>
+    
+  </g>
+</svg>

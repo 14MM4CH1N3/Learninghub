@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="Resonator Guitar Learning Tracks Roadmap">
+  <title>Resonator Guitar Learning Tracks Roadmap</title>
+  <defs>
+    <linearGradient id="gAlum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="50%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#98a2ae"/>
+    </linearGradient>
+    <linearGradient id="gBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0c175"/>
+      <stop offset="52%" stop-color="#c95e1a"/>
+      <stop offset="100%" stop-color="#873c0d"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="319" rx="10" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1d1619">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#221a1e"/>
+<rect x="1" y="42" width="758" height="11" fill="#221a1e"/>
+<rect x="1" y="51" width="758" height="3" fill="#c95e1a"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#fdf6ec">Choose Your Resonator Guitar Learning Path</text>
+<text x="20" y="43" font-size="11.5" fill="#d4c3b6">Start together in Lessons 1–4, then branch into Roundneck Slide, Squareneck Lap Dobro, or master both</text>
+
+    <rect x="20" y="70" width="212" height="228" rx="8" fill="#fcf2d9" stroke="#d48a1c" stroke-width="1.5"/>
+    <text x="126" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#4a2a18">Shared Foundation</text>
+    <text x="126" y="108" text-anchor="middle" font-size="10" fill="#57484f">Every player starts here</text>
+    <rect x="34" y="122" width="184" height="32" rx="6" fill="#faf7f2" stroke="#d48a1c" stroke-width="1.2"/><rect x="34" y="122" width="34" height="32" rx="6" fill="#d48a1c"/><text x="51" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">L1</text><text x="78" y="142" font-size="11" font-weight="600" fill="#1d1619">Instrument &amp; Posture</text><rect x="34" y="163" width="184" height="32" rx="6" fill="#faf7f2" stroke="#d48a1c" stroke-width="1.2"/><rect x="34" y="163" width="34" height="32" rx="6" fill="#d48a1c"/><text x="51" y="184" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">L2</text><text x="78" y="183" font-size="11" font-weight="600" fill="#1d1619">Cone &amp; Tone Zones</text><rect x="34" y="204" width="184" height="32" rx="6" fill="#faf7f2" stroke="#d48a1c" stroke-width="1.2"/><rect x="34" y="204" width="34" height="32" rx="6" fill="#d48a1c"/><text x="51" y="225" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">L3</text><text x="78" y="224" font-size="11" font-weight="600" fill="#1d1619">Slide / Bar &amp; Picks</text><rect x="34" y="245" width="184" height="32" rx="6" fill="#faf7f2" stroke="#d48a1c" stroke-width="1.2"/><rect x="34" y="245" width="34" height="32" rx="6" fill="#d48a1c"/><text x="51" y="266" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">L4</text><text x="78" y="265" font-size="11" font-weight="600" fill="#1d1619">Tunings &amp; Fretboard</text><path d="M232,148 L266,122" fill="none" stroke="#c95e1a" stroke-width="2.5"/><path d="M232,216 L266,242" fill="none" stroke="#3b6594" stroke-width="2.5"/>
+    <rect x="268" y="70" width="248" height="106" rx="8" fill="#fbead8" stroke="#c95e1a" stroke-width="1.6"/>
+    <text x="392" y="91" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c95e1a">Track A: Roundneck Slide</text>
+    <rect x="282" y="102" width="106" height="60" rx="6" fill="#faf7f2" stroke="#c95e1a" stroke-width="1.2"/>
+    <text x="335" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#c95e1a">Lesson 5</text>
+    <text x="335" y="138" text-anchor="middle" font-size="9.5" fill="#1d1619">Intonation, Muting</text>
+    <text x="335" y="151" text-anchor="middle" font-size="9.5" fill="#1d1619">&amp; Slide Vibrato</text>
+    <rect x="398" y="102" width="106" height="60" rx="6" fill="#faf7f2" stroke="#c95e1a" stroke-width="1.2"/>
+    <text x="451" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#c95e1a">Lesson 6</text>
+    <text x="451" y="138" text-anchor="middle" font-size="9.5" fill="#1d1619">12-Bar Blues,</text>
+    <text x="451" y="151" text-anchor="middle" font-size="9.5" fill="#1d1619">Bass &amp; Turnarounds</text>
+    
+    <rect x="268" y="192" width="248" height="106" rx="8" fill="#e2edf7" stroke="#3b6594" stroke-width="1.6"/>
+    <text x="392" y="213" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3b6594">Track B: Squareneck Lap Dobro</text>
+    <rect x="282" y="224" width="106" height="60" rx="6" fill="#faf7f2" stroke="#3b6594" stroke-width="1.2"/>
+    <text x="335" y="244" text-anchor="middle" font-size="11" font-weight="700" fill="#3b6594">Lesson 7</text>
+    <text x="335" y="260" text-anchor="middle" font-size="9.5" fill="#1d1619">Lap Posture, Bar</text>
+    <text x="335" y="273" text-anchor="middle" font-size="9.5" fill="#1d1619">Tipping &amp; Blocking</text>
+    <rect x="398" y="224" width="106" height="60" rx="6" fill="#faf7f2" stroke="#3b6594" stroke-width="1.2"/>
+    <text x="451" y="244" text-anchor="middle" font-size="11" font-weight="700" fill="#3b6594">Lesson 8</text>
+    <text x="451" y="260" text-anchor="middle" font-size="9.5" fill="#1d1619">Rolls, Chops,</text>
+    <text x="451" y="273" text-anchor="middle" font-size="9.5" fill="#1d1619">Slants &amp; Harmonics</text>
+    <path d="M516,122 L546,154" fill="none" stroke="#c95e1a" stroke-width="2.5"/><path d="M516,242 L546,210" fill="none" stroke="#3b6594" stroke-width="2.5"/>
+    <rect x="548" y="70" width="192" height="228" rx="8" fill="#dcf2ef" stroke="#177c72" stroke-width="1.6"/>
+    <text x="644" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#177c72">Mastery &amp; Capstone</text>
+    <text x="644" y="108" text-anchor="middle" font-size="10" fill="#57484f">Care + Real Performance</text>
+    <rect x="562" y="122" width="164" height="44" rx="6" fill="#faf7f2" stroke="#177c72" stroke-width="1.2"/>
+    <text x="644" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#177c72">Lesson 9: Setup</text>
+    <text x="644" y="156" text-anchor="middle" font-size="9.5" fill="#1d1619">Restringing, Screw &amp; Buzzes</text>
+    <rect x="562" y="176" width="164" height="44" rx="6" fill="#faf7f2" stroke="#177c72" stroke-width="1.2"/>
+    <text x="644" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#177c72">Lesson 10: Repertoire</text>
+    <text x="644" y="210" text-anchor="middle" font-size="9.5" fill="#1d1619">G-Run, C6 &amp; Daily Routine</text>
+    <rect x="562" y="230" width="164" height="54" rx="6" fill="#177c72" stroke="#177c72" stroke-width="1.2"/>
+    <text x="644" y="250" text-anchor="middle" font-size="11.5" font-weight="700" fill="#fff">Capstone Etudes</text>
+    <text x="644" y="266" text-anchor="middle" font-size="9.5" fill="#e6faf7">Etude A (12-Bar Blues)</text>
+    <text x="644" y="278" text-anchor="middle" font-size="9.5" fill="#e6faf7">Etude B (16-Bar Dobro)</text>
+    
+  </g>
+</svg>

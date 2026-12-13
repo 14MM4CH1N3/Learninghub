@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="Helmholtz Vessel Flute vs Open-Pipe Flute">
+  <title>Helmholtz Vessel Flute vs Open-Pipe Flute</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="399" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Closed-Vessel Helmholtz Resonator vs. Open-Pipe Tube Flute</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Why the ocarina responds to total open hole area rather than tube length</text>
+    <!-- Left Card: Open-Pipe Flute / Recorder -->
+    <rect x="20" y="68" width="350" height="312" rx="8" fill="#f2eadb" stroke="#d3c6b2" stroke-width="1.4"/>
+    <text x="195" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1a2229">Open-Pipe Flute / Recorder</text>
+    <rect x="36" y="104" width="318" height="145" rx="6" fill="#ffffff" stroke="#d3c6b2"/>
+    <!-- Cylindrical tube -->
+    <rect x="64" y="152" width="256" height="34" rx="4" fill="#e6ecf0" stroke="#4d5d6b" stroke-width="1.6"/>
+    <!-- Standing wave inside tube -->
+    <path d="M72,169 Q130,144 190,169 T310,169" fill="none" stroke="#1e6b8c" stroke-width="2.2"/>
+    <path d="M72,169 Q130,194 190,169 T310,169" fill="none" stroke="#1e6b8c" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <!-- Holes along tube -->
+    <circle cx="148" cy="152" r="4.5" fill="#152330"/>
+    <circle cx="176" cy="152" r="4.5" fill="#152330"/>
+    <circle cx="204" cy="152" r="4.5" fill="#ffffff" stroke="#c45d2c" stroke-width="1.8"/>
+    <circle cx="232" cy="152" r="4.5" fill="#ffffff" stroke="#c45d2c" stroke-width="1.8"/>
+    <circle cx="260" cy="152" r="4.5" fill="#ffffff" stroke="#c45d2c" stroke-width="1.8"/>
+    <!-- Length bracket -->
+    <line x1="72" y1="205" x2="204" y2="205" stroke="#c45d2c" stroke-width="1.6" marker-start="url(#arrTerra)" marker-end="url(#arrTerra)"/>
+    <text x="138" y="222" text-anchor="middle" font-size="9.5" font-weight="700" fill="#873b18">Effective Tube Length (L)</text>
+    <text x="195" y="128" text-anchor="middle" font-size="9.5" fill="#4d5d6b">Standing wave forms along the pipe length</text>
+    <!-- Bullets -->
+    <text x="36" y="272" font-size="10.2" font-weight="700" fill="#1a2229">Tube Acoustics:</text>
+    <text x="36" y="291" font-size="9.6" fill="#1a2229">• Pitch depends on <tspan font-weight="700">distance</tspan> to the first open hole.</text>
+    <text x="36" y="309" font-size="9.6" fill="#1a2229">• Overblowing excites 2nd/3rd harmonics (octave jump).</text>
+    <text x="36" y="327" font-size="9.6" fill="#1a2229">• Holes must sit in strict linear acoustic order.</text>
+    <rect x="36" y="341" width="318" height="24" rx="5" fill="#dceef6"/>
+    <text x="195" y="357" text-anchor="middle" font-size="9.3" font-weight="700" fill="#11445c">Result: 2+ octaves via overblowing harmonics</text>
+
+    <!-- Right Card: Ocarina (Helmholtz Vessel Flute) -->
+    <rect x="390" y="68" width="350" height="312" rx="8" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.6"/>
+    <text x="565" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#11445c">Ocarina (Helmholtz Vessel Resonator)</text>
+    <rect x="406" y="104" width="318" height="145" rx="6" fill="#ffffff" stroke="#1e6b8c"/>
+    <!-- Vessel chamber -->
+    <path d="M448,172 C448,136 510,126 570,130 C636,135 692,150 694,174 C694,196 638,214 565,212 C505,210 448,204 448,172 Z" fill="url(#cobaltGrad)" fill-opacity="0.18" stroke="#1e6b8c" stroke-width="2"/>
+    <!-- Mouthpiece -->
+    <path d="M480,203 L465,232 L485,235 L498,207 Z" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.5"/>
+    <!-- Pulsing pressure arrows inside vessel -->
+    <circle cx="568" cy="171" r="24" fill="none" stroke="#c45d2c" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <circle cx="568" cy="171" r="38" fill="none" stroke="#1e6b8c" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <text x="568" y="175" text-anchor="middle" font-size="10" font-weight="700" fill="#11445c">Enclosed Air Volume (V)</text>
+    <!-- Open holes anywhere on chamber -->
+    <circle cx="520" cy="140" r="5" fill="#152330"/>
+    <circle cx="545" cy="136" r="5" fill="#152330"/>
+    <circle cx="595" cy="137" r="5.5" fill="#ffffff" stroke="#c45d2c" stroke-width="2"/>
+    <circle cx="624" cy="144" r="5.5" fill="#ffffff" stroke="#c45d2c" stroke-width="2"/>
+    <text x="642" y="124" text-anchor="middle" font-size="9" font-weight="700" fill="#873b18">Total Open Area (A)</text>
+    <!-- Formula badge -->
+    <rect x="524" y="217" width="186" height="22" rx="4" fill="#f9e6db" stroke="#c45d2c"/>
+    <text x="617" y="232" text-anchor="middle" font-size="9.5" font-weight="700" fill="#873b18">Pitch ∝ √(Open Area / Volume)</text>
+    <!-- Bullets -->
+    <text x="406" y="272" font-size="10.2" font-weight="700" fill="#11445c">Helmholtz Vessel Acoustics:</text>
+    <text x="406" y="291" font-size="9.6" fill="#1a2229">• Pitch depends on <tspan font-weight="700">total open hole area</tspan>, not position!</text>
+    <text x="406" y="309" font-size="9.6" fill="#1a2229">• Pure, flute-like sine tone with almost no overtones.</text>
+    <text x="406" y="327" font-size="9.6" fill="#1a2229">• Cannot overblow an octave cleanly → uses extra chambers.</text>
+    <rect x="406" y="341" width="318" height="24" rx="5" fill="#f9e6db"/>
+    <text x="565" y="357" text-anchor="middle" font-size="9.3" font-weight="700" fill="#873b18">Result: 13–21 notes per chamber; breath controls tuning</text>
+    
+  </g>
+</svg>

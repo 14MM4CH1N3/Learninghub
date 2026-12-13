@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Music Theory Emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22124d"/>
+      <stop offset="55%" stop-color="#351b75"/>
+      <stop offset="100%" stop-color="#190e3a"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff5d8f"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#4cc9f0"/>
+    </linearGradient>
+    <linearGradient id="noteGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe17d"/>
+      <stop offset="100%" stop-color="#ff9f43"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff5d8f"/>
+      <stop offset="55%" stop-color="#ff9f43"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Vibrant rounded badge background + chromatic spectrum border -->
+  <rect x="2" y="2" width="124" height="124" rx="24" fill="url(#bg)" stroke="url(#ring)" stroke-width="4"/>
+
+  <!-- Soft symmetric glow centered behind the notes -->
+  <circle cx="64" cy="64" r="42" fill="#ff5d8f" opacity="0.14"/>
+  <circle cx="64" cy="64" r="28" fill="#4cc9f0" opacity="0.10"/>
+
+  <!-- Optically centered beamed eighth notes -->
+  <g transform="translate(-3.49, -0.41)">
+    <!-- Stems rising from right side of each notehead -->
+    <rect x="51.5" y="34" width="6.5" height="56" rx="2.5" fill="url(#noteGrad)"/>
+    <rect x="91.5" y="26" width="6.5" height="56" rx="2.5" fill="url(#noteGrad)"/>
+    <!-- Bold angled top beam + cyan harmonic accent beam -->
+    <polygon points="51.5,34 98,25 98,36 51.5,45" fill="url(#beamGrad)"/>
+    <polygon points="51.5,49 98,40 98,46.5 51.5,55.5" fill="#4cc9f0" opacity="0.96"/>
+    <!-- Noteheads -->
+    <ellipse cx="44" cy="90.5" rx="14" ry="10.2" transform="rotate(-20 44 90.5)" fill="url(#noteGrad)" stroke="#1a0e3b" stroke-width="2"/>
+    <ellipse cx="84" cy="82.5" rx="14" ry="10.2" transform="rotate(-20 84 82.5)" fill="url(#noteGrad)" stroke="#1a0e3b" stroke-width="2"/>
+    <!-- Specular highlights on noteheads -->
+    <ellipse cx="40.4" cy="87.4" rx="4.6" ry="2.4" transform="rotate(-20 40.4 87.4)" fill="#fff8dc" opacity="0.8"/>
+    <ellipse cx="80.4" cy="79.4" rx="4.6" ry="2.4" transform="rotate(-20 80.4 79.4)" fill="#fff8dc" opacity="0.8"/>
+  </g>
+</svg>

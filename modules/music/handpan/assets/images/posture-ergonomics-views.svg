@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 394" width="760" height="394" role="img" aria-label="Handpan Posture &amp; Ergonomics: Lap vs. Stand Setup">
+  <title>Handpan Posture &amp; Ergonomics: Lap vs. Stand Setup</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="393" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Handpan Posture &amp; Ergonomics: Lap vs. Stand Setup</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Relaxed shoulders, neutral wrists, and an unobstructed Gu port unlock effortless tone</text>
+    
+    <!-- Left: Seated Lap Posture -->
+    <rect x="20" y="68" width="350" height="312" rx="8" fill="#f8ece0" stroke="#c87d32" stroke-width="1.5"/>
+    <text x="195" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#7d4916">1. Seated Lap Posture (Most Acoustic Warmth)</text>
+    <rect x="34" y="102" width="322" height="162" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+
+    <!-- Chair &amp; player side-front silhouette -->
+    <circle cx="130" cy="128" r="14" fill="#dfe8f2" stroke="#4a5c9e" stroke-width="1.5"/>
+    <path d="M112,148 L146,148 L150,208 L108,208 Z" fill="#dfe8f2" stroke="#4a5c9e" stroke-width="1.5"/>
+    <!-- Thighs horizontal -->
+    <rect x="116" y="202" width="94" height="22" rx="10" fill="#dfe8f2" stroke="#4a5c9e" stroke-width="1.5"/>
+    <!-- Lower leg -->
+    <rect x="188" y="216" width="20" height="40" rx="6" fill="#dfe8f2" stroke="#4a5c9e" stroke-width="1.5"/>
+    <!-- Handpan on lap tilted slightly 10-15 deg toward player -->
+    <g transform="translate(178,192) rotate(12)">
+      <ellipse cx="0" cy="0" rx="46" ry="15" fill="url(#panShell)" stroke="#c87d32" stroke-width="2"/>
+      <ellipse cx="0" cy="-4" rx="14" ry="5" fill="url(#dingDome)"/>
+    </g>
+    <!-- Arms relaxed -->
+    <path d="M140,158 Q154,182 174,182" fill="none" stroke="#7d4916" stroke-width="4" stroke-linecap="round"/>
+    <!-- Gu open gap indicator -->
+    <line x1="176" y1="208" x2="176" y2="246" stroke="#1d7a7d" stroke-width="2" stroke-dasharray="3 2" marker-end="url(#arrTeal)"/>
+    <rect x="226" y="122" width="118" height="36" rx="5" fill="#e1f3ea" stroke="#257852"/>
+    <text x="285" y="137" text-anchor="middle" font-size="8.8" font-weight="700" fill="#257852">Neutral Straight Wrists</text>
+    <text x="285" y="150" text-anchor="middle" font-size="8.4" fill="#19212a">Elbows hang naturally</text>
+
+    <rect x="226" y="170" width="118" height="36" rx="5" fill="#e2f3f3" stroke="#1d7a7d"/>
+    <text x="285" y="185" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1d7a7d">Open V-Gap Knees</text>
+    <text x="285" y="198" text-anchor="middle" font-size="8.4" fill="#19212a">Gu breathes freely</text>
+
+    <rect x="226" y="218" width="118" height="34" rx="5" fill="#f8ece0" stroke="#c87d32"/>
+    <text x="285" y="233" text-anchor="middle" font-size="8.8" font-weight="700" fill="#7d4916">10°–15° Slight Tilt</text>
+    <text x="285" y="245" text-anchor="middle" font-size="8.4" fill="#19212a">Easy reach to top notes</text>
+
+    <text x="36" y="286" font-size="9.8" font-weight="700" fill="#19212a">Lap Checklist:</text>
+    <text x="36" y="304" font-size="9.3" fill="#19212a">• Sit near chair edge; avoid soft sofas that round your back.</text>
+    <text x="36" y="320" font-size="9.3" fill="#19212a">• Use a flat lap cushion if knees slope downward.</text>
+    <text x="36" y="336" font-size="9.3" fill="#19212a">• Rest pan rim on thighs—never muffle the center Gu port.</text>
+    <text x="36" y="356" font-size="9.3" font-weight="700" fill="#7d4916">Tip: Feel the bass vibrations right through your legs!</text>
+
+    <!-- Right: Stand Posture -->
+    <rect x="390" y="68" width="350" height="312" rx="8" fill="#e2f3f3" stroke="#1d7a7d" stroke-width="1.5"/>
+    <text x="565" y="90" text-anchor="middle" font-size="13" font-weight="700" fill="#1d7a7d">2. Snare / Handpan Stand (Long Sessions &amp; Stage)</text>
+    <rect x="404" y="102" width="322" height="162" rx="6" fill="#ffffff" stroke="#d8cfc2"/>
+
+    <!-- Tripod wooden/metal stand -->
+    <line x1="510" y1="186" x2="510" y2="244" stroke="#2c3744" stroke-width="5"/>
+    <line x1="510" y1="234" x2="474" y2="256" stroke="#2c3744" stroke-width="3.5"/>
+    <line x1="510" y1="234" x2="546" y2="256" stroke="#2c3744" stroke-width="3.5"/>
+    <!-- Padded cradle arms -->
+    <path d="M472,182 Q510,196 548,182" fill="none" stroke="#c87d32" stroke-width="4"/>
+    <!-- Handpan on stand -->
+    <g transform="translate(510,174) rotate(-8)">
+      <ellipse cx="0" cy="0" rx="50" ry="16" fill="url(#panShell)" stroke="#1d7a7d" stroke-width="2"/>
+      <ellipse cx="0" cy="-4" rx="15" ry="5" fill="url(#dingDome)"/>
+    </g>
+    <!-- Height guide -->
+    <line x1="428" y1="174" x2="454" y2="174" stroke="#4a5c9e" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="412" y="152" font-size="8.6" font-weight="700" fill="#4a5c9e">Navel /</text>
+    <text x="412" y="164" font-size="8.6" font-weight="700" fill="#4a5c9e">Waist</text>
+    <text x="412" y="176" font-size="8.6" font-weight="700" fill="#4a5c9e">Height</text>
+
+    <rect x="578" y="118" width="136" height="40" rx="5" fill="#e1f3ea" stroke="#257852"/>
+    <text x="646" y="134" text-anchor="middle" font-size="8.8" font-weight="700" fill="#257852">Maximum Projection</text>
+    <text x="646" y="148" text-anchor="middle" font-size="8.4" fill="#19212a">Bottom notes + Gu 100% open</text>
+
+    <rect x="578" y="168" width="136" height="40" rx="5" fill="#fae7e7" stroke="#b83d3d"/>
+    <text x="646" y="184" text-anchor="middle" font-size="8.8" font-weight="700" fill="#b83d3d">Avoid Tight Clamps!</text>
+    <text x="646" y="198" text-anchor="middle" font-size="8.4" fill="#19212a">Let pan rest gently on pads</text>
+
+    <rect x="578" y="218" width="136" height="36" rx="5" fill="#e7ebf8" stroke="#4a5c9e"/>
+    <text x="646" y="233" text-anchor="middle" font-size="8.8" font-weight="700" fill="#4a5c9e">5°–15° Tilt Toward You</text>
+    <text x="646" y="246" text-anchor="middle" font-size="8.4" fill="#19212a">Prevents bent wrists</text>
+
+    <text x="406" y="286" font-size="9.8" font-weight="700" fill="#19212a">Stand Checklist:</text>
+    <text x="406" y="304" font-size="9.3" fill="#19212a">• Set rim height slightly below relaxed elbow level.</text>
+    <text x="406" y="320" font-size="9.3" fill="#19212a">• Use silicone/cork pads so metal never scratches rim.</text>
+    <text x="406" y="336" font-size="9.3" fill="#19212a">• Ideal when playing pans with 2–6 bottom shell notes.</text>
+    <text x="406" y="356" font-size="9.3" font-weight="700" fill="#1d7a7d">Rule: Remove all rings, watches &amp; bracelets first!</text>
+    
+  </g>
+</svg>

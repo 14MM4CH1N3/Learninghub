@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-label="Fuxian Species Counterpoint Ratios">
+  <rect width="760" height="310" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="298" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="290" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">Fuxian Species Counterpoint (1st through 5th Species)</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Progressive rhythmic ratios against a whole-note Cantus Firmus (CF) in two voices</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="26" y="98" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#246b6e">1st Species (1:1)</text>
+  <text x="26" y="112" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Note against note — consonances only (P1, m3, M3, P5, m6, M6, P8)</text>
+  <rect x="535" y="86" width="195" height="32" rx="3" fill="#f2ecdc" stroke="#c7bea8"/>
+  <rect x="541" y="105" width="183" height="9" rx="2" fill="#1a1d28" opacity="0.75"/>
+  <rect x="541" y="90" width="183" height="10" rx="2" fill="#246b6e"/>
+  <text x="26" y="141" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#2e548a">2nd Species (2:1)</text>
+  <text x="26" y="155" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Two half notes per CF — passing dissonances allowed on weak beat</text>
+  <rect x="535" y="129" width="195" height="32" rx="3" fill="#f2ecdc" stroke="#c7bea8"/>
+  <rect x="541" y="148" width="183" height="9" rx="2" fill="#1a1d28" opacity="0.75"/>
+  <rect x="541" y="133" width="88" height="10" rx="2" fill="#2e548a"/>
+  <rect x="634" y="133" width="88" height="10" rx="2" fill="#2e548a"/>
+  <text x="26" y="184" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#3f6e4b">3rd Species (4:1)</text>
+  <text x="26" y="198" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Four quarter notes per CF — passing, neighbor &amp; cambiata figures</text>
+  <rect x="535" y="172" width="195" height="32" rx="3" fill="#f2ecdc" stroke="#c7bea8"/>
+  <rect x="541" y="191" width="183" height="9" rx="2" fill="#1a1d28" opacity="0.75"/>
+  <rect x="541.0" y="176" width="42" height="10" rx="2" fill="#3f6e4b"/>
+  <rect x="587.5" y="176" width="42" height="10" rx="2" fill="#3f6e4b"/>
+  <rect x="634.0" y="176" width="42" height="10" rx="2" fill="#3f6e4b"/>
+  <rect x="680.5" y="176" width="42" height="10" rx="2" fill="#3f6e4b"/>
+  <text x="26" y="227" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#6e3d73">4th Species (Sync.)</text>
+  <text x="26" y="241" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Tied half-note suspensions (7–6, 4–3, 9–8, 2–3) resolving down by step</text>
+  <rect x="535" y="215" width="195" height="32" rx="3" fill="#f2ecdc" stroke="#c7bea8"/>
+  <rect x="541" y="234" width="183" height="9" rx="2" fill="#1a1d28" opacity="0.75"/>
+  <rect x="541" y="219" width="60" height="10" rx="2" fill="#6e3d73" opacity="0.5"/>
+  <rect x="605" y="219" width="118" height="10" rx="2" fill="#6e3d73"/>
+  <path d="M 660 218 Q 683 211 705 218" fill="none" stroke="#6e3d73" stroke-width="1.5"/>
+  <text x="26" y="270" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#9e3640">5th Species (Florid)</text>
+  <text x="26" y="284" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Free artistic blend of Species 1–4 into idiomatic Renaissance polyphony</text>
+  <rect x="535" y="258" width="195" height="32" rx="3" fill="#f2ecdc" stroke="#c7bea8"/>
+  <rect x="541" y="277" width="183" height="9" rx="2" fill="#1a1d28" opacity="0.75"/>
+  <rect x="541" y="262" width="52" height="10" rx="2" fill="#9e3640"/>
+  <rect x="597" y="262" width="28" height="10" rx="2" fill="#9e3640"/>
+  <rect x="629" y="262" width="28" height="10" rx="2" fill="#9e3640"/>
+  <rect x="661" y="262" width="62" height="10" rx="2" fill="#9e3640"/>
+
+</svg>

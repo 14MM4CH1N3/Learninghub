@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-label="Reading Diatonic Push/Pull Tablature">
+  <title>Reading Diatonic Push/Pull Tablature</title>
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9354d"/>
+      <stop offset="55%" stop-color="#9e2034"/>
+      <stop offset="100%" stop-color="#6b1322"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d184"/>
+      <stop offset="50%" stop-color="#c88a22"/>
+      <stop offset="100%" stop-color="#87560d"/>
+    </linearGradient>
+    <linearGradient id="pearlGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e8edf2"/>
+      <stop offset="100%" stop-color="#c2ccd6"/>
+    </linearGradient>
+    <linearGradient id="bellowsGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#221d24"/>
+      <stop offset="50%" stop-color="#3a323e"/>
+      <stop offset="100%" stop-color="#1a151c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="799" height="359" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="798" height="54" rx="9" fill="#1c161e"/>
+    <rect x="1" y="44" width="798" height="11" fill="#1c161e"/>
+    <rect x="1" y="53" width="798" height="3" fill="#a8263b"/>
+    <text x="20" y="26" font-size="16" font-weight="700" fill="#fdf6ec">Reading Diatonic Push/Pull Tablature (Melodeon &amp; Conjunto Systems)</text>
+    <text x="20" y="44" font-size="11.5" fill="#d8c8be">Because every button plays TWO notes, diatonic tab marks both the button number/row AND bellows direction</text>
+<rect x="20" y="72" width="466" height="268" rx="8" fill="#e1f3ea" stroke="#23704d" stroke-width="1.5"/>
+<text x="253" y="96" text-anchor="middle" font-size="13.2" font-weight="700" fill="#23704d">1. Two-Row Push/Pull Tab (e.g., D Major Scale on D/G)</text>
+<rect x="34" y="108" width="438" height="162" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<text x="46" y="138" font-size="10.2" font-weight="700" fill="#23704d">PUSH (P / →)</text>
+<text x="46" y="182" font-size="10.2" font-weight="700" fill="#b87918">PULL (T / ←)</text>
+<text x="46" y="226" font-size="10.2" font-weight="700" fill="#2d5284">LEFT BASS</text>
+<line x1="138" y1="116" x2="138" y2="256" stroke="#d7cab8" stroke-width="1.2"/>
+<line x1="42" y1="156" x2="462" y2="156" stroke="#1c161e" stroke-width="1.6"/>
+<line x1="42" y1="202" x2="462" y2="202" stroke="#d7cab8" stroke-width="1.1"/>
+<circle cx="160" cy="134" r="13" fill="#23704d"/>
+<text x="160" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">4</text>
+<text x="160" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">D</text>
+<text x="160" y="250" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">D4</text>
+<circle cx="198" cy="178" r="13" fill="#b87918"/>
+<text x="198" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">4</text>
+<text x="198" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">A</text>
+<text x="198" y="250" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">E4</text>
+<circle cx="236" cy="134" r="13" fill="#23704d"/>
+<text x="236" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">5</text>
+<text x="236" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">d</text>
+<text x="236" y="250" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">F#4</text>
+<circle cx="274" cy="178" r="13" fill="#b87918"/>
+<text x="274" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">5</text>
+<text x="274" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">a</text>
+<text x="274" y="250" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">G4</text>
+<circle cx="312" cy="134" r="13" fill="#23704d"/>
+<text x="312" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">6</text>
+<text x="312" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">D</text>
+<text x="312" y="250" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">A4</text>
+<circle cx="350" cy="178" r="13" fill="#b87918"/>
+<text x="350" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">6</text>
+<text x="350" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">A</text>
+<text x="350" y="250" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">B4</text>
+<circle cx="388" cy="178" r="13" fill="#a8263b"/>
+<text x="388" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">7</text>
+<text x="388" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">a</text>
+<text x="388" y="250" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">C#5</text>
+<circle cx="426" cy="134" r="13" fill="#a8263b"/>
+<text x="426" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">7</text>
+<text x="426" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">D</text>
+<text x="426" y="250" text-anchor="middle" font-size="9.2" font-weight="700" fill="#594e56">D5</text>
+<rect x="372" y="112" width="84" height="14" rx="3" fill="#fae8eb" stroke="#a8263b" stroke-width="0.8"/>
+<text x="414" y="122" text-anchor="middle" font-size="7.8" font-weight="700" fill="#a8263b">Btn 7 Reversal!</text>
+<text x="36" y="292" font-size="9.6" font-weight="700" fill="#1c161e">Row Markers (Outer vs. Inner):</text>
+<text x="36" y="310" font-size="9.2" fill="#1c161e">• Plain number (4, 5, 6) = Outer Row (Row 1, e.g. D row on D/G).</text>
+<text x="36" y="326" font-size="9.2" fill="#1c161e">• Prime mark (4′, 5′, 6′) = Inner Row (Row 2, e.g. G row on D/G).</text>
+<rect x="502" y="72" width="278" height="268" rx="8" fill="#fbf0d9" stroke="#b87918" stroke-width="1.5"/>
+<text x="641" y="96" text-anchor="middle" font-size="13.2" font-weight="700" fill="#b87918">2. Compact Text Tab Key</text>
+<rect x="516" y="114" width="250" height="28" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<rect x="522" y="118" width="66" height="20" rx="4" fill="#23704d"/>
+<text x="555" y="132" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">4P / 4→</text>
+<text x="598" y="132" font-size="9.3" fill="#1c161e">Outer row Btn #4, PUSH</text>
+<rect x="516" y="150" width="250" height="28" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<rect x="522" y="154" width="66" height="20" rx="4" fill="#b87918"/>
+<text x="555" y="168" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">4T / 4←</text>
+<text x="598" y="168" font-size="9.3" fill="#1c161e">Outer row Btn #4, PULL</text>
+<rect x="516" y="186" width="250" height="28" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<rect x="522" y="190" width="66" height="20" rx="4" fill="#1d7373"/>
+<text x="555" y="204" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">5′P / 5′→</text>
+<text x="598" y="204" font-size="9.3" fill="#1c161e">Inner row Btn #5, PUSH</text>
+<rect x="516" y="222" width="250" height="28" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<rect x="522" y="226" width="66" height="20" rx="4" fill="#2d5284"/>
+<text x="555" y="240" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">5′T / 5′←</text>
+<text x="598" y="240" font-size="9.3" fill="#1c161e">Inner row Btn #5, PULL</text>
+<rect x="516" y="258" width="250" height="28" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<rect x="522" y="262" width="66" height="20" rx="4" fill="#a8263b"/>
+<text x="555" y="276" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">D / d</text>
+<text x="598" y="276" font-size="9.3" fill="#1c161e">Capital = Bass, lower = Chord</text>
+<rect x="516" y="294" width="250" height="28" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<rect x="522" y="298" width="66" height="20" rx="4" fill="#6b4886"/>
+<text x="555" y="312" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff" font-family="'DejaVu Sans Mono', Menlo, Consolas, ui-monospace, monospace">4P–5P</text>
+<text x="598" y="312" font-size="9.3" fill="#1c161e">Play smoothly on same push</text>
+  </g>
+</svg>

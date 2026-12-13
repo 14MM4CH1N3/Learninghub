@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" width="780" height="350" role="img" aria-label="CBA Isomorphic Major Scale Shapes">
+  <title>CBA Isomorphic Major Scale Shapes</title>
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9354d"/>
+      <stop offset="55%" stop-color="#9e2034"/>
+      <stop offset="100%" stop-color="#6b1322"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d184"/>
+      <stop offset="50%" stop-color="#c88a22"/>
+      <stop offset="100%" stop-color="#87560d"/>
+    </linearGradient>
+    <linearGradient id="pearlGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e8edf2"/>
+      <stop offset="100%" stop-color="#c2ccd6"/>
+    </linearGradient>
+    <linearGradient id="bellowsGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#221d24"/>
+      <stop offset="50%" stop-color="#3a323e"/>
+      <stop offset="100%" stop-color="#1a151c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="779" height="349" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="778" height="54" rx="9" fill="#1c161e"/>
+    <rect x="1" y="44" width="778" height="11" fill="#1c161e"/>
+    <rect x="1" y="53" width="778" height="3" fill="#a8263b"/>
+    <text x="20" y="26" font-size="16" font-weight="700" fill="#fdf6ec">The CBA Superpower: 3 Isomorphic Shapes Play All 12 Major Scales</text>
+    <text x="20" y="44" font-size="11.5" fill="#d8c8be">Because button spacing is uniform, shifting the exact same hand shape down 1 button transposes up a minor 3rd (+3 semitones)</text>
+<rect x="20" y="72" width="232" height="258" rx="8" fill="#fae8eb" stroke="#a8263b" stroke-width="1.5"/>
+<text x="136" y="95" text-anchor="middle" font-size="11.8" font-weight="700" fill="#a8263b">Shape A — Starts on Row 1</text>
+<text x="136" y="111" text-anchor="middle" font-size="9.2" fill="#594e56">Keys: C, Eb, F#, A (C-System)</text>
+<rect x="32" y="122" width="208" height="154" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<circle cx="48" cy="152" r="16" fill="#fffdf8" stroke="#a8263b" stroke-width="1.6"/>
+<text x="48" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">C</text>
+<text x="48" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#a8263b">R1 (f.2)</text>
+<circle cx="98" cy="152" r="16" fill="#fffdf8" stroke="#a8263b" stroke-width="1.6"/>
+<text x="98" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">D</text>
+<text x="98" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#a8263b">R3 (f.3)</text>
+<circle cx="148" cy="152" r="16" fill="#fffdf8" stroke="#a8263b" stroke-width="1.6"/>
+<text x="148" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">E</text>
+<text x="148" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#a8263b">R2 (f.4)</text>
+<circle cx="198" cy="152" r="16" fill="#fffdf8" stroke="#a8263b" stroke-width="1.6"/>
+<text x="198" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">F</text>
+<text x="198" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#a8263b">R3 (f.2)</text>
+<circle cx="48" cy="218" r="16" fill="#fffdf8" stroke="#a8263b" stroke-width="1.6"/>
+<text x="48" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">G</text>
+<text x="48" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#a8263b">R2 (f.3)</text>
+<circle cx="98" cy="218" r="16" fill="#fffdf8" stroke="#a8263b" stroke-width="1.6"/>
+<text x="98" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">A</text>
+<text x="98" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#a8263b">R1 (f.4)</text>
+<circle cx="148" cy="218" r="16" fill="#fffdf8" stroke="#a8263b" stroke-width="1.6"/>
+<text x="148" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">B</text>
+<text x="148" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#a8263b">R3 (f.5)</text>
+<circle cx="198" cy="218" r="16" fill="#fffdf8" stroke="#a8263b" stroke-width="1.6"/>
+<text x="198" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">C</text>
+<text x="198" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#a8263b">R1 (f.2)</text>
+<text x="136" y="296" text-anchor="middle" font-size="9" font-weight="700" fill="#1c161e">On a 5-row CBA, even 1 single</text>
+<text x="136" y="311" text-anchor="middle" font-size="9" font-weight="700" fill="#1c161e">shape transposes all 12 keys!</text>
+<rect x="274" y="72" width="232" height="258" rx="8" fill="#e4eef9" stroke="#2d5284" stroke-width="1.5"/>
+<text x="390" y="95" text-anchor="middle" font-size="11.8" font-weight="700" fill="#2d5284">Shape B — Starts on Row 2</text>
+<text x="390" y="111" text-anchor="middle" font-size="9.2" fill="#594e56">Keys: C#, E, G, Bb (C-System)</text>
+<rect x="286" y="122" width="208" height="154" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<circle cx="302" cy="152" r="16" fill="#fffdf8" stroke="#2d5284" stroke-width="1.6"/>
+<text x="302" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">G</text>
+<text x="302" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2d5284">R2 (f.2)</text>
+<circle cx="352" cy="152" r="16" fill="#fffdf8" stroke="#2d5284" stroke-width="1.6"/>
+<text x="352" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">A</text>
+<text x="352" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2d5284">R4 (f.3)</text>
+<circle cx="402" cy="152" r="16" fill="#fffdf8" stroke="#2d5284" stroke-width="1.6"/>
+<text x="402" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">B</text>
+<text x="402" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2d5284">R3 (f.4)</text>
+<circle cx="452" cy="152" r="16" fill="#fffdf8" stroke="#2d5284" stroke-width="1.6"/>
+<text x="452" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">C</text>
+<text x="452" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2d5284">R4 (f.2)</text>
+<circle cx="302" cy="218" r="16" fill="#fffdf8" stroke="#2d5284" stroke-width="1.6"/>
+<text x="302" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">D</text>
+<text x="302" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2d5284">R3 (f.3)</text>
+<circle cx="352" cy="218" r="16" fill="#fffdf8" stroke="#2d5284" stroke-width="1.6"/>
+<text x="352" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">E</text>
+<text x="352" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2d5284">R2 (f.4)</text>
+<circle cx="402" cy="218" r="16" fill="#fffdf8" stroke="#2d5284" stroke-width="1.6"/>
+<text x="402" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">F#</text>
+<text x="402" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2d5284">R4 (f.5)</text>
+<circle cx="452" cy="218" r="16" fill="#fffdf8" stroke="#2d5284" stroke-width="1.6"/>
+<text x="452" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">G</text>
+<text x="452" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2d5284">R2 (f.2)</text>
+<text x="390" y="296" text-anchor="middle" font-size="9" font-weight="700" fill="#1c161e">On a 5-row CBA, even 1 single</text>
+<text x="390" y="311" text-anchor="middle" font-size="9" font-weight="700" fill="#1c161e">shape transposes all 12 keys!</text>
+<rect x="528" y="72" width="232" height="258" rx="8" fill="#e1f3ea" stroke="#23704d" stroke-width="1.5"/>
+<text x="644" y="95" text-anchor="middle" font-size="11.8" font-weight="700" fill="#23704d">Shape C — Starts on Row 3</text>
+<text x="644" y="111" text-anchor="middle" font-size="9.2" fill="#594e56">Keys: D, F, Ab, B (C-System)</text>
+<rect x="540" y="122" width="208" height="154" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<circle cx="556" cy="152" r="16" fill="#fffdf8" stroke="#23704d" stroke-width="1.6"/>
+<text x="556" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">D</text>
+<text x="556" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#23704d">R3 (f.2)</text>
+<circle cx="606" cy="152" r="16" fill="#fffdf8" stroke="#23704d" stroke-width="1.6"/>
+<text x="606" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">E</text>
+<text x="606" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#23704d">R5 (f.3)</text>
+<circle cx="656" cy="152" r="16" fill="#fffdf8" stroke="#23704d" stroke-width="1.6"/>
+<text x="656" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">F#</text>
+<text x="656" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#23704d">R4 (f.4)</text>
+<circle cx="706" cy="152" r="16" fill="#fffdf8" stroke="#23704d" stroke-width="1.6"/>
+<text x="706" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">G</text>
+<text x="706" y="180" text-anchor="middle" font-size="8.4" font-weight="700" fill="#23704d">R5 (f.2)</text>
+<circle cx="556" cy="218" r="16" fill="#fffdf8" stroke="#23704d" stroke-width="1.6"/>
+<text x="556" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">A</text>
+<text x="556" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#23704d">R4 (f.3)</text>
+<circle cx="606" cy="218" r="16" fill="#fffdf8" stroke="#23704d" stroke-width="1.6"/>
+<text x="606" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">B</text>
+<text x="606" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#23704d">R3 (f.4)</text>
+<circle cx="656" cy="218" r="16" fill="#fffdf8" stroke="#23704d" stroke-width="1.6"/>
+<text x="656" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">C#</text>
+<text x="656" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#23704d">R5 (f.5)</text>
+<circle cx="706" cy="218" r="16" fill="#fffdf8" stroke="#23704d" stroke-width="1.6"/>
+<text x="706" y="222" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c161e">D</text>
+<text x="706" y="246" text-anchor="middle" font-size="8.4" font-weight="700" fill="#23704d">R3 (f.2)</text>
+<text x="644" y="296" text-anchor="middle" font-size="9" font-weight="700" fill="#1c161e">On a 5-row CBA, even 1 single</text>
+<text x="644" y="311" text-anchor="middle" font-size="9" font-weight="700" fill="#1c161e">shape transposes all 12 keys!</text>
+  </g>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-label="Secondary Dominants in C Major">
+  <rect width="760" height="290" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="278" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="270" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">Secondary Dominants (Applied Chords) in C Major</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Any major or minor diatonic triad (except vii°) can be tonicized by its own temporary V or V7</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9e3640"/>
+    </marker>
+  </defs>
+  <rect x="36" y="86" width="124" height="68" rx="5" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.6"/>
+  <text x="98" y="108" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="14" font-weight="700" fill="#9e3640">V7/ii</text>
+  <text x="98" y="126" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#1a1d28">A7</text>
+  <text x="98" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Chromatic: C♯</text>
+  <line x1="98" y1="154" x2="98" y2="196" stroke="#9e3640" stroke-width="2" marker-end="url(#arr2)"/>
+  <text x="104" y="180" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#9e3640">resolves</text>
+  <rect x="36" y="200" width="124" height="58" rx="5" fill="#f2ecdc" stroke="#2e548a" stroke-width="1.8"/>
+  <text x="98" y="224" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="15" font-weight="700" fill="#2e548a">ii</text>
+  <text x="98" y="244" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" fill="#1a1d28">Dm</text>
+  <rect x="176" y="86" width="124" height="68" rx="5" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.6"/>
+  <text x="238" y="108" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="14" font-weight="700" fill="#9e3640">V7/iii</text>
+  <text x="238" y="126" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#1a1d28">B7</text>
+  <text x="238" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Chromatic: D♯, F♯</text>
+  <line x1="238" y1="154" x2="238" y2="196" stroke="#9e3640" stroke-width="2" marker-end="url(#arr2)"/>
+  <text x="244" y="180" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#9e3640">resolves</text>
+  <rect x="176" y="200" width="124" height="58" rx="5" fill="#f2ecdc" stroke="#246b6e" stroke-width="1.8"/>
+  <text x="238" y="224" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="15" font-weight="700" fill="#246b6e">iii</text>
+  <text x="238" y="244" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" fill="#1a1d28">Em</text>
+  <rect x="316" y="86" width="124" height="68" rx="5" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.6"/>
+  <text x="378" y="108" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="14" font-weight="700" fill="#9e3640">V7/IV</text>
+  <text x="378" y="126" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#1a1d28">C7</text>
+  <text x="378" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Chromatic: B♭</text>
+  <line x1="378" y1="154" x2="378" y2="196" stroke="#9e3640" stroke-width="2" marker-end="url(#arr2)"/>
+  <text x="384" y="180" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#9e3640">resolves</text>
+  <rect x="316" y="200" width="124" height="58" rx="5" fill="#f2ecdc" stroke="#3f6e4b" stroke-width="1.8"/>
+  <text x="378" y="224" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="15" font-weight="700" fill="#3f6e4b">IV</text>
+  <text x="378" y="244" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" fill="#1a1d28">F</text>
+  <rect x="456" y="86" width="124" height="68" rx="5" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.6"/>
+  <text x="518" y="108" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="14" font-weight="700" fill="#9e3640">V7/V</text>
+  <text x="518" y="126" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#1a1d28">D7</text>
+  <text x="518" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Chromatic: F♯</text>
+  <line x1="518" y1="154" x2="518" y2="196" stroke="#9e3640" stroke-width="2" marker-end="url(#arr2)"/>
+  <text x="524" y="180" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#9e3640">resolves</text>
+  <rect x="456" y="200" width="124" height="58" rx="5" fill="#f2ecdc" stroke="#b07d24" stroke-width="1.8"/>
+  <text x="518" y="224" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="15" font-weight="700" fill="#b07d24">V</text>
+  <text x="518" y="244" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" fill="#1a1d28">G</text>
+  <rect x="596" y="86" width="124" height="68" rx="5" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.6"/>
+  <text x="658" y="108" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="14" font-weight="700" fill="#9e3640">V7/vi</text>
+  <text x="658" y="126" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#1a1d28">E7</text>
+  <text x="658" y="144" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Chromatic: G♯</text>
+  <line x1="658" y1="154" x2="658" y2="196" stroke="#9e3640" stroke-width="2" marker-end="url(#arr2)"/>
+  <text x="664" y="180" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#9e3640">resolves</text>
+  <rect x="596" y="200" width="124" height="58" rx="5" fill="#f2ecdc" stroke="#6e3d73" stroke-width="1.8"/>
+  <text x="658" y="224" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="15" font-weight="700" fill="#6e3d73">vi</text>
+  <text x="658" y="244" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" fill="#1a1d28">Am</text>
+
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img">
+  <title>FICO Credit Score Factor Weights</title>
+  
+  <rect x="0" y="0" width="760" height="320" rx="8" fill="#faf6ec"/>
+  <rect x="6" y="6" width="748" height="308" rx="5" fill="none" stroke="#c5b592" stroke-width="1.2"/>
+  <line x1="24" y1="62" x2="736" y2="62" stroke="#9c7624" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="736" y2="66" stroke="#c5b592" stroke-width="0.8"/>
+  <text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#17241e">What Drives a FICO Credit Score (300 to 850)</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475a50">Payment history and amounts owed together account for 65% of your score</text>
+
+  <!-- True-to-scale 100% Donut Chart -->
+  <path d="M 132.00 108.00 A 86 86 0 0 1 201.58 244.55 L 170.83 222.21 A 48 48 0 0 0 132.00 146.00 Z" fill="#1f6a52" stroke="#faf6ec" stroke-width="2.2"/><text x="191.7" y="167.6" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ffffff">35%</text><path d="M 201.58 244.55 A 86 86 0 0 1 62.42 244.55 L 93.17 222.21 A 48 48 0 0 0 170.83 222.21 Z" fill="#2a5d7c" stroke="#faf6ec" stroke-width="2.2"/><text x="132.0" y="265.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ffffff">30%</text><path d="M 62.42 244.55 A 86 86 0 0 1 50.21 167.42 L 86.35 179.17 A 48 48 0 0 0 93.17 222.21 Z" fill="#1f6a6a" stroke="#faf6ec" stroke-width="2.2"/><text x="65.8" y="208.5" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ffffff">15%</text><path d="M 50.21 167.42 A 86 86 0 0 1 81.45 124.42 L 103.79 155.17 A 48 48 0 0 0 86.35 179.17 Z" fill="#9c7624" stroke="#faf6ec" stroke-width="2.2"/><text x="77.8" y="158.6" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ffffff">10%</text><path d="M 81.45 124.42 A 86 86 0 0 1 132.00 108.00 L 132.00 146.00 A 48 48 0 0 0 103.79 155.17 Z" fill="#584a7c" stroke="#faf6ec" stroke-width="2.2"/><text x="111.3" y="134.3" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#ffffff">10%</text>
+  <text x="132" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#17241e">FICO</text>
+  <text x="132" y="207" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#475a50">100% Total</text>
+  <text x="132" y="300" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">Proportional share of score</text>
+  <!-- Right Breakdown -->
+  
+  <rect x="256" y="86" width="476" height="36" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="256" y="86" width="8" height="36" rx="2" fill="#1f6a52"/>
+  <text x="276" y="101" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#17241e">Payment History</text>
+  <text x="276" y="116" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.8" fill="#475a50">On-time payments across cards &amp; loans; single biggest driver</text>
+  <rect x="670" y="92" width="52" height="24" rx="3" fill="#1f6a52"/>
+  <text x="696" y="108" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#ffffff">35%</text>
+
+  <rect x="256" y="130" width="476" height="36" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="256" y="130" width="8" height="36" rx="2" fill="#2a5d7c"/>
+  <text x="276" y="145" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#17241e">Amounts Owed (Utilization)</text>
+  <text x="276" y="160" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.8" fill="#475a50">Revolving balance / total limit; keep under 30% (&lt;10% ideal)</text>
+  <rect x="670" y="136" width="52" height="24" rx="3" fill="#2a5d7c"/>
+  <text x="696" y="152" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#ffffff">30%</text>
+
+  <rect x="256" y="174" width="476" height="36" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="256" y="174" width="8" height="36" rx="2" fill="#1f6a6a"/>
+  <text x="276" y="189" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#17241e">Length of Credit History</text>
+  <text x="276" y="204" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.8" fill="#475a50">Age of oldest account, newest account, and average age</text>
+  <rect x="670" y="180" width="52" height="24" rx="3" fill="#1f6a6a"/>
+  <text x="696" y="196" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#ffffff">15%</text>
+
+  <rect x="256" y="218" width="476" height="36" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="256" y="218" width="8" height="36" rx="2" fill="#9c7624"/>
+  <text x="276" y="233" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#17241e">New Credit</text>
+  <text x="276" y="248" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.8" fill="#475a50">Recent hard inquiries and newly opened credit lines</text>
+  <rect x="670" y="224" width="52" height="24" rx="3" fill="#9c7624"/>
+  <text x="696" y="240" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#ffffff">10%</text>
+
+  <rect x="256" y="262" width="476" height="36" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="256" y="262" width="8" height="36" rx="2" fill="#584a7c"/>
+  <text x="276" y="277" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#17241e">Credit Mix</text>
+  <text x="276" y="292" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.8" fill="#475a50">Variety of revolving (cards) and installment (loans) accounts</text>
+  <rect x="670" y="268" width="52" height="24" rx="3" fill="#584a7c"/>
+  <text x="696" y="284" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#ffffff">10%</text>
+
+</svg>

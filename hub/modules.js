@@ -1,0 +1,4 @@
+/* The modules in the hub. Each entry is a module folder in the modules folder (modules/<section>/<module>/, or legacy modules/<module>/).
+   The front page groups them by section folder and lists them A to Z by name, whatever the order here. This file is rewritten by the builder (build_hub.py)
+   and by Reload modules in Module control on the front page; you never need to edit it. */
+window.HUB_MODULE_IDS = ["coding-languages/bash", "coding-languages/powershell", "coding-languages/python", "games/chess", "games/shogi", "life-skills/meditation", "life-skills/personal-finance", "music/accordion", "music/handpan", "music/music-theory", "music/ocarina", "music/resonator-guitar", "software/aseprite", "software/audacity", "software/blender", "software/freecad", "software/gimp", "software/godot", "software/inkscape", "software/kdenlive", "software/krita", "software/lmms", "software/obs"];

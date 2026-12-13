@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" role="img" aria-label="Standard Accordion Register Switch Symbols">
+  <title>Standard Accordion Register Switch Symbols</title>
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9354d"/>
+      <stop offset="55%" stop-color="#9e2034"/>
+      <stop offset="100%" stop-color="#6b1322"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d184"/>
+      <stop offset="50%" stop-color="#c88a22"/>
+      <stop offset="100%" stop-color="#87560d"/>
+    </linearGradient>
+    <linearGradient id="pearlGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e8edf2"/>
+      <stop offset="100%" stop-color="#c2ccd6"/>
+    </linearGradient>
+    <linearGradient id="bellowsGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#221d24"/>
+      <stop offset="50%" stop-color="#3a323e"/>
+      <stop offset="100%" stop-color="#1a151c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="819" height="439" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="818" height="54" rx="9" fill="#1c161e"/>
+    <rect x="1" y="44" width="818" height="11" fill="#1c161e"/>
+    <rect x="1" y="53" width="818" height="3" fill="#a8263b"/>
+    <text x="20" y="26" font-size="16" font-weight="700" fill="#fdf6ec">Standard Accordion Register Switch Symbols (3-Tier Coupler Dots)</text>
+    <text x="20" y="44" font-size="11.5" fill="#d8c8be">Top tier = High 4′ (H) • Middle tier = Concert 8′ (M, M+, M−) • Bottom tier = Low 16′ (L)</text>
+<rect x="20" y="74" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="56" cy="122" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="35.5" y1="115" x2="76.5" y2="115" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="35.5" y1="129" x2="76.5" y2="129" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="56" cy="136" r="3.4" fill="#b87918"/>
+<text x="88" y="104" font-size="12" font-weight="700" fill="#1c161e">Bassoon</text>
+<text x="88" y="120" font-size="10.2" font-weight="700" fill="#a8263b">L (16′)</text>
+<text x="88" y="138" font-size="8.9" fill="#594e56">Deep, warm, dark −1 oct</text>
+<text x="32" y="168" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="218" y="74" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="254" cy="122" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="233.5" y1="115" x2="274.5" y2="115" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="233.5" y1="129" x2="274.5" y2="129" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="254" cy="122" r="3.4" fill="#a8263b"/>
+<text x="286" y="104" font-size="12" font-weight="700" fill="#1c161e">Clarinet</text>
+<text x="286" y="120" font-size="10.2" font-weight="700" fill="#a8263b">M (8′)</text>
+<text x="286" y="138" font-size="8.9" fill="#594e56">Pure concert-pitch dry voice</text>
+<text x="230" y="168" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="416" y="74" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="452" cy="122" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="431.5" y1="115" x2="472.5" y2="115" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="431.5" y1="129" x2="472.5" y2="129" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="452" cy="108" r="3.4" fill="#2d5284"/>
+<text x="484" y="104" font-size="12" font-weight="700" fill="#1c161e">Piccolo</text>
+<text x="484" y="120" font-size="10.2" font-weight="700" fill="#a8263b">H (4′)</text>
+<text x="484" y="138" font-size="8.9" fill="#594e56">Bright, crisp +1 octave</text>
+<text x="428" y="168" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="614" y="74" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="650" cy="122" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="629.5" y1="115" x2="670.5" y2="115" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="629.5" y1="129" x2="670.5" y2="129" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="650" cy="122" r="3.4" fill="#a8263b"/>
+<circle cx="650" cy="136" r="3.4" fill="#b87918"/>
+<text x="682" y="104" font-size="12" font-weight="700" fill="#1c161e">Bandoneon</text>
+<text x="682" y="120" font-size="10.2" font-weight="700" fill="#a8263b">LM (16′+8′)</text>
+<text x="682" y="138" font-size="8.9" fill="#594e56">Rich tango &amp; folk lead</text>
+<text x="626" y="168" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="20" y="190" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="56" cy="238" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="35.5" y1="231" x2="76.5" y2="231" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="35.5" y1="245" x2="76.5" y2="245" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="49" cy="238" r="3.2" fill="#a8263b"/>
+<circle cx="63" cy="238" r="3.2" fill="#a8263b"/>
+<text x="88" y="220" font-size="12" font-weight="700" fill="#1c161e">Violin / Swing</text>
+<text x="88" y="236" font-size="10.2" font-weight="700" fill="#a8263b">MM (8′+8′)</text>
+<text x="88" y="254" font-size="8.9" fill="#594e56">2-reed tremolo shimmer</text>
+<text x="32" y="284" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="218" y="190" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="254" cy="238" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="233.5" y1="231" x2="274.5" y2="231" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="233.5" y1="245" x2="274.5" y2="245" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="254" cy="224" r="3.4" fill="#2d5284"/>
+<circle cx="254" cy="238" r="3.4" fill="#a8263b"/>
+<text x="286" y="220" font-size="12" font-weight="700" fill="#1c161e">Oboe</text>
+<text x="286" y="236" font-size="10.2" font-weight="700" fill="#a8263b">MH (8′+4′)</text>
+<text x="286" y="254" font-size="8.9" fill="#594e56">Bright singing folk/jazz</text>
+<text x="230" y="284" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="416" y="190" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="452" cy="238" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="431.5" y1="231" x2="472.5" y2="231" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="431.5" y1="245" x2="472.5" y2="245" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="452" cy="224" r="3.4" fill="#2d5284"/>
+<circle cx="452" cy="252" r="3.4" fill="#b87918"/>
+<text x="484" y="220" font-size="12" font-weight="700" fill="#1c161e">Organ</text>
+<text x="484" y="236" font-size="10.2" font-weight="700" fill="#a8263b">LH (16′+4′)</text>
+<text x="484" y="254" font-size="8.9" fill="#594e56">Hollow 2-octave pipe sound</text>
+<text x="428" y="284" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="614" y="190" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="650" cy="238" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="629.5" y1="231" x2="670.5" y2="231" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="629.5" y1="245" x2="670.5" y2="245" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="643" cy="238" r="3.2" fill="#a8263b"/>
+<circle cx="657" cy="238" r="3.2" fill="#a8263b"/>
+<circle cx="650" cy="252" r="3.4" fill="#b87918"/>
+<text x="682" y="220" font-size="12" font-weight="700" fill="#1c161e">Accordion</text>
+<text x="682" y="236" font-size="10.2" font-weight="700" fill="#a8263b">LMM</text>
+<text x="682" y="254" font-size="8.9" fill="#594e56">Classic warm 3-reed full</text>
+<text x="626" y="284" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="20" y="306" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="56" cy="354" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="35.5" y1="347" x2="76.5" y2="347" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="35.5" y1="361" x2="76.5" y2="361" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="56" cy="340" r="3.4" fill="#2d5284"/>
+<circle cx="56" cy="354" r="3.4" fill="#a8263b"/>
+<circle cx="56" cy="368" r="3.4" fill="#b87918"/>
+<text x="88" y="336" font-size="12" font-weight="700" fill="#1c161e">Harmonium</text>
+<text x="88" y="352" font-size="10.2" font-weight="700" fill="#a8263b">LMH</text>
+<text x="88" y="370" font-size="8.9" fill="#594e56">Dry classical 3-octave</text>
+<text x="32" y="400" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="218" y="306" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="254" cy="354" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="233.5" y1="347" x2="274.5" y2="347" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="233.5" y1="361" x2="274.5" y2="361" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="244" cy="354" r="3" fill="#a8263b"/>
+<circle cx="254" cy="354" r="3" fill="#a8263b"/>
+<circle cx="264" cy="354" r="3" fill="#a8263b"/>
+<text x="286" y="336" font-size="12" font-weight="700" fill="#1c161e">Musette</text>
+<text x="286" y="352" font-size="10.2" font-weight="700" fill="#a8263b">MMM (or MMH)</text>
+<text x="286" y="370" font-size="8.9" fill="#594e56">Parisian wet 3-reed shimmer</text>
+<text x="230" y="400" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="416" y="306" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="452" cy="354" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="431.5" y1="347" x2="472.5" y2="347" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="431.5" y1="361" x2="472.5" y2="361" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="452" cy="340" r="3.4" fill="#2d5284"/>
+<circle cx="445" cy="354" r="3.2" fill="#a8263b"/>
+<circle cx="459" cy="354" r="3.2" fill="#a8263b"/>
+<circle cx="452" cy="368" r="3.4" fill="#b87918"/>
+<text x="484" y="336" font-size="12" font-weight="700" fill="#1c161e">Master</text>
+<text x="484" y="352" font-size="10.2" font-weight="700" fill="#a8263b">LMMH (All)</text>
+<text x="484" y="370" font-size="8.9" fill="#594e56">Full 4-reed concert power</text>
+<text x="428" y="400" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+<rect x="614" y="306" width="186" height="104" rx="8" fill="#fffdf8" stroke="#d7cab8" stroke-width="1.2"/>
+<circle cx="650" cy="354" r="22" fill="#fbf8f3" stroke="#1c161e" stroke-width="1.8"/>
+<line x1="629.5" y1="347" x2="670.5" y2="347" stroke="#1c161e" stroke-width="1.2"/>
+<line x1="629.5" y1="361" x2="670.5" y2="361" stroke="#1c161e" stroke-width="1.2"/>
+<circle cx="650" cy="340" r="3.4" fill="#2d5284"/>
+<circle cx="650" cy="354" r="3.4" fill="#a8263b"/>
+<circle cx="650" cy="368" r="3.4" fill="#b87918"/>
+<text x="682" y="336" font-size="12" font-weight="700" fill="#1c161e">Custom Dry</text>
+<text x="682" y="352" font-size="10.2" font-weight="700" fill="#a8263b">LM+H (Dry)</text>
+<text x="682" y="370" font-size="8.9" fill="#594e56">Check dots, not switch label!</text>
+<text x="626" y="400" font-size="8.2" fill="#594e56">Top=4′ • Mid=8′ • Bot=16′</text>
+  </g>
+</svg>

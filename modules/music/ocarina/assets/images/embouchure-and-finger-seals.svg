@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="Ocarina Embouchure and Finger Pad Seals">
+  <title>Ocarina Embouchure and Finger Pad Seals</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="399" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Embouchure Contact &amp; Airtight Finger-Pad Seals</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Shallow relaxed lips prevent moisture drag; flat fleshy finger pads prevent pitch-ruining air leaks</text>
+    <rect x="20" y="68" width="350" height="316" rx="8" fill="#f2eadb" stroke="#d3c6b2" stroke-width="1.4"/>
+    <text x="195" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2229">1. Mouthpiece Embouchure</text>
+    <!-- Good box -->
+    <rect x="34" y="102" width="322" height="126" rx="6" fill="#ddf2ec" stroke="#2e856e" stroke-width="1.4"/>
+    <text x="48" y="121" font-size="10.5" font-weight="700" fill="#2e856e">✓ CORRECT: Shallow, Gentle Cushion (~6–8 mm)</text>
+    <!-- Lip + beak drawing -->
+    <path d="M72,148 Q112,138 124,158 Q114,166 94,164" fill="#f0c8a8" stroke="#873b18" stroke-width="1.5"/>
+    <path d="M72,190 Q112,198 124,178 Q114,170 94,172" fill="#f0c8a8" stroke="#873b18" stroke-width="1.5"/>
+    <rect x="114" y="159" width="76" height="18" rx="4" fill="url(#cobaltGrad)"/>
+    <line x1="88" y1="168" x2="178" y2="168" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="204" y="156" font-size="9.2" fill="#1a2229">• Rest tip lightly between lips.</text>
+    <text x="204" y="172" font-size="9.2" fill="#1a2229">• Teeth NEVER touch ceramic.</text>
+    <text x="204" y="188" font-size="9.2" fill="#1a2229">• Smooth tongue access for "Tu".</text>
+    <text x="204" y="204" font-size="9.2" font-weight="700" fill="#2e856e">Result: Pure, clean tone!</text>
+    <!-- Bad box -->
+    <rect x="34" y="240" width="322" height="128" rx="6" fill="#fae2e2" stroke="#b83b3b" stroke-width="1.4"/>
+    <text x="48" y="259" font-size="10.5" font-weight="700" fill="#b83b3b">✗ AVOID: Deep Bite or Puffing Cheeks</text>
+    <path d="M72,286 Q128,274 146,294 Q136,304 110,302" fill="#f0c8a8" stroke="#b83b3b" stroke-width="1.5"/>
+    <path d="M72,328 Q128,338 146,316 Q136,306 110,308" fill="#f0c8a8" stroke="#b83b3b" stroke-width="1.5"/>
+    <rect x="94" y="297" width="94" height="18" rx="4" fill="#7a8c99"/>
+    <text x="204" y="294" font-size="9.2" fill="#1a2229">• Taking mouthpiece too deep</text>
+    <text x="204" y="309" font-size="9.2" fill="#1a2229">  blocks tonguing &amp; adds saliva.</text>
+    <text x="204" y="325" font-size="9.2" fill="#1a2229">• Biting chips ceramic glaze.</text>
+    <text x="204" y="341" font-size="9.2" font-weight="700" fill="#b83b3b">Result: Wet, muffled tone!</text>
+
+    <!-- Right Half: Finger Pad Seals &amp; Subhole Roll -->
+    <rect x="390" y="68" width="350" height="316" rx="8" fill="#f2eadb" stroke="#d3c6b2" stroke-width="1.4"/>
+    <text x="565" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2229">2. Finger-Pad Seals &amp; Subhole Roll</text>
+    <!-- Good pad -->
+    <rect x="404" y="102" width="322" height="126" rx="6" fill="#ddf2ec" stroke="#2e856e" stroke-width="1.4"/>
+    <text x="418" y="121" font-size="10.5" font-weight="700" fill="#2e856e">✓ CORRECT: Flat Fleshy Fingerprint Pad</text>
+    <!-- Ceramic surface + hole -->
+    <rect x="424" y="188" width="144" height="22" rx="4" fill="#c98e63" stroke="#873b18"/>
+    <rect x="478" y="188" width="34" height="22" fill="#eef6fa"/>
+    <!-- Flat finger pad sealing cleanly -->
+    <path d="M424,154 L516,154 C534,154 542,166 538,178 C534,187 522,190 496,190 L424,186 Z" fill="#f0c8a8" stroke="#873b18" stroke-width="1.5"/>
+    <path d="M484,188 L508,188" stroke="#2e856e" stroke-width="4" stroke-linecap="round"/>
+    <text x="582" y="156" font-size="9.2" fill="#1a2229">• Use soft fleshy pad center.</text>
+    <text x="582" y="172" font-size="9.2" fill="#1a2229">• Light pressure — don't</text>
+    <text x="582" y="186" font-size="9.2" fill="#1a2229">  squeeze white knuckles.</text>
+    <text x="582" y="204" font-size="9.2" font-weight="700" fill="#2e856e">• Slide forward to cover subhole.</text>
+
+    <!-- Bad fingertip -->
+    <rect x="404" y="240" width="322" height="128" rx="6" fill="#fae2e2" stroke="#b83b3b" stroke-width="1.4"/>
+    <text x="418" y="259" font-size="10.5" font-weight="700" fill="#b83b3b">✗ AVOID: Steep Bony Fingertip (Air Leak!)</text>
+    <rect x="424" y="328" width="144" height="22" rx="4" fill="#c98e63" stroke="#873b18"/>
+    <rect x="478" y="328" width="34" height="22" fill="#eef6fa"/>
+    <!-- Steep vertical finger leaving tiny gap -->
+    <path d="M466,274 L498,274 L506,326 C504,332 490,332 486,324 L472,290 Z" fill="#f0c8a8" stroke="#b83b3b" stroke-width="1.5"/>
+    <!-- Air leak puff arrows -->
+    <path d="M480,326 Q470,316 462,308" fill="none" stroke="#b83b3b" stroke-width="2" marker-end="url(#arrTerra)"/>
+    <text x="454" y="305" font-size="8.5" font-weight="700" fill="#b83b3b">LEAK!</text>
+    <text x="582" y="294" font-size="9.2" fill="#1a2229">• Even a 0.5 mm gap raises</text>
+    <text x="582" y="309" font-size="9.2" fill="#1a2229">  pitch sharp &amp; makes tone hiss.</text>
+    <text x="582" y="325" font-size="9.2" fill="#1a2229">• Long fingernails tilt pads off.</text>
+    <text x="582" y="343" font-size="9.2" font-weight="700" fill="#b83b3b">Test: Look for full round ring!</text>
+    
+  </g>
+</svg>

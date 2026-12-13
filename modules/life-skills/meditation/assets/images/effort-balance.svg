@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 354" width="780" height="354" role="img" aria-label="The Lute-String Principle: Balancing Drowsiness and Striving into Tuned Presence">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="352" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">The Lute-String Principle: Balancing Effort and Relaxation</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">From the classical Sona Sutta metaphor: neither too slack nor too tight</text>
+
+  <!-- Arc curve -->
+  <path d="M 85 270 Q 390 78 695 270" fill="none" stroke="#4a735c" stroke-width="4" stroke-linecap="round"/>
+  <!-- Sweet spot zone -->
+  <ellipse cx="390" cy="174" rx="115" ry="38" fill="#e5efe9" stroke="#4a735c" stroke-width="2"/>
+  <text x="390" y="170" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#244030">Balanced Alertness</text>
+  <text x="390" y="189" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#324a3c">Clear, steady, relaxed curiosity</text>
+
+  <!-- Left: Too loose -->
+  <rect x="34" y="218" width="215" height="96" rx="10" fill="#ece9f4" stroke="#6b5a8a" stroke-width="1.8"/>
+  <text x="141" y="242" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#463861">Too Loose (Under-Effort)</text>
+  <text x="141" y="262" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#2f283d">Drowsiness, fog, sinking,</text>
+  <text x="141" y="279" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#2f283d">long daydreaming episodes</text>
+  <text x="141" y="301" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#6b5a8a">Fix: Straighten spine, open eyes</text>
+
+  <!-- Right: Too tight -->
+  <rect x="531" y="218" width="215" height="96" rx="10" fill="#f5eae7" stroke="#9a5d52" stroke-width="1.8"/>
+  <text x="638" y="242" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#6b3b33">Too Tight (Over-Effort)</text>
+  <text x="638" y="262" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3d2724">Tension, clenched jaw,</text>
+  <text x="638" y="279" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3d2724">striving, self-criticism</text>
+  <text x="638" y="301" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#9a5d52">Fix: Soften exhale, widen focus</text>
+
+  <!-- Spectrum axis -->
+  <line x1="85" y1="328" x2="695" y2="328" stroke="#7d8a83" stroke-width="1.5"/>
+  <text x="85" y="342" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#53635a">Slack Attention</text>
+  <text x="390" y="342" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#2f5740">Tuned Presence</text>
+  <text x="695" y="342" text-anchor="end" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" fill="#53635a">Strained Control</text>
+
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img">
+  <title>Personal Finance Treasury Medallion Emblem</title>
+  <defs>
+    <radialGradient id="emBg" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#278265"/>
+      <stop offset="65%" stop-color="#174d3b"/>
+      <stop offset="100%" stop-color="#0d2c22"/>
+    </radialGradient>
+    <linearGradient id="brassG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2d687"/>
+      <stop offset="50%" stop-color="#c9a043"/>
+      <stop offset="100%" stop-color="#8a651a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="61" fill="url(#emBg)" stroke="url(#brassG)" stroke-width="4"/>
+  <circle cx="64" cy="64" r="53" fill="none" stroke="#e4c574" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 2.5"/>
+  <rect x="33" y="72" width="12" height="22" rx="2" fill="#9ed8c2" opacity="0.9"/>
+  <rect x="50" y="58" width="12" height="36" rx="2" fill="#d8eedf" opacity="0.95"/>
+  <rect x="67" y="45" width="12" height="49" rx="2" fill="url(#brassG)"/>
+  <rect x="84" y="34" width="12" height="60" rx="2" fill="#f3dc98"/>
+  <path d="M 29 76 Q 55 72 91 31" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="94,27 83,31 90,39" fill="#ffffff"/>
+  <line x1="28" y1="96" x2="100" y2="96" stroke="url(#brassG)" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="36" y1="101" x2="92" y2="101" stroke="#e4c574" stroke-opacity="0.7" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

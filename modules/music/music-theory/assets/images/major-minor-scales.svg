@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-label="Major and Three Minor Scales Compared">
+  <rect width="760" height="310" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="298" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="290" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">Major vs. Natural, Harmonic &amp; Melodic Minor (Parallel on C)</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Comparing scale degrees ^1–^8 and altered notes across all four foundational diatonic scales</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="26" y="96" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#246b6e">C Major</text>
+  <text x="26" y="111" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">W–W–H–W–W–W–H</text>
+  <rect x="208" y="81" width="48" height="32" rx="4" fill="#ffffff" stroke="#246b6e" stroke-width="1.1"/>
+  <text x="232" y="101" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">C</text>
+  <text x="232" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10" fill="#4c5163">^1</text>
+  <rect x="276" y="81" width="48" height="32" rx="4" fill="#ffffff" stroke="#246b6e" stroke-width="1.1"/>
+  <text x="300" y="101" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">D</text>
+  <text x="300" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10" fill="#4c5163">^2</text>
+  <rect x="344" y="81" width="48" height="32" rx="4" fill="#ffffff" stroke="#246b6e" stroke-width="1.1"/>
+  <text x="368" y="101" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">E</text>
+  <text x="368" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10" fill="#4c5163">^3</text>
+  <rect x="412" y="81" width="48" height="32" rx="4" fill="#ffffff" stroke="#246b6e" stroke-width="1.1"/>
+  <text x="436" y="101" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">F</text>
+  <text x="436" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10" fill="#4c5163">^4</text>
+  <rect x="480" y="81" width="48" height="32" rx="4" fill="#ffffff" stroke="#246b6e" stroke-width="1.1"/>
+  <text x="504" y="101" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">G</text>
+  <text x="504" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10" fill="#4c5163">^5</text>
+  <rect x="548" y="81" width="48" height="32" rx="4" fill="#ffffff" stroke="#246b6e" stroke-width="1.1"/>
+  <text x="572" y="101" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">A</text>
+  <text x="572" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10" fill="#4c5163">^6</text>
+  <rect x="616" y="81" width="48" height="32" rx="4" fill="#ffffff" stroke="#246b6e" stroke-width="1.1"/>
+  <text x="640" y="101" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">B</text>
+  <text x="640" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10" fill="#4c5163">^7</text>
+  <rect x="684" y="81" width="48" height="32" rx="4" fill="#ffffff" stroke="#246b6e" stroke-width="1.1"/>
+  <text x="708" y="101" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">C</text>
+  <text x="708" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10" fill="#4c5163">^8</text>
+  <text x="26" y="152" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#2e548a">C Natural Minor</text>
+  <text x="26" y="167" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">W–H–W–W–H–W–W</text>
+  <rect x="208" y="137" width="48" height="32" rx="4" fill="#ffffff" stroke="#2e548a" stroke-width="1.1"/>
+  <text x="232" y="157" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">C</text>
+  <rect x="276" y="137" width="48" height="32" rx="4" fill="#ffffff" stroke="#2e548a" stroke-width="1.1"/>
+  <text x="300" y="157" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">D</text>
+  <rect x="344" y="137" width="48" height="32" rx="4" fill="#dce6f5" stroke="#2e548a" stroke-width="1.8"/>
+  <text x="368" y="157" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#2e548a">E♭</text>
+  <rect x="412" y="137" width="48" height="32" rx="4" fill="#ffffff" stroke="#2e548a" stroke-width="1.1"/>
+  <text x="436" y="157" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">F</text>
+  <rect x="480" y="137" width="48" height="32" rx="4" fill="#ffffff" stroke="#2e548a" stroke-width="1.1"/>
+  <text x="504" y="157" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">G</text>
+  <rect x="548" y="137" width="48" height="32" rx="4" fill="#dce6f5" stroke="#2e548a" stroke-width="1.8"/>
+  <text x="572" y="157" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#2e548a">A♭</text>
+  <rect x="616" y="137" width="48" height="32" rx="4" fill="#dce6f5" stroke="#2e548a" stroke-width="1.8"/>
+  <text x="640" y="157" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#2e548a">B♭</text>
+  <rect x="684" y="137" width="48" height="32" rx="4" fill="#ffffff" stroke="#2e548a" stroke-width="1.1"/>
+  <text x="708" y="157" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">C</text>
+  <text x="26" y="208" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#6e3d73">C Harmonic Minor</text>
+  <text x="26" y="223" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">Raised ^7 (leading tone)</text>
+  <rect x="208" y="193" width="48" height="32" rx="4" fill="#ffffff" stroke="#6e3d73" stroke-width="1.1"/>
+  <text x="232" y="213" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">C</text>
+  <rect x="276" y="193" width="48" height="32" rx="4" fill="#ffffff" stroke="#6e3d73" stroke-width="1.1"/>
+  <text x="300" y="213" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">D</text>
+  <rect x="344" y="193" width="48" height="32" rx="4" fill="#ebdcee" stroke="#6e3d73" stroke-width="1.8"/>
+  <text x="368" y="213" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#6e3d73">E♭</text>
+  <rect x="412" y="193" width="48" height="32" rx="4" fill="#ffffff" stroke="#6e3d73" stroke-width="1.1"/>
+  <text x="436" y="213" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">F</text>
+  <rect x="480" y="193" width="48" height="32" rx="4" fill="#ffffff" stroke="#6e3d73" stroke-width="1.1"/>
+  <text x="504" y="213" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">G</text>
+  <rect x="548" y="193" width="48" height="32" rx="4" fill="#ebdcee" stroke="#6e3d73" stroke-width="1.8"/>
+  <text x="572" y="213" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#6e3d73">A♭</text>
+  <rect x="616" y="193" width="48" height="32" rx="4" fill="#6e3d73" stroke="#6e3d73" stroke-width="1.8"/>
+  <text x="640" y="213" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#ffffff">B♮</text>
+  <rect x="684" y="193" width="48" height="32" rx="4" fill="#ffffff" stroke="#6e3d73" stroke-width="1.1"/>
+  <text x="708" y="213" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">C</text>
+  <text x="26" y="264" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#9e3640">C Melodic Minor (asc.)</text>
+  <text x="26" y="279" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#4c5163">Raised ^6 &amp; ^7 ascending</text>
+  <rect x="208" y="249" width="48" height="32" rx="4" fill="#ffffff" stroke="#9e3640" stroke-width="1.1"/>
+  <text x="232" y="269" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">C</text>
+  <rect x="276" y="249" width="48" height="32" rx="4" fill="#ffffff" stroke="#9e3640" stroke-width="1.1"/>
+  <text x="300" y="269" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">D</text>
+  <rect x="344" y="249" width="48" height="32" rx="4" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.8"/>
+  <text x="368" y="269" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#9e3640">E♭</text>
+  <rect x="412" y="249" width="48" height="32" rx="4" fill="#ffffff" stroke="#9e3640" stroke-width="1.1"/>
+  <text x="436" y="269" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">F</text>
+  <rect x="480" y="249" width="48" height="32" rx="4" fill="#ffffff" stroke="#9e3640" stroke-width="1.1"/>
+  <text x="504" y="269" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">G</text>
+  <rect x="548" y="249" width="48" height="32" rx="4" fill="#9e3640" stroke="#9e3640" stroke-width="1.8"/>
+  <text x="572" y="269" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#ffffff">A♮</text>
+  <rect x="616" y="249" width="48" height="32" rx="4" fill="#9e3640" stroke="#9e3640" stroke-width="1.8"/>
+  <text x="640" y="269" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#ffffff">B♮</text>
+  <rect x="684" y="249" width="48" height="32" rx="4" fill="#ffffff" stroke="#9e3640" stroke-width="1.1"/>
+  <text x="708" y="269" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="13.5" font-weight="700" fill="#1a1d28">C</text>
+
+</svg>

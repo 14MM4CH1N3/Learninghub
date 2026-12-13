@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" width="780" height="360" role="img" aria-label="Diatonic Major Scale and Button 7 Reversal">
+  <title>Diatonic Major Scale and Button 7 Reversal</title>
+  <rect x="0.5" y="0.5" width="779" height="359" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="778" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="778" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="778" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Exercises 5.1–5.3 Visual: The Diatonic Major Scale &amp; Button-7 Reversal</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Works identically on ANY diatonic row: Buttons #4, #5, #6 go Push→Pull, then Button #7 flips Pull→Push!</text>
+<rect x="22" y="82" width="85" height="162" rx="7" fill="#e1f3ea" stroke="#23704d" stroke-width="1.4"/>
+<circle cx="64.5" cy="104" r="13" fill="#23704d"/>
+<text x="64.5" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">1</text>
+<text x="64.5" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e">Btn #4</text>
+<rect x="30" y="144" width="69" height="22" rx="4" fill="#23704d"/>
+<text x="64.5" y="159" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">PUSH →</text>
+<text x="64.5" y="186" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1c161e">D4 (or G3)</text>
+<text x="64.5" y="208" text-anchor="middle" font-size="8.6" fill="#594e56">Finger:</text>
+<text x="64.5" y="224" text-anchor="middle" font-size="9" font-weight="700" fill="#23704d">Index (2)</text>
+<rect x="115" y="82" width="85" height="162" rx="7" fill="#fbf0d9" stroke="#b87918" stroke-width="1.4"/>
+<circle cx="157.5" cy="104" r="13" fill="#b87918"/>
+<text x="157.5" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">2</text>
+<text x="157.5" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e">Btn #4</text>
+<rect x="123" y="144" width="69" height="22" rx="4" fill="#b87918"/>
+<text x="157.5" y="159" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">PULL ←</text>
+<text x="157.5" y="186" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1c161e">E4 (or A3)</text>
+<text x="157.5" y="208" text-anchor="middle" font-size="8.6" fill="#594e56">Finger:</text>
+<text x="157.5" y="224" text-anchor="middle" font-size="9" font-weight="700" fill="#b87918">Index (2)</text>
+<rect x="208" y="82" width="85" height="162" rx="7" fill="#e1f3ea" stroke="#23704d" stroke-width="1.4"/>
+<circle cx="250.5" cy="104" r="13" fill="#23704d"/>
+<text x="250.5" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">3</text>
+<text x="250.5" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e">Btn #5</text>
+<rect x="216" y="144" width="69" height="22" rx="4" fill="#23704d"/>
+<text x="250.5" y="159" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">PUSH →</text>
+<text x="250.5" y="186" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1c161e">F#4 (or B3)</text>
+<text x="250.5" y="208" text-anchor="middle" font-size="8.6" fill="#594e56">Finger:</text>
+<text x="250.5" y="224" text-anchor="middle" font-size="9" font-weight="700" fill="#23704d">Middle (3)</text>
+<rect x="301" y="82" width="85" height="162" rx="7" fill="#fbf0d9" stroke="#b87918" stroke-width="1.4"/>
+<circle cx="343.5" cy="104" r="13" fill="#b87918"/>
+<text x="343.5" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">4</text>
+<text x="343.5" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e">Btn #5</text>
+<rect x="309" y="144" width="69" height="22" rx="4" fill="#b87918"/>
+<text x="343.5" y="159" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">PULL ←</text>
+<text x="343.5" y="186" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1c161e">G4 (or C4)</text>
+<text x="343.5" y="208" text-anchor="middle" font-size="8.6" fill="#594e56">Finger:</text>
+<text x="343.5" y="224" text-anchor="middle" font-size="9" font-weight="700" fill="#b87918">Middle (3)</text>
+<rect x="394" y="82" width="85" height="162" rx="7" fill="#e1f3ea" stroke="#23704d" stroke-width="1.4"/>
+<circle cx="436.5" cy="104" r="13" fill="#23704d"/>
+<text x="436.5" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">5</text>
+<text x="436.5" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e">Btn #6</text>
+<rect x="402" y="144" width="69" height="22" rx="4" fill="#23704d"/>
+<text x="436.5" y="159" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">PUSH →</text>
+<text x="436.5" y="186" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1c161e">A4 (or D4)</text>
+<text x="436.5" y="208" text-anchor="middle" font-size="8.6" fill="#594e56">Finger:</text>
+<text x="436.5" y="224" text-anchor="middle" font-size="9" font-weight="700" fill="#23704d">Ring (4)</text>
+<rect x="487" y="82" width="85" height="162" rx="7" fill="#fbf0d9" stroke="#b87918" stroke-width="1.4"/>
+<circle cx="529.5" cy="104" r="13" fill="#b87918"/>
+<text x="529.5" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">6</text>
+<text x="529.5" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e">Btn #6</text>
+<rect x="495" y="144" width="69" height="22" rx="4" fill="#b87918"/>
+<text x="529.5" y="159" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">PULL ←</text>
+<text x="529.5" y="186" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1c161e">B4 (or E4)</text>
+<text x="529.5" y="208" text-anchor="middle" font-size="8.6" fill="#594e56">Finger:</text>
+<text x="529.5" y="224" text-anchor="middle" font-size="9" font-weight="700" fill="#b87918">Ring (4)</text>
+<rect x="580" y="82" width="85" height="162" rx="7" fill="#fae8eb" stroke="#a8263b" stroke-width="2.2"/>
+<circle cx="622.5" cy="104" r="13" fill="#a8263b"/>
+<text x="622.5" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">7*</text>
+<text x="622.5" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e">Btn #7</text>
+<rect x="588" y="144" width="69" height="22" rx="4" fill="#a8263b"/>
+<text x="622.5" y="159" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">PULL ← !</text>
+<text x="622.5" y="186" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1c161e">C#5 (or F#4)</text>
+<text x="622.5" y="208" text-anchor="middle" font-size="8.6" fill="#594e56">Finger:</text>
+<text x="622.5" y="224" text-anchor="middle" font-size="9" font-weight="700" fill="#a8263b">Pinky (5)</text>
+<rect x="673" y="82" width="85" height="162" rx="7" fill="#fae8eb" stroke="#a8263b" stroke-width="2.2"/>
+<circle cx="715.5" cy="104" r="13" fill="#a8263b"/>
+<text x="715.5" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">8*</text>
+<text x="715.5" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c161e">Btn #7</text>
+<rect x="681" y="144" width="69" height="22" rx="4" fill="#a8263b"/>
+<text x="715.5" y="159" text-anchor="middle" font-size="9.2" font-weight="700" fill="#ffffff">PUSH → !</text>
+<text x="715.5" y="186" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1c161e">D5 (or G4)</text>
+<text x="715.5" y="208" text-anchor="middle" font-size="8.6" fill="#594e56">Finger:</text>
+<text x="715.5" y="224" text-anchor="middle" font-size="9" font-weight="700" fill="#a8263b">Pinky (5)</text>
+<rect x="22" y="260" width="736" height="82" rx="8" fill="#fae8eb" stroke="#a8263b" stroke-width="1.4"/>
+<text x="38" y="282" font-size="11" font-weight="700" fill="#a8263b">Why Button #7 Reverses (The Secret to Fast Diatonic Playing):</text>
+<text x="38" y="301" font-size="9.5" fill="#1c161e">• Stay on PULL from Degree 6 (Btn #6 Pull) straight into Degree 7 (Btn #7 Pull) — DO NOT reverse between 6 and 7!</text>
+<text x="38" y="319" font-size="9.5" fill="#1c161e">• Then reverse cleanly to PUSH on Button #7 to resolve home onto Octave 8 (Tonic)! Keep one finger assigned per button (#4=2, #5=3, #6=4, #7=5).</text>
+  </g>
+</svg>

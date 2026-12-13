@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" width="250" height="250" role="img" aria-label="Python turtle 36-point red and yellow star">
+  <rect width="250" height="250" fill="#fff"/>
+  <path d="M 31.00 132.75 L 231.00 132.75 L 34.04 98.02 L 221.98 166.42 L 48.77 66.42 L 201.98 194.98 L 73.42 41.77 L 173.42 214.98 L 105.02 27.04 L 139.75 224.00 L 139.75 24.00 L 105.02 220.96 L 173.42 33.02 L 73.42 206.23 L 201.98 53.02 L 48.77 181.58 L 221.98 81.58 L 34.04 149.98 L 231.00 115.25 L 31.00 115.25 L 227.96 149.98 L 40.02 81.58 L 213.23 181.58 L 60.02 53.02 L 188.58 206.23 L 88.58 33.02 L 156.98 220.96 L 122.25 24.00 L 122.25 224.00 L 156.98 27.04 L 88.58 214.98 L 188.58 41.77 L 60.02 194.98 L 213.23 66.42 L 40.02 166.42 L 227.96 98.02 Z" fill="#ffff00" fill-rule="evenodd" stroke="#ff0000" stroke-width="1.2" stroke-linejoin="miter"/>
+  <polygon points="31.00,132.75 22.00,127.75 24.50,132.75 22.00,137.75" fill="#ffff00" stroke="#ff0000" stroke-width="1.2" stroke-linejoin="miter"/>
+</svg>

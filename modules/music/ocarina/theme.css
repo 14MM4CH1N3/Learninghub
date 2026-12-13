@@ -1,0 +1,454 @@
+/* The look of ocarina, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="ocarina"> is set. */
+/* ------------------------------------------------------------------------------------------
+   Ocarina Module Theme — "Glazed Ceramic & Woodland Wind"
+   A bespoke visual world inspired by hand-fired Budrio terracotta, cobalt kiln-glazed ceramic
+   ocarinas, carved finger-hole medallions, and flowing acoustic breath streams.
+   - Completely original visual architecture (never copied from base template or other modules):
+     * Canvas backdrop with subtle flowing wind-stream curves and ceramic finger-hole medallions.
+     * Hero banner with subtle glazed ocarina silhouette, flowing wind curves, and kiln-fired trim.
+     * Sidebar accented with subtle vertical inlaid ceramic tone-hole beads along its right edge.
+     * Progress bars styled as an inlaid ceramic vessel channel with carved tone-hole markers
+       and a luminous cobalt-to-celadon glaze fill.
+     * Oval/round ceramic tone-hole exercise grid cells with kiln-glaze inner depth.
+     * Clean humanist sans body paired with refined literary serif major headings.
+     * Complete Dark mode, Light mode (warm sunlit kaolin-clay sidebar), Print, and data-anim="off".
+   ------------------------------------------------------------------------------------------ */
+
+html[data-skin="ocarina"] {
+  color-scheme: dark;
+  --display: "Segoe UI", "Inter", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --heading: Georgia, "Palatino Linotype", "Book Antiqua", "Plex Serif", serif;
+  --serif: "Segoe UI", "Inter", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --mono: "Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+
+  /* Dark Mode: Midnight Kiln Glaze (Deep Cobalt Slate, Warm Ivory Clay & Terracotta Fire) */
+  --check-a: #0e161d;
+  --check-b: #0e161d;
+  --sheet: #15212b;
+  --band: #1c2c38;
+  --ink: #f3efe6;
+  --ink-2: #c5d4df;
+  --ink-3: #8fa6b8;
+  --line: #2d4252;
+  --line-2: #48677e;
+  --link: #64c8e8;
+  --focus: #eba066;
+  --key-bg: #223544;
+  --key-edge: #5d8099;
+  --mark: #6b4314;
+  --frame: #3a7a99;
+
+  /* Left Navigation Sidebar — Dark Kiln Slate */
+  --rail: #0b1218;
+  --rail-2: #162430;
+  --rail-ink: #f3efe6;
+  --rail-ink-2: #b4c8d8;
+  --rail-line: #2c4354;
+
+  --mat-a: #1a2834;
+  --mat-b: #223442;
+  --icon-bg: transparent;
+  --ok: #6cd4a0;
+  --hue: #1e6b8c;
+
+  --oca-cobalt: #4fb8dc;
+  --oca-terra: #e8925a;
+  --oca-celadon: #6cd4a0;
+  --oca-clay: #d8c3a5;
+  --oca-shadow: 0 18px 42px rgba(4, 10, 16, 0.56);
+  --oca-shadow-sm: 0 4px 14px rgba(4, 10, 16, 0.34);
+  --oca-hole-idle: #1e3140;
+  --tick: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M3.2 8.4l3.1 3.2L13 4.8' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+}
+
+html[data-skin="ocarina"][data-theme="light"] {
+  color-scheme: light;
+  /* Light Mode: Budrio Terracotta & Warm Kaolin Porcelain Paper */
+  --check-a: #f2ebe0;
+  --check-b: #f2ebe0;
+  --sheet: #fffdf8;
+  --band: #f5eee2;
+  --ink: #1b2228;
+  --ink-2: #465561;
+  --ink-3: #6c7c88;
+  --line: #d9ccb8;
+  --line-2: #b8a386;
+  --link: #125f80;
+  --focus: #c45d2c;
+  --key-bg: #efe5d5;
+  --key-edge: #9f8a6e;
+  --mark: #ffe27a;
+  --frame: #276e8c;
+
+  /* Light Navigation Sidebar — Sunlit Clay Parchment (follows Dark mode switch cleanly) */
+  --rail: #eae0cf;
+  --rail-2: #ded0b8;
+  --rail-ink: #1b2228;
+  --rail-ink-2: #4b5a66;
+  --rail-line: #bda98c;
+
+  --mat-a: #f9f3e8;
+  --mat-b: #eee3d1;
+  --icon-bg: transparent;
+  --ok: #1d7a53;
+  --hue: #1e6b8c;
+
+  --oca-cobalt: #1a6c8f;
+  --oca-terra: #c45d2c;
+  --oca-celadon: #227d5b;
+  --oca-clay: #8a6c4c;
+  --oca-shadow: 0 14px 34px rgba(32, 46, 58, 0.12);
+  --oca-shadow-sm: 0 3px 10px rgba(32, 46, 58, 0.08);
+  --oca-hole-idle: #e6dac6;
+}
+
+@media print {
+  html[data-skin="ocarina"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f4f2ee;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #888888;
+    --link: #000000;
+    --frame: #333333;
+    --rail: #ffffff;
+    --rail-2: #eeeeee;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #999999;
+    --oca-shadow: none;
+    --oca-shadow-sm: none;
+  }
+  :where(html[data-skin="ocarina"]) .canvas {
+    background: #ffffff;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------
+   Gentle Breath-Ripple Keyframe (stops automatically under html[data-anim="off"])
+   ------------------------------------------------------------------------------------------ */
+@keyframes oca-breath-glow {
+  0%, 100% {
+    box-shadow: 0 4px 16px rgba(30, 107, 140, 0.34), 0 0 0 0 rgba(100, 200, 232, 0.28);
+  }
+  50% {
+    box-shadow: 0 6px 22px rgba(196, 93, 44, 0.36), 0 0 0 8px rgba(100, 200, 232, 0);
+  }
+}
+
+/* ------------------------------------------------------------------------------------------
+   Canvas Backdrop: Flowing Wind Streams & Glazed Ceramic Finger-Hole Medallions
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="ocarina"]) .canvas {
+  background-color: var(--check-a);
+  background-image:
+    radial-gradient(ellipse at 22% 10%, rgba(30, 107, 140, 0.18) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 84%, rgba(196, 93, 44, 0.12) 0%, transparent 50%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='190' viewBox='0 0 240 190'><g fill='none'><path d='M0 44 C60 22 120 66 180 44 C205 35 224 38 240 44' stroke='%2364c8e8' stroke-opacity='0.11' stroke-width='1.2'/><path d='M0 54 C60 32 120 76 180 54 C205 45 224 48 240 54' stroke='%23e8925a' stroke-opacity='0.09' stroke-width='1'/><path d='M0 142 C70 162 135 122 200 142 C218 148 230 146 240 142' stroke='%236cd4a0' stroke-opacity='0.09' stroke-width='1.1'/><g stroke='%2364c8e8' stroke-opacity='0.12' stroke-width='1'><circle cx='64' cy='102' r='7'/><circle cx='82' cy='96' r='8.5'/><circle cx='101' cy='97' r='8.5'/><circle cx='119' cy='103' r='7'/><circle cx='91' cy='111' r='3.5' stroke='%23e8925a' stroke-opacity='0.16'/></g><ellipse cx='192' cy='96' rx='18' ry='10' transform='rotate(-15 192 96)' stroke='%23e8925a' stroke-opacity='0.10' stroke-width='1.1'/></g></svg>");
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-size: 100% 100%, 100% 100%, 240px 190px;
+}
+
+html[data-skin="ocarina"][data-theme="light"] .canvas {
+  background-image:
+    radial-gradient(ellipse at 22% 10%, rgba(30, 107, 140, 0.13) 0%, transparent 56%),
+    radial-gradient(ellipse at 85% 84%, rgba(196, 93, 44, 0.13) 0%, transparent 52%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='190' viewBox='0 0 240 190'><g fill='none'><path d='M0 44 C60 22 120 66 180 44 C205 35 224 38 240 44' stroke='%231e6b8c' stroke-opacity='0.13' stroke-width='1.2'/><path d='M0 54 C60 32 120 76 180 54 C205 45 224 48 240 54' stroke='%23c45d2c' stroke-opacity='0.11' stroke-width='1'/><path d='M0 142 C70 162 135 122 200 142 C218 148 230 146 240 142' stroke='%232e856e' stroke-opacity='0.11' stroke-width='1.1'/><g stroke='%231e6b8c' stroke-opacity='0.14' stroke-width='1.1'><circle cx='64' cy='102' r='7'/><circle cx='82' cy='96' r='8.5'/><circle cx='101' cy='97' r='8.5'/><circle cx='119' cy='103' r='7'/><circle cx='91' cy='111' r='3.5' stroke='%23c45d2c' stroke-opacity='0.18'/></g><ellipse cx='192' cy='96' rx='18' ry='10' transform='rotate(-15 192 96)' stroke='%23c45d2c' stroke-opacity='0.12' stroke-width='1.1'/></g></svg>");
+}
+
+/* ------------------------------------------------------------------------------------------
+   Sidebar: Subtle Inlaid Ceramic Tone-Hole Dots Along the Right Edge
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="ocarina"]) .rail {
+  border-right: 2px solid var(--rail-line);
+  background-image:
+    radial-gradient(circle at calc(100% - 10px) 16px, color-mix(in srgb, var(--oca-cobalt) 22%, transparent) 3px, transparent 3.6px),
+    linear-gradient(180deg, rgba(79, 184, 220, 0.06) 0%, transparent 38%, rgba(232, 146, 90, 0.05) 100%);
+  background-size: 100% 34px, 100% 100%;
+  background-repeat: repeat-y, no-repeat;
+}
+
+:where(html[data-skin="ocarina"]) .rail-foot {
+  border-top: 2px solid var(--rail-line);
+}
+
+:where(html[data-skin="ocarina"]) .rail-tabs {
+  border: 2px solid var(--rail-line);
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+:where(html[data-skin="ocarina"]) .rail-tabs button + button {
+  border-left: 1.5px solid var(--rail-line);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Hero Card & Porcelain Sheets: Sculpted Glazed Ceramic Silhouette
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="ocarina"]) .hero, :where(html[data-skin="ocarina"]) .sheet {
+  border: 2px solid var(--frame);
+  border-radius: 18px;
+  box-shadow:
+    inset 0 0 0 3px var(--sheet),
+    inset 0 0 0 4.5px color-mix(in srgb, var(--oca-terra) 24%, transparent),
+    var(--oca-shadow);
+}
+
+:where(html[data-skin="ocarina"]) .hero {
+  background-color: var(--sheet);
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='680' height='260' viewBox='0 0 680 260'><g fill='none'><path d='M355 68 C425 36 495 96 565 64 C605 46 648 52 680 66' stroke='%2364c8e8' stroke-opacity='0.18' stroke-width='1.8'/><path d='M375 84 C445 52 515 112 585 80 C620 64 652 68 680 80' stroke='%23e8925a' stroke-opacity='0.15' stroke-width='1.4'/><g transform='translate(562,150) rotate(-12)'><path d='M-92,2 C-92,-34 -60,-52 -16,-48 C34,-44 82,-20 104,2 C107,6 104,13 90,20 C64,34 22,38 -18,35 C-32,34 -40,38 -48,52 L-58,70 C-60,74 -67,75 -74,70 L-82,65 C-86,62 -86,58 -84,54 L-73,36 C-70,30 -73,26 -79,22 C-88,16 -92,10 -92,2 Z' stroke='%2364c8e8' stroke-opacity='0.22' stroke-width='2.2' stroke-linejoin='round'/><g stroke='%23e8925a' stroke-opacity='0.28' stroke-width='1.5'><circle cx='-72' cy='4' r='5'/><circle cx='-54' cy='-9' r='6.5'/><circle cx='-33' cy='-12' r='7'/><circle cx='-12' cy='-7' r='6.5'/><circle cx='-25' cy='6' r='3.4'/><circle cx='18' cy='-6' r='6.5'/><circle cx='38' cy='-7' r='7'/><circle cx='57' cy='-1' r='6'/><circle cx='74' cy='8' r='4.8'/><circle cx='30' cy='7' r='3.1'/></g></g></g></svg>"),
+    radial-gradient(circle at 86% 52%, color-mix(in srgb, var(--oca-cobalt) 14%, transparent) 0%, transparent 48%),
+    radial-gradient(circle at 12% 85%, color-mix(in srgb, var(--oca-terra) 12%, transparent) 0%, transparent 46%);
+  background-repeat: no-repeat;
+  background-position: right center, center, center;
+  background-size: auto 100%, 100% 100%, 100% 100%;
+}
+
+html[data-skin="ocarina"][data-theme="light"] .hero {
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='680' height='260' viewBox='0 0 680 260'><g fill='none'><path d='M355 68 C425 36 495 96 565 64 C605 46 648 52 680 66' stroke='%231e6b8c' stroke-opacity='0.18' stroke-width='1.8'/><path d='M375 84 C445 52 515 112 585 80 C620 64 652 68 680 80' stroke='%23c45d2c' stroke-opacity='0.15' stroke-width='1.4'/><g transform='translate(562,150) rotate(-12)'><path d='M-92,2 C-92,-34 -60,-52 -16,-48 C34,-44 82,-20 104,2 C107,6 104,13 90,20 C64,34 22,38 -18,35 C-32,34 -40,38 -48,52 L-58,70 C-60,74 -67,75 -74,70 L-82,65 C-86,62 -86,58 -84,54 L-73,36 C-70,30 -73,26 -79,22 C-88,16 -92,10 -92,2 Z' stroke='%231e6b8c' stroke-opacity='0.22' stroke-width='2.2' stroke-linejoin='round'/><g stroke='%23c45d2c' stroke-opacity='0.28' stroke-width='1.5'><circle cx='-72' cy='4' r='5'/><circle cx='-54' cy='-9' r='6.5'/><circle cx='-33' cy='-12' r='7'/><circle cx='-12' cy='-7' r='6.5'/><circle cx='-25' cy='6' r='3.4'/><circle cx='18' cy='-6' r='6.5'/><circle cx='38' cy='-7' r='7'/><circle cx='57' cy='-1' r='6'/><circle cx='74' cy='8' r='4.8'/><circle cx='30' cy='7' r='3.1'/></g></g></g></svg>"),
+    radial-gradient(circle at 86% 52%, color-mix(in srgb, var(--oca-cobalt) 13%, transparent) 0%, transparent 48%),
+    radial-gradient(circle at 12% 85%, color-mix(in srgb, var(--oca-terra) 14%, transparent) 0%, transparent 48%);
+}
+
+:where(html[data-skin="ocarina"]) .sheet-head {
+  border-top: 6px solid var(--hue);
+  border-bottom: 1.5px solid var(--line);
+  border-radius: 16px 16px 0 0;
+  background-color: var(--sheet);
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='360' height='120' viewBox='0 0 360 120'><g fill='none'><path d='M24 54 C96 28 168 80 240 52 C285 34 324 44 360 54' stroke='%2364c8e8' stroke-opacity='0.20' stroke-width='1.4'/><path d='M24 68 C96 42 168 94 240 66 C285 48 324 58 360 68' stroke='%23e8925a' stroke-opacity='0.18' stroke-width='1.2'/><circle cx='286' cy='58' r='7' stroke='%2364c8e8' stroke-opacity='0.24' stroke-width='1.4'/><circle cx='307' cy='52' r='8' stroke='%23e8925a' stroke-opacity='0.26' stroke-width='1.4'/><circle cx='328' cy='56' r='7' stroke='%236cd4a0' stroke-opacity='0.24' stroke-width='1.4'/></g></svg>"),
+    linear-gradient(135deg, color-mix(in srgb, var(--hue) 14%, var(--sheet)) 0%, var(--sheet) 60%, color-mix(in srgb, var(--oca-terra) 8%, var(--sheet)) 100%);
+  background-repeat: no-repeat;
+  background-position: right center, center;
+  background-size: 360px 100%, 100% 100%;
+}
+
+/* Literary Serif Major Headings + Clean Geometric Sans UI */
+:where(html[data-skin="ocarina"]) .sheet-head h1, :where(html[data-skin="ocarina"]) .hero-title, :where(html[data-skin="ocarina"]) .section-title, :where(html[data-skin="ocarina"]) .sheet h2, :where(html[data-skin="ocarina"]) .item-title, :where(html[data-skin="ocarina"]) .sub-title {
+  font-family: var(--heading);
+  letter-spacing: -0.01em;
+}
+
+:where(html[data-skin="ocarina"]) .sheet h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Kiln-glaze rule & ceramic diamond ornament on H2 */
+:where(html[data-skin="ocarina"]) .sheet h2 {
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid transparent;
+  background-image: linear-gradient(90deg, var(--hue) 0%, var(--oca-terra) 44%, color-mix(in srgb, var(--line) 50%, transparent) 100%);
+  background-repeat: no-repeat;
+  background-position: bottom left;
+  background-size: 100% 2px;
+}
+
+:where(html[data-skin="ocarina"]) .sheet h2::before {
+  content: "❖ ";
+  color: var(--oca-terra);
+  font-weight: 400;
+  margin-right: 0.16em;
+  opacity: 0.88;
+}
+
+/* Emblem: Floating Circular Glazed Ceramic Medallion */
+:where(html[data-skin="ocarina"]) .emblem, :where(html[data-skin="ocarina"]) .emblem.has-img, :where(html[data-skin="ocarina"]) .module-hero .emblem, :where(html[data-skin="ocarina"]) .module-hero .emblem.has-img, :where(html[data-skin="ocarina"]) .rail-module .emblem, :where(html[data-skin="ocarina"]) .rail-module .emblem.has-img {
+  box-shadow: none;
+  border: 0;
+  background: transparent;
+  border-radius: 50%;
+}
+
+:where(html[data-skin="ocarina"]) .rail-module .emblem img, :where(html[data-skin="ocarina"]) .emblem.has-img img, :where(html[data-skin="ocarina"]) .module-hero .emblem img {
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(30, 107, 140, 0.36);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+:where(html[data-skin="ocarina"]) .module-hero .emblem.has-img img, :where(html[data-skin="ocarina"]) .hero .emblem.has-img img {
+  animation: oca-breath-glow 4s ease-in-out infinite;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Ceramic Tone-Hole Progress Bars (replaces base stepped checkerboard bars)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="ocarina"]) .bar {
+  border-radius: 999px;
+  border: 1.5px solid var(--line-2);
+  background: var(--oca-hole-idle);
+  overflow: hidden;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.28);
+}
+
+:where(html[data-skin="ocarina"]) .bar::after {
+  content: "";
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.22) 2px, transparent 2.5px);
+  background-size: 20px 100%;
+  opacity: 0.65;
+}
+
+:where(html[data-skin="ocarina"]) .bar > i {
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--hue) 0%, var(--oca-cobalt) 55%, var(--oca-celadon) 100%);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--oca-cobalt) 45%, transparent);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Ceramic Finger-Hole Exercise Grid Cells
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="ocarina"]) .grid-cell, :where(html[data-skin="ocarina"]) .ex-grid a, :where(html[data-skin="ocarina"]) .ex-grid .cell {
+  border-radius: 999px;
+  border: 1.5px solid var(--line-2);
+  background: var(--oca-hole-idle);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.22);
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+:where(html[data-skin="ocarina"]) .grid-cell:hover, :where(html[data-skin="ocarina"]) .ex-grid a:hover, :where(html[data-skin="ocarina"]) .ex-grid .cell:hover {
+  transform: translateY(-2px) scale(1.06);
+  border-color: var(--oca-terra);
+  box-shadow: 0 4px 10px rgba(30, 107, 140, 0.28);
+}
+
+:where(html[data-skin="ocarina"]) .grid-cell.done, :where(html[data-skin="ocarina"]) .ex-grid a.done, :where(html[data-skin="ocarina"]) .ex-grid .cell.done {
+  background: radial-gradient(circle at 35% 30%, var(--oca-celadon), var(--hue));
+  border-color: var(--oca-celadon);
+  color: #ffffff;
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.35), 0 2px 8px rgba(30, 107, 140, 0.35);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Buttons, Chips, Cards & Exercise Callouts
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="ocarina"]) .btn, :where(html[data-skin="ocarina"]) .done-btn, :where(html[data-skin="ocarina"]) .continue-btn {
+  border-radius: 999px;
+  border: 1.5px solid var(--line-2);
+  box-shadow: var(--oca-shadow-sm);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+
+:where(html[data-skin="ocarina"]) .btn.primary, :where(html[data-skin="ocarina"]) .continue-btn {
+  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 78%, #0b2433) 100%);
+  border-color: color-mix(in srgb, var(--oca-cobalt) 70%, var(--accent));
+  color: var(--on-accent);
+}
+
+:where(html[data-skin="ocarina"]) .btn:hover, :where(html[data-skin="ocarina"]) .done-btn:hover {
+  transform: translateY(-1px);
+}
+
+:where(html[data-skin="ocarina"]) .chip {
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--c, var(--accent)) 45%, var(--line));
+  background: color-mix(in srgb, var(--c, var(--accent)) 12%, var(--band));
+}
+
+:where(html[data-skin="ocarina"]) .filter-bar .seg {
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1.5px solid var(--frame);
+}
+
+:where(html[data-skin="ocarina"]) .filter-bar .seg button + button {
+  border-left: 1.5px solid var(--frame);
+}
+
+:where(html[data-skin="ocarina"]) .filter-bar .seg button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent, #ffffff);
+}
+
+:where(html[data-skin="ocarina"]) .filter-bar input {
+  border-radius: 999px;
+  border: 1.5px solid var(--line-2);
+}
+
+:where(html[data-skin="ocarina"]) .item {
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--band) 45%, var(--sheet));
+  box-shadow: var(--oca-shadow-sm);
+  padding: 1.15rem 1.25rem;
+}
+
+:where(html[data-skin="ocarina"]) .startfrom {
+  border-left: 4px solid var(--oca-cobalt);
+  background: color-mix(in srgb, var(--oca-cobalt) 10%, var(--band));
+  border-radius: 0 10px 10px 0;
+  padding: 0.7rem 0.95rem;
+}
+
+:where(html[data-skin="ocarina"]) .check {
+  border-left: 4px solid var(--oca-celadon);
+  background: color-mix(in srgb, var(--oca-celadon) 11%, var(--band));
+  border-radius: 0 10px 10px 0;
+  padding: 0.7rem 0.95rem;
+}
+
+/* Topic callout tags (NEVER uses reserved .tip class!) */
+:where(html[data-skin="ocarina"]) .oca-tag {
+  display: inline-block;
+  font-size: 0.78em;
+  font-weight: 700;
+  padding: 0.12em 0.55em;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+:where(html[data-skin="ocarina"]) .oca-tag-trans { background: color-mix(in srgb, var(--oca-cobalt) 22%, var(--band)); color: var(--link); border: 1px solid color-mix(in srgb, var(--oca-cobalt) 45%, transparent); }
+:where(html[data-skin="ocarina"]) .oca-tag-pend { background: color-mix(in srgb, var(--oca-celadon) 22%, var(--band)); color: var(--ok); border: 1px solid color-mix(in srgb, var(--oca-celadon) 45%, transparent); }
+:where(html[data-skin="ocarina"]) .oca-tag-warn { background: color-mix(in srgb, var(--oca-terra) 24%, var(--band)); color: var(--oca-terra); border: 1px solid color-mix(in srgb, var(--oca-terra) 50%, transparent); }
+
+/* ------------------------------------------------------------------------------------------
+   Responsive Safeguards for Tables, Figures & Wide Fingering Charts (Rule 27)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="ocarina"]) figure, :where(html[data-skin="ocarina"]) figure.shot {
+  max-width: 100%;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: var(--mat-a);
+  padding: 0.65rem;
+  box-shadow: var(--oca-shadow-sm);
+}
+
+:where(html[data-skin="ocarina"]) figure img, :where(html[data-skin="ocarina"]) .guide-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+:where(html[data-skin="ocarina"]) .table-wrap {
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+
+:where(html[data-skin="ocarina"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="ocarina"]) .table-wrap th {
+  white-space: normal;
+  background: color-mix(in srgb, var(--hue) 16%, var(--band));
+}
+
+:where(html[data-skin="ocarina"]) .table-wrap tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--band) 48%, transparent);
+}
+
+/* Respect reduced motion / Hub Animations OFF switch */
+html[data-skin="ocarina"][data-anim="off"] *, html[data-skin="ocarina"][data-anim="off"] *::before, html[data-skin="ocarina"][data-anim="off"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+

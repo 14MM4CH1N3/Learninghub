@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" role="img" aria-label="Differential coordinate delta_i diagram for Laplacian Deform">
+  <defs>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1L9 5L0 9Z" fill="#e61919"/>
+    </marker>
+  </defs>
+  <rect width="640" height="560" fill="#fff"/>
+  <!-- Translucent faces -->
+  <polygon points="259,93 135,256 136,353 392,386 459,293" fill="#dce6f5" fill-opacity="0.45"/>
+  <!-- Hidden / dashed base edges & centroid diagonals -->
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.2" stroke-dasharray="4,3">
+    <line x1="135" y1="256" x2="307" y2="238"/>
+    <line x1="307" y1="238" x2="459" y2="293"/>
+    <line x1="259" y1="93" x2="307" y2="238"/>
+  </g>
+  <g fill="none" stroke="#4f74a8" stroke-width="1.2" stroke-dasharray="6,4">
+    <line x1="135" y1="256" x2="281" y2="289"/>
+    <line x1="136" y1="353" x2="281" y2="289"/>
+    <line x1="392" y1="386" x2="281" y2="289"/>
+    <line x1="459" y1="293" x2="281" y2="289"/>
+    <line x1="307" y1="238" x2="281" y2="289"/>
+  </g>
+  <!-- Visible wireframe edges -->
+  <g fill="none" stroke="#3b5e8c" stroke-width="1.3" stroke-linejoin="round">
+    <polyline points="135,256 136,353 392,386 459,293"/>
+    <line x1="259" y1="93" x2="135" y2="256"/>
+    <line x1="259" y1="93" x2="136" y2="353"/>
+    <line x1="259" y1="93" x2="392" y2="386"/>
+    <line x1="259" y1="93" x2="459" y2="293"/>
+  </g>
+  <!-- Red differential coordinate vector -->
+  <line x1="259" y1="93" x2="281" y2="289" stroke="#e61919" stroke-width="1.5" marker-end="url(#arr-red)"/>
+  <!-- Callout line -->
+  <line x1="270" y1="183" x2="428" y2="183" stroke="#555" stroke-width="1.2"/>
+
+  <!-- Vertex labels -->
+  <g font-family="Times New Roman, Liberation Serif, Georgia, serif" fill="#000">
+    <text x="239" y="79" font-size="72" font-style="italic">v<tspan font-size="40" dy="18">i</tspan></text>
+    <text x="86" y="269" font-size="48" font-style="italic">v<tspan font-size="27" dy="14" font-style="normal">0</tspan></text>
+    <text x="100" y="381" font-size="48" font-style="italic">v<tspan font-size="27" dy="14" font-style="normal">1</tspan></text>
+    <text x="414" y="405" font-size="48" font-style="italic">v<tspan font-size="27" dy="14">j</tspan></text>
+    <text x="472" y="291" font-size="48" font-style="italic">v<tspan font-size="27" dy="14">m</tspan></text>
+    <text x="340" y="141" font-size="28" font-style="italic">Differential Coordinate</text>
+    <text x="434" y="184" font-size="42" font-style="italic">&#x03B4;<tspan font-size="24" dy="12">i</tspan></text>
+  </g>
+
+  <!-- Formula at bottom: delta_i = sum w_ij (v_i - v_j) -->
+  <g font-family="Times New Roman, Liberation Serif, Georgia, serif" fill="#000">
+    <text x="168" y="497" font-size="36" font-style="italic">&#x03B4;<tspan font-size="21" dy="9">i</tspan></text>
+    <text x="204" y="497" font-size="36">=</text>
+    <text x="252" y="458" text-anchor="middle" font-size="21" font-style="italic">m</text>
+    <text x="252" y="505" text-anchor="middle" font-size="58">&#x2211;</text>
+    <text x="252" y="538" text-anchor="middle" font-size="21"><tspan font-style="italic">j</tspan>=1</text>
+    <text x="278" y="497" font-size="36" font-style="italic">w<tspan font-size="20" dy="9">ij</tspan></text>
+    <text x="316" y="502" font-size="48" font-weight="300">(</text>
+    <text x="331" y="497" font-size="36" font-style="italic">v<tspan font-size="20" dy="9">i</tspan></text>
+    <text x="360" y="497" font-size="36">&#x2212;</text>
+    <text x="388" y="497" font-size="36" font-style="italic">v<tspan font-size="20" dy="9">j</tspan></text>
+    <text x="418" y="502" font-size="48" font-weight="300">)</text>
+  </g>
+</svg>

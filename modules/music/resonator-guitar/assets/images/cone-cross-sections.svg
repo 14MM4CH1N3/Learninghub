@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="780" height="420" role="img" aria-label="Biscuit, Spider, and Tricone Cross-Sections">
+  <title>Biscuit, Spider, and Tricone Cross-Sections</title>
+  <defs>
+    <linearGradient id="alumGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="48%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#9ca6b2"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8be78"/>
+      <stop offset="50%" stop-color="#c47a2c"/>
+      <stop offset="100%" stop-color="#874c14"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="779" height="419" rx="10" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c1f24">
+    <rect x="1" y="1" width="778" height="52" rx="9" fill="#22252a"/>
+<rect x="1" y="42" width="778" height="11" fill="#22252a"/>
+<rect x="1" y="51" width="778" height="3" fill="#b86f24"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#f7f4ee">The Three Resonator Cone Architectures (Cross-Sections)</text>
+<text x="20" y="43" font-size="11.5" fill="#c7ccd4">Biscuit (National single-cone) • Spider (Dobro inverted cone) • Tricone (three 6-inch cones)</text>
+
+    <rect x="18" y="70" width="238" height="330" rx="8" fill="#f1ebe0" stroke="#b86f24" stroke-width="1.5"/>
+    <text x="137" y="94" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a2a14">1. Biscuit Bridge</text>
+    <text x="137" y="110" text-anchor="middle" font-size="10.5" fill="#545b66">National Single-Cone (1928)</text>
+    <!-- Soundwell -->
+    <rect x="38" y="185" width="198" height="72" rx="4" fill="#dfd5c4" stroke="#8c5228" stroke-width="1.6"/>
+    <!-- Upright Cone (apex UP) -->
+    <polygon points="48,225 137,168 226,225 218,231 137,178 56,231" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.5"/>
+    <!-- Maple Biscuit & Saddle -->
+    <rect x="115" y="156" width="44" height="13" rx="2" fill="url(#brassGrad)" stroke="#4a2a14" stroke-width="1.3"/>
+    <rect x="134" y="144" width="6" height="12" fill="#fff" stroke="#1c1f24" stroke-width="1"/>
+    <!-- String -->
+    <line x1="34" y1="148" x2="137" y2="144" stroke="#1c1f24" stroke-width="2"/>
+    <line x1="137" y1="144" x2="240" y2="174" stroke="#1c1f24" stroke-width="2"/>
+    <!-- Labels -->
+    <text x="137" y="137" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b86f24">Saddle + Maple Biscuit</text>
+    <text x="137" y="246" text-anchor="middle" font-size="10" font-weight="600" fill="#1c1f24">Apex points UP (9.5" cone)</text>
+    <!-- Bullets -->
+    <text x="30" y="278" font-size="10.5" font-weight="700" fill="#4a2a14">Tone &amp; Character:</text>
+    <text x="30" y="295" font-size="10" fill="#1c1f24">• Punchy, direct, dry midrange bark</text>
+    <text x="30" y="310" font-size="10" fill="#1c1f24">• Fast attack, shorter sustain</text>
+    <text x="30" y="325" font-size="10" fill="#1c1f24">• Direct string→biscuit→apex drive</text>
+    <text x="30" y="346" font-size="10" font-weight="700" fill="#b86f24">Signature Genres:</text>
+    <text x="30" y="362" font-size="10" fill="#545b66">Delta blues, bottleneck slide,</text>
+    <text x="30" y="376" font-size="10" fill="#545b66">ragtime (National Style O, Duolian)</text>
+    
+    <rect x="271" y="70" width="238" height="330" rx="8" fill="#e4edf5" stroke="#4b6278" stroke-width="1.5"/>
+    <text x="390" y="94" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b6278">2. Spider Bridge</text>
+    <text x="390" y="110" text-anchor="middle" font-size="10.5" fill="#545b66">Dobro Inverted Cone (1928)</text>
+    <!-- Soundwell -->
+    <rect x="291" y="185" width="198" height="72" rx="4" fill="#d3dde8" stroke="#4b6278" stroke-width="1.6"/>
+    <!-- Inverted Cone (apex DOWN like a bowl) -->
+    <polygon points="301,184 390,234 479,184 471,179 390,224 309,179" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.5"/>
+    <!-- Spider bridge sitting on outer rim -->
+    <path d="M312,180 L358,158 L422,158 L468,180" fill="none" stroke="#4b6278" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Split maple saddle -->
+    <rect x="386" y="145" width="8" height="13" fill="url(#brassGrad)" stroke="#1c1f24" stroke-width="1"/>
+    <!-- Tension screw through center to cone apex -->
+    <line x1="390" y1="158" x2="390" y2="230" stroke="#b83b2a" stroke-width="2.5"/>
+    <circle cx="390" cy="158" r="3.5" fill="#b83b2a"/>
+    <!-- String -->
+    <line x1="286" y1="149" x2="390" y2="145" stroke="#1c1f24" stroke-width="2"/>
+    <line x1="390" y1="145" x2="494" y2="174" stroke="#1c1f24" stroke-width="2"/>
+    <!-- Labels -->
+    <text x="390" y="137" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4b6278">8-Leg Spider + Tension Screw</text>
+    <text x="390" y="249" text-anchor="middle" font-size="10" font-weight="600" fill="#b83b2a">Apex points DOWN (10.5" cone)</text>
+    <!-- Bullets -->
+    <text x="283" y="278" font-size="10.5" font-weight="700" fill="#4b6278">Tone &amp; Character:</text>
+    <text x="283" y="295" font-size="10" fill="#1c1f24">• Warm, woody, singing sustain</text>
+    <text x="283" y="310" font-size="10" fill="#1c1f24">• Even volume across all 6 strings</text>
+    <text x="283" y="325" font-size="10" fill="#1c1f24">• Center tension screw couples cone</text>
+    <text x="283" y="346" font-size="10" font-weight="700" fill="#4b6278">Signature Genres:</text>
+    <text x="283" y="362" font-size="10" fill="#545b66">Bluegrass Dobro, country, folk</text>
+    <text x="283" y="376" font-size="10" fill="#545b66">(Beard, Scheerhorn, classic Dobro)</text>
+    
+    <rect x="524" y="70" width="238" height="330" rx="8" fill="#dff2ef" stroke="#25756b" stroke-width="1.5"/>
+    <text x="643" y="94" text-anchor="middle" font-size="13.5" font-weight="700" fill="#25756b">3. Tricone (T-Bridge)</text>
+    <text x="643" y="110" text-anchor="middle" font-size="10.5" fill="#545b66">National Three-Cone (1927)</text>
+    <!-- Metal body chamber -->
+    <rect x="544" y="185" width="198" height="72" rx="4" fill="#d0e5e1" stroke="#25756b" stroke-width="1.6"/>
+    <!-- Two bass cones + one treble cone shown in schematic -->
+    <polygon points="552,226 588,184 624,226 618,230 588,192 558,230" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.3"/>
+    <polygon points="622,226 658,184 694,226 688,230 658,192 628,230" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.3"/>
+    <polygon points="668,226 704,184 736,226 730,230 704,192 674,230" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.3" opacity="0.88"/>
+    <!-- T-Bridge spanning all three cone dimples -->
+    <rect x="578" y="160" width="134" height="10" rx="3" fill="url(#alumGrad)" stroke="#25756b" stroke-width="1.8"/>
+    <line x1="588" y1="170" x2="588" y2="184" stroke="#25756b" stroke-width="2.5"/>
+    <line x1="658" y1="170" x2="658" y2="184" stroke="#25756b" stroke-width="2.5"/>
+    <line x1="704" y1="170" x2="704" y2="184" stroke="#25756b" stroke-width="2.5"/>
+    <!-- Saddle -->
+    <rect x="639" y="146" width="8" height="14" fill="url(#brassGrad)" stroke="#1c1f24" stroke-width="1"/>
+    <!-- String -->
+    <line x1="538" y1="150" x2="643" y2="146" stroke="#1c1f24" stroke-width="2"/>
+    <line x1="643" y1="146" x2="748" y2="174" stroke="#1c1f24" stroke-width="2"/>
+    <!-- Labels -->
+    <text x="643" y="137" text-anchor="middle" font-size="9.5" font-weight="700" fill="#25756b">Cast Aluminum T-Bridge (3 Pins)</text>
+    <text x="643" y="248" text-anchor="middle" font-size="10" font-weight="600" fill="#1c1f24">Three 6" cones (2 bass, 1 treble)</text>
+    <!-- Bullets -->
+    <text x="536" y="278" font-size="10.5" font-weight="700" fill="#25756b">Tone &amp; Character:</text>
+    <text x="536" y="295" font-size="10" fill="#1c1f24">• Complex, lush, shimmering reverb</text>
+    <text x="536" y="310" font-size="10" fill="#1c1f24">• Longest sustain of all 3 designs</text>
+    <text x="536" y="325" font-size="10" fill="#1c1f24">• Smooth, vocal high-register bloom</text>
+    <text x="536" y="346" font-size="10" font-weight="700" fill="#25756b">Signature Genres:</text>
+    <text x="536" y="362" font-size="10" fill="#545b66">Hawaiian lap steel, blues, jazz,</text>
+    <text x="536" y="376" font-size="10" fill="#545b66">fingerstyle (National Style 1–4)</text>
+    
+  </g>
+</svg>

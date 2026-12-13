@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 374" width="760" height="374" role="img" aria-label="Exercise 5.5 Visual: Four-Finger Cascade (T–I–M–R)">
+  <title>Exercise 5.5 Visual: Four-Finger Cascade (T–I–M–R)</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="373" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 5.5 Visual: Four-Finger Cascade (T–I–M–R)</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Unlock harp-like speed and effortless chord rolling using all four active fingers</text>
+    
+    <rect x="20" y="68" width="352" height="290" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <circle cx="195" cy="215" r="100" fill="#000000" opacity="0.14"/>
+<circle cx="195" cy="212" r="100" fill="#7f5b37" stroke="#182028" stroke-width="1.5"/>
+<circle cx="195" cy="212" r="95.5" fill="url(#panShell)" stroke="#8898aa" stroke-width="0.9"/>
+<circle cx="195" cy="212" r="90.16000000000001" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
+<circle cx="195" cy="212" r="30.96" fill="none" stroke="#9aa9b8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="195" cy="212" r="26.46" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="1.8"/>
+<circle cx="195" cy="212" r="11.113199999999999" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+<text x="195" y="211" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">D</text>
+<text x="195" y="222" text-anchor="middle" font-size="8" font-weight="600" fill="#fef3e2">D3</text>
+<g transform="translate(171.0,269.9) rotate(202.5)">
+<ellipse cx="0" cy="0" rx="21.3" ry="16.2" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="7.7" ry="5.8" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="171.0" y="273.4" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">1</text>
+<g transform="translate(219.0,269.9) rotate(157.5)">
+<ellipse cx="0" cy="0" rx="20.5" ry="15.8" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="7.4" ry="5.7" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="219.0" y="273.4" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">2</text>
+<rect x="223.0" y="305.3" width="28" height="15" rx="4" fill="#161d26" stroke="#ffe0a8" stroke-width="1"/>
+<text x="237.0" y="316.1" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">I</text>
+<g transform="translate(137.1,236.0) rotate(247.5)">
+<ellipse cx="0" cy="0" rx="19.2" ry="14.9" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="6.9" ry="5.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="137.1" y="239.5" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">3</text>
+<g transform="translate(252.9,236.0) rotate(112.5)">
+<ellipse cx="0" cy="0" rx="18.3" ry="14.5" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.6" ry="5.2" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="252.9" y="239.5" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">4</text>
+<rect x="282.3" y="246.0" width="28" height="15" rx="4" fill="#161d26" stroke="#ffe0a8" stroke-width="1"/>
+<text x="296.3" y="256.8" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">M</text>
+<g transform="translate(137.1,188.0) rotate(292.5)">
+<ellipse cx="0" cy="0" rx="17.5" ry="13.6" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="6.3" ry="4.9" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="137.1" y="191.5" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">5</text>
+<g transform="translate(252.9,188.0) rotate(427.5)">
+<ellipse cx="0" cy="0" rx="16.6" ry="13.2" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="6.0" ry="4.8" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="252.9" y="191.5" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">6</text>
+<rect x="282.3" y="162.0" width="28" height="15" rx="4" fill="#161d26" stroke="#ffe0a8" stroke-width="1"/>
+<text x="296.3" y="172.8" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">R</text>
+<g transform="translate(171.0,154.1) rotate(337.5)">
+<ellipse cx="0" cy="0" rx="15.8" ry="12.4" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.7" ry="4.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="171.0" y="157.6" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">7</text>
+<g transform="translate(219.0,154.1) rotate(382.5)">
+<ellipse cx="0" cy="0" rx="14.9" ry="11.9" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.4" ry="4.3" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="219.0" y="157.6" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">8</text>
+    <text x="195" y="342" text-anchor="middle" font-size="9.4" font-weight="700" fill="#7d4916">Right-Hand Cascade: T(D) → I(2) → M(4) → R(6)</text>
+    <rect x="384" y="68" width="356" height="290" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <text x="562" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#19212a">Four-Finger Vocabulary &amp; Cascade Roll</text>
+    
+        <rect x="396" y="104" width="328" height="48" rx="6" fill="#f8ece0" stroke="#c87d32" stroke-width="1.4"/>
+        <circle cx="424" cy="128" r="15" fill="#c87d32"/>
+        <text x="424" y="133" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">T</text>
+        <text x="452" y="124" font-size="10.8" font-weight="800" fill="#c87d32">Thumb Finger</text>
+        <text x="452" y="141" font-size="9.2" fill="#19212a">Ding / Note 1–2</text>
+        
+        <rect x="396" y="162" width="328" height="48" rx="6" fill="#e2f3f3" stroke="#1d7a7d" stroke-width="1.4"/>
+        <circle cx="424" cy="186" r="15" fill="#1d7a7d"/>
+        <text x="424" y="191" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">I</text>
+        <text x="452" y="182" font-size="10.8" font-weight="800" fill="#1d7a7d">Index Finger</text>
+        <text x="452" y="199" font-size="9.2" fill="#19212a">Primary Melody Lead</text>
+        
+        <rect x="396" y="220" width="328" height="48" rx="6" fill="#e7ebf8" stroke="#4a5c9e" stroke-width="1.4"/>
+        <circle cx="424" cy="244" r="15" fill="#4a5c9e"/>
+        <text x="424" y="249" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">M</text>
+        <text x="452" y="240" font-size="10.8" font-weight="800" fill="#4a5c9e">Middle Finger</text>
+        <text x="452" y="257" font-size="9.2" fill="#19212a">Speed &amp; Double Notes</text>
+        
+        <rect x="396" y="278" width="328" height="48" rx="6" fill="#f4e8f2" stroke="#864c7a" stroke-width="1.4"/>
+        <circle cx="424" cy="302" r="15" fill="#864c7a"/>
+        <text x="424" y="307" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">R</text>
+        <text x="452" y="298" font-size="10.8" font-weight="800" fill="#864c7a">Ring Finger</text>
+        <text x="452" y="315" font-size="9.2" fill="#19212a">Upper Notes &amp; Rolls</text>
+        
+    <text x="562" y="346" text-anchor="middle" font-size="9.2" font-weight="700" fill="#1d7a7d">Mirror with Left Hand: T(D) → I(1) → M(3) → R(5)!</text>
+    
+  </g>
+</svg>

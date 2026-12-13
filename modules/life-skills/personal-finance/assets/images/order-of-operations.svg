@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img">
+  <title>Personal Finance Order of Operations Waterfall</title>
+  
+  <rect x="0" y="0" width="760" height="440" rx="8" fill="#faf6ec"/>
+  <rect x="6" y="6" width="748" height="428" rx="5" fill="none" stroke="#c5b592" stroke-width="1.2"/>
+  <line x1="24" y1="62" x2="736" y2="62" stroke="#9c7624" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="736" y2="66" stroke="#c5b592" stroke-width="0.8"/>
+  <text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#17241e">The Financial Order of Operations</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475a50">Priority sequence for directing each additional dollar of monthly surplus</text>
+
+  
+  <rect x="28" y="82" width="704" height="40" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="28" y="82" width="42" height="40" rx="4" fill="#1f6a52"/>
+  <text x="49" y="108" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+  <text x="84" y="99" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#17241e">Stabilize Cash Flow &amp; Budget</text>
+  <text x="84" y="115" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Track income vs. expenses; cover essentials and all minimum debt payments.</text>
+
+  <rect x="28" y="130" width="704" height="40" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="28" y="130" width="42" height="40" rx="4" fill="#26735a"/>
+  <text x="49" y="156" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#ffffff">2</text>
+  <text x="84" y="147" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#17241e">Starter Emergency Buffer</text>
+  <text x="84" y="163" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Save 1 month of core bills (or $1,000-$2,000) in liquid savings to stop new debt.</text>
+
+  <rect x="28" y="178" width="704" height="40" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="28" y="178" width="42" height="40" rx="4" fill="#2a5d7c"/>
+  <text x="49" y="204" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#ffffff">3</text>
+  <text x="84" y="195" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#17241e">Capture Full Employer Match</text>
+  <text x="84" y="211" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Contribute enough to 401(k)/403(b) to earn 100% of free employer matching funds.</text>
+
+  <rect x="28" y="226" width="704" height="40" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="28" y="226" width="42" height="40" rx="4" fill="#9c4338"/>
+  <text x="49" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#ffffff">4</text>
+  <text x="84" y="243" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#17241e">Eliminate High-Interest Debt</text>
+  <text x="84" y="259" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Pay off credit cards and loans above ~7-8% APR via Avalanche or Snowball.</text>
+
+  <rect x="28" y="274" width="704" height="40" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="28" y="274" width="42" height="40" rx="4" fill="#1f6a6a"/>
+  <text x="49" y="300" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#ffffff">5</text>
+  <text x="84" y="291" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#17241e">Build Full Emergency Fund</text>
+  <text x="84" y="307" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Expand liquid High-Yield Savings to 3-6 months (6-12 months if variable income).</text>
+
+  <rect x="28" y="322" width="704" height="40" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="28" y="322" width="42" height="40" rx="4" fill="#584a7c"/>
+  <text x="49" y="348" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#ffffff">6</text>
+  <text x="84" y="339" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#17241e">Invest in Tax-Advantaged Accounts</text>
+  <text x="84" y="355" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Fund HSA, Roth/Traditional IRA, and raise workplace retirement toward 15%+.</text>
+
+  <rect x="28" y="370" width="704" height="40" rx="4" fill="#f0e9d8" stroke="#c5b592" stroke-width="1"/>
+  <rect x="28" y="370" width="42" height="40" rx="4" fill="#9c7624"/>
+  <text x="49" y="396" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#ffffff">7</text>
+  <text x="84" y="387" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#17241e">Long-Term Wealth &amp; Low-APR Debt</text>
+  <text x="84" y="403" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Taxable brokerage index funds, 529s, extra mortgage payoff, or giving goals.</text>
+
+</svg>

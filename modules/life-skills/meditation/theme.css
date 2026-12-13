@@ -1,0 +1,345 @@
+/* The look of meditation, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="meditation"> is set. */
+/* ==========================================================================================
+   Meditation — Sumi-e Zen Sanctuary Theme
+   Misty ink-wash mountain & bamboo landscape, warm washi paper (light) & evening temple
+   charcoal-hinoki (dark), clean organic surfaces, zero grids, and zero hard offset shadows.
+   ========================================================================================== */
+
+html[data-skin="meditation"] {
+  color-scheme: dark;
+  --display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Plex Serif", Georgia, serif;
+  --serif: "Plex Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+
+  /* Sumi-e evening temple & charcoal-hinoki dark palette */
+  --check-a: #121512;
+  --check-b: #121512;
+  --sheet: rgba(24, 28, 24, 0.94);
+  --band: #202520;
+  --ink: #ece8de;
+  --ink-2: #bbb7ab;
+  --ink-3: #8e8b80;
+  --line: #2d332c;
+  --line-2: #444d42;
+  --link: #b5ca9c;
+  --focus: #d6c598;
+  --key-bg: #232822;
+  --key-edge: #565f52;
+  --mark: #4c5230;
+  --frame: #3a4238;
+
+  /* Dark sidebar (sumi ink) */
+  --rail: #0e110e;
+  --rail-2: #191e18;
+  --rail-ink: #ebe7dc;
+  --rail-ink-2: #a09d90;
+  --rail-line: #2a3028;
+
+  --mat-a: #1d211c;
+  --mat-b: #242923;
+  --icon-bg: transparent;
+  --ok: #98c796;
+  --hue: #4d6b53;
+
+  --zen-gold: #c9b584;
+  --zen-seal: #b55443;
+}
+
+html[data-skin="meditation"][data-theme="light"] {
+  color-scheme: light;
+
+  /* Morning Zen garden: warm unbleached washi paper & pale ink-wash mist */
+  --check-a: #f0ece2;
+  --check-b: #f0ece2;
+  --sheet: rgba(251, 248, 241, 0.95);
+  --band: #f1ece0;
+  --ink: #1e211c;
+  --ink-2: #4b5046;
+  --ink-3: #6c7165;
+  --line: #dcd5c5;
+  --line-2: #c2b9a5;
+  --link: #385e41;
+  --focus: #8f4133;
+  --key-bg: #eee8da;
+  --key-edge: #ada490;
+  --mark: #e7e1b2;
+  --frame: #ccc3b0;
+
+  /* Light sidebar (warm stone washi — follows Dark mode switch) */
+  --rail: #e7e1d3;
+  --rail-2: #dcd4c3;
+  --rail-ink: #1d201b;
+  --rail-ink-2: #52564c;
+  --rail-line: #c7beaa;
+
+  --mat-a: #f5f1e7;
+  --mat-b: #ebe4d5;
+  --icon-bg: transparent;
+  --ok: #2f6942;
+  --hue: #4d6b53;
+
+  --zen-gold: #9a814c;
+  --zen-seal: #a84536;
+}
+
+@media print {
+  html[data-skin="meditation"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f5f3ed;
+    --ink: #111111;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #999999;
+    --link: #111111;
+    --focus: #111111;
+    --key-bg: #f5f3ed;
+    --key-edge: #666666;
+    --mark: #eae6c6;
+    --frame: #888888;
+    --rail: #f7f5ef;
+    --rail-2: #ece8dd;
+    --rail-ink: #111111;
+    --rail-ink-2: #444444;
+    --rail-line: #bbbbbb;
+    --mat-a: #ffffff;
+    --mat-b: #f4f4f4;
+    --icon-bg: transparent;
+    --ok: #1f5c35;
+    --hue: #4d6b53;
+    --zen-gold: #7a663b;
+    --zen-seal: #8f3a2c;
+  }
+}
+
+/* ==========================================================================================
+   Sumi-e Misty Mountain & Bamboo Backdrop (Zero grids, zero checkerboard)
+   ========================================================================================== */
+:where(html[data-skin="meditation"]) body {
+  line-height: 1.78;
+}
+
+:where(html[data-skin="meditation"]) .canvas {
+  background-color: var(--check-a);
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDEwMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWF4IHNsaWNlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic2t5RCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTAxMzEwIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjMTQxOTE1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzFhMjExYiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0ibW9vbkQiIGN4PSI3OCUiIGN5PSIxOCUiIHI9IjI4JSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNkOGNjYTYiIHN0b3Atb3BhY2l0eT0iMC4xNCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjQ1JSIgc3RvcC1jb2xvcj0iIzhlYTY4OSIgc3RvcC1vcGFjaXR5PSIwLjA1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzEwMTMxMCIgc3RvcC1vcGFjaXR5PSIwIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJtaXN0RCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMjIyYTIzIiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMjMyYzI0IiBzdG9wLW9wYWNpdHk9IjAuNTUiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgoKICA8cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSJ1cmwoI3NreUQpIi8+CiAgPHJlY3Qgd2lkdGg9IjE2MDAiIGhlaWdodD0iMTAwMCIgZmlsbD0idXJsKCNtb29uRCkiLz4KCiAgPCEtLSBTb2Z0IGRpc3RhbnQgbW9vbiBkaXNjIC0tPgogIDxjaXJjbGUgY3g9IjEyNDgiIGN5PSIxODIiIHI9IjU0IiBmaWxsPSIjZGZkNWI1IiBvcGFjaXR5PSIwLjA5Ii8+CgogIDwhLS0gRmFyIG1pc3R5IFplbiBtb3VudGFpbiByaWRnZSAtLT4KICA8cGF0aCBkPSJNIDAgNjUwIFEgMjIwIDUyMCwgNDQwIDU5NSBUIDkyMCA1NTUgVCAxMzYwIDUxMCBUIDE2MDAgNTcwIEwgMTYwMCAxMDAwIEwgMCAxMDAwIFoiIGZpbGw9IiMxYjIyMWMiIG9wYWNpdHk9IjAuNzIiLz4KCiAgPCEtLSBNaWQgaW5rLXdhc2ggbW91bnRhaW4gbGF5ZXIgLS0+CiAgPHBhdGggZD0iTSAwIDc0MCBRIDI2MCA2MzUsIDU2MCA3MDUgVCAxMTIwIDY2MCBUIDE2MDAgNjkwIEwgMTYwMCAxMDAwIEwgMCAxMDAwIFoiIGZpbGw9IiMxNjFjMTciIG9wYWNpdHk9IjAuODYiLz4KCiAgPCEtLSBTb2Z0IHZhbGxleSBtaXN0IGJhbmQgLS0+CiAgPHJlY3QgeD0iMCIgeT0iNjEwIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIyMjAiIGZpbGw9InVybCgjbWlzdEQpIi8+CgogIDwhLS0gRm9yZWdyb3VuZCB0cmFucXVpbCBsb3cgaGlsbCAmIHN0aWxsIHBvbmQgZWRnZSAtLT4KICA8cGF0aCBkPSJNIDAgODU1IFEgMzgwIDc5NSwgNzYwIDg1MCBUIDE2MDAgODE1IEwgMTYwMCAxMDAwIEwgMCAxMDAwIFoiIGZpbGw9IiMxMTE2MTIiIG9wYWNpdHk9IjAuOTIiLz4KCiAgPCEtLSBTdWJ0bGUgYmFtYm9vIHNpbGhvdWV0dGVzIGZyYW1pbmcgcXVpZXQgcmlnaHQgZWRnZSAtLT4KICA8ZyBzdHJva2U9IiMyYzM4MmQiIGZpbGw9IiMyYzM4MmQiIG9wYWNpdHk9IjAuNTIiPgogICAgPHBhdGggZD0iTSAxNDkyIDEwMDAgUSAxNDc2IDY0MCwgMTQ1NSAyNDAiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNIDE1MzggMTAwMCBRIDE1MjggNzAwLCAxNTE4IDM3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDwhLS0gRGVsaWNhdGUgYmFtYm9vIGxlYXZlcyAtLT4KICAgIDxwYXRoIGQ9Ik0gMTQ2MyAzNjAgUSAxNDEyIDM0NCwgMTM3OCAzNjggUSAxNDIyIDM2NSwgMTQ2MyAzNjAgWiIvPgogICAgPHBhdGggZD0iTSAxNDY2IDM3NiBRIDE0MjQgMzg4LCAxMzk2IDQyMCBRIDE0MzUgMzk4LCAxNDY2IDM3NiBaIi8+CiAgICA8cGF0aCBkPSJNIDE0NzMgNDg1IFEgMTUyMiA0NjQsIDE1NjIgNDc4IFEgMTUxOCA0ODYsIDE0NzMgNDg1IFoiLz4KICAgIDxwYXRoIGQ9Ik0gMTQ3OCA1MTAgUSAxNDI1IDUwNSwgMTM5MiA1MzYgUSAxNDM2IDUyNiwgMTQ3OCA1MTAgWiIvPgogICAgPHBhdGggZD0iTSAxNTIyIDQ0MCBRIDE0NzQgNDI4LCAxNDQ1IDQ1MiBRIDE0ODQgNDQ5LCAxNTIyIDQ0MCBaIi8+CiAgICA8cGF0aCBkPSJNIDE1MjggNTc1IFEgMTU2OCA1NTIsIDE1OTggNTY0IFEgMTU2NCA1NzYsIDE1MjggNTc1IFoiLz4KICAgIDxwYXRoIGQ9Ik0gMTQ4NCA2NTAgUSAxNDM0IDY0NiwgMTQwNCA2NzYgUSAxNDQ4IDY2NiwgMTQ4NCA2NTAgWiIvPgogIDwvZz4KPC9zdmc+Cg==);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-attachment: fixed;
+}
+
+html[data-skin="meditation"][data-theme="light"] .canvas {
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDEwMDAiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWF4IHNsaWNlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic2t5TCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZjNlZmU2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTglIiBzdG9wLWNvbG9yPSIjZWNlNmQ4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2UzZGNjYiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0ic3VuTCIgY3g9Ijc4JSIgY3k9IjE4JSIgcj0iMzAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZmZmRmNiIgc3RvcC1vcGFjaXR5PSIwLjcyIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjZWZlN2QyIiBzdG9wLW9wYWNpdHk9IjAuMjIiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjZjNlZmU2IiBzdG9wLW9wYWNpdHk9IjAiLz4KICAgIDwvcmFkaWFsR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im1pc3RMIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmM2VmZTYiIHN0b3Atb3BhY2l0eT0iMCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNmM2VmZTYiIHN0b3Atb3BhY2l0eT0iMC42MiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CgogIDxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjEwMDAiIGZpbGw9InVybCgjc2t5TCkiLz4KICA8cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSJ1cmwoI3N1bkwpIi8+CgogIDwhLS0gUGFsZSBtb3JuaW5nIHN1biBiZWhpbmQgbWlzdCAtLT4KICA8Y2lyY2xlIGN4PSIxMjQ4IiBjeT0iMTgyIiByPSI1NCIgZmlsbD0iI2Q5YzY5OCIgb3BhY2l0eT0iMC4yMiIvPgoKICA8IS0tIEZhciBwYWxlIGluay13YXNoIG1vdW50YWluIHJpZGdlIC0tPgogIDxwYXRoIGQ9Ik0gMCA2NTAgUSAyMjAgNTIwLCA0NDAgNTk1IFQgOTIwIDU1NSBUIDEzNjAgNTEwIFQgMTYwMCA1NzAgTCAxNjAwIDEwMDAgTCAwIDEwMDAgWiIgZmlsbD0iI2M5YzJiMiIgb3BhY2l0eT0iMC4zNCIvPgoKICA8IS0tIE1pZCB3YXJtLXN0b25lIG1vdW50YWluIGxheWVyIC0tPgogIDxwYXRoIGQ9Ik0gMCA3NDAgUSAyNjAgNjM1LCA1NjAgNzA1IFQgMTEyMCA2NjAgVCAxNjAwIDY5MCBMIDE2MDAgMTAwMCBMIDAgMTAwMCBaIiBmaWxsPSIjYjdiMTlmIiBvcGFjaXR5PSIwLjMwIi8+CgogIDwhLS0gU29mdCB2YWxsZXkgbWlzdCAtLT4KICA8cmVjdCB4PSIwIiB5PSI2MTAiIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjIyMCIgZmlsbD0idXJsKCNtaXN0TCkiLz4KCiAgPCEtLSBGb3JlZ3JvdW5kIGNhbG0gc2xvcGUgLS0+CiAgPHBhdGggZD0iTSAwIDg1NSBRIDM4MCA3OTUsIDc2MCA4NTAgVCAxNjAwIDgxNSBMIDE2MDAgMTAwMCBMIDAgMTAwMCBaIiBmaWxsPSIjYThhNjk1IiBvcGFjaXR5PSIwLjI0Ii8+CgogIDwhLS0gUGFsZSBzdW1pLWUgYmFtYm9vIHNpbGhvdWV0dGUgZnJhbWluZyBxdWlldCByaWdodCBlZGdlIC0tPgogIDxnIHN0cm9rZT0iIzZjN2I2NyIgZmlsbD0iIzZjN2I2NyIgb3BhY2l0eT0iMC4yMiI+CiAgICA8cGF0aCBkPSJNIDE0OTIgMTAwMCBRIDE0NzYgNjQwLCAxNDU1IDI0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0gMTUzOCAxMDAwIFEgMTUyOCA3MDAsIDE1MTggMzcwIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTSAxNDYzIDM2MCBRIDE0MTIgMzQ0LCAxMzc4IDM2OCBRIDE0MjIgMzY1LCAxNDYzIDM2MCBaIi8+CiAgICA8cGF0aCBkPSJNIDE0NjYgMzc2IFEgMTQyNCAzODgsIDEzOTYgNDIwIFEgMTQzNSAzOTgsIDE0NjYgMzc2IFoiLz4KICAgIDxwYXRoIGQ9Ik0gMTQ3MyA0ODUgUSAxNTIyIDQ2NCwgMTU2MiA0NzggUSAxNTE4IDQ4NiwgMTQ3MyA0ODUgWiIvPgogICAgPHBhdGggZD0iTSAxNDc4IDUxMCBRIDE0MjUgNTA1LCAxMzkyIDUzNiBRIDE0MzYgNTI2LCAxNDc4IDUxMCBaIi8+CiAgICA8cGF0aCBkPSJNIDE1MjIgNDQwIFEgMTQ3NCA0MjgsIDE0NDUgNDUyIFEgMTQ4NCA0NDksIDE1MjIgNDQwIFoiLz4KICAgIDxwYXRoIGQ9Ik0gMTUyOCA1NzUgUSAxNTY4IDU1MiwgMTU5OCA1NjQgUSAxNTY0IDU3NiwgMTUyOCA1NzUgWiIvPgogICAgPHBhdGggZD0iTSAxNDg0IDY1MCBRIDE0MzQgNjQ2LCAxNDA0IDY3NiBRIDE0NDggNjY2LCAxNDg0IDY1MCBaIi8+CiAgPC9nPgo8L3N2Zz4K);
+}
+
+/* ==========================================================================================
+   Clean Emblem — Remove base hard grey offset shadow completely
+   ========================================================================================== */
+:where(html[data-skin="meditation"]) .emblem, :where(html[data-skin="meditation"]) .emblem.has-img, :where(html[data-skin="meditation"]) .module-hero .emblem, :where(html[data-skin="meditation"]) .module-hero .emblem.has-img, :where(html[data-skin="meditation"]) .rail-module .emblem, :where(html[data-skin="meditation"]) .rail-module .emblem.has-img {
+  box-shadow: none;
+  border: 0;
+  background: transparent;
+}
+
+/* ==========================================================================================
+   Calm Washi & Hinoki Surfaces (Override all inherited hub pixel-art offset shadows)
+   ========================================================================================== */
+:where(html[data-skin="meditation"]) .rail {
+  border-right: 1px solid var(--rail-line);
+  box-shadow: none;
+}
+
+:where(html[data-skin="meditation"]) .rail-tabs {
+  border-width: 1px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+:where(html[data-skin="meditation"]) .rail-tabs button + button {
+  border-left-width: 1px;
+}
+
+:where(html[data-skin="meditation"]) .hero, :where(html[data-skin="meditation"]) .sheet, :where(html[data-skin="meditation"]) .panel, :where(html[data-skin="meditation"]) .contents, :where(html[data-skin="meditation"]) .module-hero {
+  border: 1px solid var(--frame);
+  border-radius: 10px;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.28);
+}
+
+html[data-skin="meditation"][data-theme="light"] .hero, html[data-skin="meditation"][data-theme="light"] .sheet, html[data-skin="meditation"][data-theme="light"] .panel, html[data-skin="meditation"][data-theme="light"] .contents, html[data-skin="meditation"][data-theme="light"] .module-hero {
+  box-shadow: 0 10px 28px rgba(30, 33, 28, 0.08);
+}
+
+:where(html[data-skin="meditation"]) .sheet {
+  border-top: 3px solid var(--zen-gold);
+}
+
+:where(html[data-skin="meditation"]) .module-hero {
+  border-top: 3px solid var(--accent);
+  background-image: none;
+}
+
+:where(html[data-skin="meditation"]) .card, :where(html[data-skin="meditation"]) .box, :where(html[data-skin="meditation"]) .practice-box, :where(html[data-skin="meditation"]) .callout, :where(html[data-skin="meditation"]) .ex, :where(html[data-skin="meditation"]) .start-card, :where(html[data-skin="meditation"]) .chap-card, :where(html[data-skin="meditation"]) .lesson-row, :where(html[data-skin="meditation"]) .dlg, :where(html[data-skin="meditation"]) .finder-box, :where(html[data-skin="meditation"]) .notice, :where(html[data-skin="meditation"]) .loading, :where(html[data-skin="meditation"]) .toast {
+  border-width: 1px;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.16);
+}
+
+html[data-skin="meditation"][data-theme="light"] .card, html[data-skin="meditation"][data-theme="light"] .box, html[data-skin="meditation"][data-theme="light"] .practice-box, html[data-skin="meditation"][data-theme="light"] .callout, html[data-skin="meditation"][data-theme="light"] .ex, html[data-skin="meditation"][data-theme="light"] .start-card, html[data-skin="meditation"][data-theme="light"] .chap-card, html[data-skin="meditation"][data-theme="light"] .lesson-row, html[data-skin="meditation"][data-theme="light"] .dlg, html[data-skin="meditation"][data-theme="light"] .finder-box, html[data-skin="meditation"][data-theme="light"] .notice, html[data-skin="meditation"][data-theme="light"] .loading, html[data-skin="meditation"][data-theme="light"] .toast {
+  box-shadow: 0 3px 14px rgba(30, 33, 28, 0.06);
+}
+
+:where(html[data-skin="meditation"]) .card:hover, :where(html[data-skin="meditation"]) .lesson-row:hover {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
+
+html[data-skin="meditation"][data-theme="light"] .card:hover, html[data-skin="meditation"][data-theme="light"] .lesson-row:hover {
+  box-shadow: 0 5px 18px rgba(30, 33, 28, 0.1);
+}
+
+:where(html[data-skin="meditation"]) .ex {
+  border-left: 3px solid var(--accent);
+}
+
+:where(html[data-skin="meditation"]) .start-card {
+  border-left: 3px solid var(--accent);
+}
+
+/* Serene slender ink-wash progress bar */
+:where(html[data-skin="meditation"]) .bar {
+  border-width: 1px;
+  border-color: var(--line-2);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--band);
+}
+
+:where(html[data-skin="meditation"]) .bar > i {
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent) 0%, #7d9b7c 68%, var(--zen-gold) 100%);
+}
+
+:where(html[data-skin="meditation"]) .bar::after {
+  display: none;
+}
+
+/* Tactile calm buttons, ticks, and pills (no hard offset shadows) */
+:where(html[data-skin="meditation"]) .btn, :where(html[data-skin="meditation"]) .btn.primary, :where(html[data-skin="meditation"]) .done-btn, :where(html[data-skin="meditation"]) button.tick, :where(html[data-skin="meditation"]) .chip, :where(html[data-skin="meditation"]) .tab, :where(html[data-skin="meditation"]) .module-sec-pill, :where(html[data-skin="meditation"]) .item-mark {
+  border-width: 1px;
+  border-radius: 6px;
+  box-shadow: none;
+  letter-spacing: 0.02em;
+}
+
+:where(html[data-skin="meditation"]) .btn:hover, :where(html[data-skin="meditation"]) .done-btn:hover, :where(html[data-skin="meditation"]) button.tick:hover, :where(html[data-skin="meditation"]) .item-mark:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+  transform: translateY(-1px);
+}
+
+:where(html[data-skin="meditation"]) .btn:active, :where(html[data-skin="meditation"]) .btn.primary:active, :where(html[data-skin="meditation"]) .done-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Soft Zen stone squares for the exercise progress grid */
+:where(html[data-skin="meditation"]) .cell, :where(html[data-skin="meditation"]) .sq {
+  border-radius: 4px;
+  border-width: 1px;
+}
+
+/* Editorial headings */
+:where(html[data-skin="meditation"]) .sheet h1, :where(html[data-skin="meditation"]) .sheet h2, :where(html[data-skin="meditation"]) .sheet h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+}
+
+:where(html[data-skin="meditation"]) .sheet h2 {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.35em;
+}
+
+:where(html[data-skin="meditation"]) .sheet blockquote {
+  border-left: 3px solid var(--zen-gold);
+  background: var(--band);
+  padding: 0.9rem 1.2rem;
+  border-radius: 0 8px 8px 0;
+  margin: 1.3rem 0;
+  color: var(--ink-2);
+  font-style: italic;
+}
+
+:where(html[data-skin="meditation"]) .med-note {
+  border: 1px solid var(--line-2);
+  border-left: 3px solid var(--accent);
+  background: var(--band);
+  border-radius: 6px;
+  padding: 0.9rem 1.2rem;
+  margin: 1.3rem 0;
+}
+
+:where(html[data-skin="meditation"]) .med-note strong {
+  color: var(--ink);
+}
+
+:where(html[data-skin="meditation"]) .med-caution {
+  border: 1px solid var(--line-2);
+  border-left: 3px solid var(--zen-seal);
+  background: var(--band);
+  border-radius: 6px;
+  padding: 0.9rem 1.2rem;
+  margin: 1.3rem 0;
+}
+
+/* Framed diagrams — remove base hard offset shadow */
+:where(html[data-skin="meditation"]) figure.shot {
+  background: var(--mat-a);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: none;
+  max-width: 100%;
+}
+
+:where(html[data-skin="meditation"]) figure.shot img, :where(html[data-skin="meditation"]) figure.shot img.zoomable:hover {
+  border-radius: 6px;
+  border: 0;
+  box-shadow: none;
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="meditation"]) figure {
+  max-width: 100%;
+}
+
+/* Table safeguards */
+:where(html[data-skin="meditation"]) .table-wrap {
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+
+:where(html[data-skin="meditation"]) .table-wrap th {
+  white-space: normal;
+  background: var(--band);
+}
+
+:where(html[data-skin="meditation"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile media override (override 20-hub.css mobile hard shadows) */
+@media (max-width: 900px) {
+  :where(html[data-skin="meditation"]) .module-hero, :where(html[data-skin="meditation"]) .panel, :where(html[data-skin="meditation"]) .sheet, :where(html[data-skin="meditation"]) .contents {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+  }
+}
+
+/* Respect Animations off switch */
+html[data-skin="meditation"][data-anim="off"] * {
+  transition: none !important;
+  animation: none !important;
+}
+

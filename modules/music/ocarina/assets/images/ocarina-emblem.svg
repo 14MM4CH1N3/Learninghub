@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="12-hole transverse ceramic ocarina medallion emblem">
+  <title>12-Hole Transverse Ceramic Ocarina Emblem</title>
+  <defs>
+    <radialGradient id="medBg" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#224a61"/>
+      <stop offset="62%" stop-color="#112a3b"/>
+      <stop offset="100%" stop-color="#091722"/>
+    </radialGradient>
+    <radialGradient id="ocaGlaze" cx="32%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#69cbf0"/>
+      <stop offset="32%" stop-color="#2687b3"/>
+      <stop offset="72%" stop-color="#155373"/>
+      <stop offset="100%" stop-color="#0a2e42"/>
+    </radialGradient>
+    <linearGradient id="rimTerra" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eda36d"/>
+      <stop offset="50%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#803513"/>
+    </linearGradient>
+    <linearGradient id="collarBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b55224"/>
+      <stop offset="48%" stop-color="#f5c089"/>
+      <stop offset="100%" stop-color="#8c3c16"/>
+    </linearGradient>
+    <radialGradient id="holeShadow" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#040d14"/>
+      <stop offset="75%" stop-color="#091e2b"/>
+      <stop offset="100%" stop-color="#17455e"/>
+    </radialGradient>
+    <filter id="ocaDrop" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.6" flood-color="#030a10" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <!-- Circular kiln-fired medallion frame -->
+  <circle cx="64" cy="64" r="61" fill="url(#medBg)" stroke="url(#rimTerra)" stroke-width="4.5"/>
+  <circle cx="64" cy="64" r="54.5" fill="none" stroke="#68c6e8" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3.5 3.5"/>
+  <!-- Subtle flowing breath waves behind instrument -->
+  <path d="M16,35 C42,23 70,40 112,28" fill="none" stroke="#7dd4f0" stroke-opacity="0.30" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M18,97 C48,107 78,92 110,99" fill="none" stroke="#e89a66" stroke-opacity="0.28" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Anatomically accurate 12-hole Alto C transverse ("sweet potato") ocarina -->
+  <g transform="translate(65,61) rotate(-14)" filter="url(#ocaDrop)">
+    <!-- Single seamless sculpted ceramic body:
+         Wide bulbous left chamber -> smoothly tapering curved pointed tail on right,
+         with smoothly flared lower-left mouthpiece beak flowing directly out of the chamber belly -->
+    <path d="M -45,1
+             C -45,-16 -30,-25 -8,-23
+             C 16,-21 40,-10 51,1
+             C 52.5,2.5 51,6 45,9.5
+             C 32,16.5 11,18.5 -9,17
+             C -16,16.5 -20,18 -24,25
+             L -29,34.5
+             C -30,36 -33,36.5 -36.5,34.5
+             L -40.5,32
+             C -42.5,30.8 -42.5,29 -41.5,27
+             L -36,17.5
+             C -34.5,14.8 -36,12.5 -39,10.5
+             C -43,7.8 -45,4.8 -45,1 Z"
+          fill="url(#ocaGlaze)" stroke="#9be0fa" stroke-opacity="0.65" stroke-width="1.15" stroke-linejoin="round"/>
+
+    <!-- Subtle underside glaze rim shadow for 3D ceramic volume -->
+    <path d="M -18,15.5 C 4,17 28,15 46,6.5 C 33,14 12,17.5 -9,16.2 Z" fill="#051a26" fill-opacity="0.55"/>
+
+    <!-- Glossy ceramic specular highlight curving along upper chamber dome to tapered tail -->
+    <path d="M -36,-9 C -26,-19 -6,-20 16,-14 C 29,-10.5 39,-5 44,-1"
+          fill="none" stroke="#d8f4ff" stroke-opacity="0.48" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M -32,-12 C -22,-17 -9,-18 3,-15.5"
+          fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Decorative warm terracotta/bronze ceramic collar band around mouthpiece neck -->
+    <path d="M -38.8,22.2 L -25.6,28.8 L -28.0,33.2 L -41.2,26.6 Z"
+          fill="url(#collarBand)" stroke="#5c240c" stroke-opacity="0.55" stroke-width="0.6"/>
+    <!-- Subtle windway tip bevel line -->
+    <path d="M -39.5,31.2 L -31.2,35.2" fill="none" stroke="#081e2c" stroke-opacity="0.7" stroke-width="1.1" stroke-linecap="round"/>
+
+    <!-- LEFT HAND CLUSTER (4 ergonomic holes on the wide left bulb + tiny Ls subhole) -->
+    <!-- L4 Left Pinky (small, set lower-left) -->
+    <circle cx="-35.5" cy="1.8" r="2.7" fill="url(#holeShadow)" stroke="#7ad0f0" stroke-opacity="0.42" stroke-width="0.75"/>
+    <!-- L3 Left Ring -->
+    <circle cx="-26.5" cy="-4.5" r="3.6" fill="url(#holeShadow)" stroke="#7ad0f0" stroke-opacity="0.42" stroke-width="0.75"/>
+    <!-- L2 Left Middle (tallest arch) -->
+    <circle cx="-16.2" cy="-6.2" r="3.9" fill="url(#holeShadow)" stroke="#7ad0f0" stroke-opacity="0.42" stroke-width="0.75"/>
+    <!-- L1 Left Index -->
+    <circle cx="-6.0" cy="-3.5" r="3.6" fill="url(#holeShadow)" stroke="#7ad0f0" stroke-opacity="0.42" stroke-width="0.75"/>
+    <!-- Ls Left Subhole (tiny, tucked forward-right of L2) -->
+    <circle cx="-12.5" cy="2.6" r="1.85" fill="url(#holeShadow)" stroke="#f0ad75" stroke-opacity="0.75" stroke-width="0.7"/>
+
+    <!-- CLEAR CENTER BRIDGE between Left Hand and Right Hand -->
+
+    <!-- RIGHT HAND CLUSTER (4 ergonomic holes curving along the tapering right body + tiny Rs subhole) -->
+    <!-- R1 Right Index -->
+    <circle cx="8.5" cy="-3.2" r="3.6" fill="url(#holeShadow)" stroke="#7ad0f0" stroke-opacity="0.42" stroke-width="0.75"/>
+    <!-- R2 Right Middle -->
+    <circle cx="18.5" cy="-3.8" r="3.8" fill="url(#holeShadow)" stroke="#7ad0f0" stroke-opacity="0.42" stroke-width="0.75"/>
+    <!-- R3 Right Ring -->
+    <circle cx="28.0" cy="-0.8" r="3.4" fill="url(#holeShadow)" stroke="#7ad0f0" stroke-opacity="0.42" stroke-width="0.75"/>
+    <!-- R4 Right Pinky (smaller, stops well before the pointed tail tip!) -->
+    <circle cx="36.2" cy="3.6" r="2.6" fill="url(#holeShadow)" stroke="#7ad0f0" stroke-opacity="0.42" stroke-width="0.75"/>
+    <!-- Rs Right Subhole (tiny, tucked forward-left of R2) -->
+    <circle cx="14.8" cy="3.6" r="1.65" fill="url(#holeShadow)" stroke="#f0ad75" stroke-opacity="0.75" stroke-width="0.7"/>
+  </g>
+</svg>

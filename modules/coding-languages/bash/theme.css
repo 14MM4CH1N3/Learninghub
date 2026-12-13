@@ -1,0 +1,533 @@
+/* The look of bash, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="bash"> is set. */
+/* ------------------------------------------------------------------------------------------
+   GNU Bash module look: Linux CLI / TTY (virtual console / VT100 / ncurses TUI).
+   - Pure monospace typography throughout (headings, controls, body, code, man-style lists)
+   - Sharp 0px TUI pane borders, tmux-style dividers, reverse-video focus/hover states
+   - Subtle console scanline backdrop & blinking block cursor (both respect Animations=off)
+   - Full dark (VT phosphor green on console black) and light (classic paper terminal) modes,
+     including matching light --rail sidebar tokens and converted-docs layout guards.
+   ------------------------------------------------------------------------------------------ */
+
+html[data-skin="bash"] {
+  color-scheme: dark;
+  --display: "Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  --mono: "Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  --check-a: #050806;
+  --check-b: #050806;
+  --sheet: #090e0b;
+  --band: #0f1712;
+  --ink: #d4e9d8;
+  --ink-2: #84a88c;
+  --ink-3: #5b7b62;
+  --line: #1c2e21;
+  --line-2: #2f4f37;
+  --link: #56e368;
+  --focus: #7aff8a;
+  --key-bg: #111c14;
+  --key-edge: #3e6b48;
+  --mark: #474112;
+  --frame: #2e5237;
+  --rail: #040705;
+  --rail-2: #0d1510;
+  --rail-ink: #d4e9d8;
+  --rail-ink-2: #7da185;
+  --rail-line: #213827;
+  --mat-a: #0d140f;
+  --mat-b: #131f16;
+  --icon-bg: transparent;
+  --ok: #4ce05e;
+  --hue: #2d7a2c;
+  --tty-glow: rgba(76, 224, 94, 0.14);
+  --tty-code-bg: #040705;
+  --tty-scan: rgba(120, 255, 140, 0.022);
+  --tty-amber: #d6b656;
+  --tty-cyan: #58c9c2;
+  --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 10'%3E%3Cpath fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='square' stroke-linejoin='miter' d='M1.5 5.2L4.6 8.3L10.5 1.7'/%3E%3C/svg%3E");
+}
+
+html[data-skin="bash"][data-theme="light"] {
+  color-scheme: light;
+  --check-a: #e6ece7;
+  --check-b: #e6ece7;
+  --sheet: #f7faf7;
+  --band: #ebf2ec;
+  --ink: #0d1a11;
+  --ink-2: #314d38;
+  --ink-3: #506d57;
+  --line: #cad9cd;
+  --line-2: #92b099;
+  --link: #12691e;
+  --focus: #0e5918;
+  --key-bg: #e7efe8;
+  --key-edge: #608569;
+  --mark: #d8f2ae;
+  --frame: #6a8a71;
+  --rail: #dfeae1;
+  --rail-2: #cfe0d2;
+  --rail-ink: #0d1a11;
+  --rail-ink-2: #314d38;
+  --rail-line: #92b099;
+  --mat-a: #ffffff;
+  --mat-b: #e2ece4;
+  --icon-bg: transparent;
+  --ok: #176e24;
+  --hue: #2d7a2c;
+  --tty-glow: rgba(23, 110, 36, 0.08);
+  --tty-code-bg: #eef5ef;
+  --tty-scan: rgba(13, 26, 17, 0.018);
+  --tty-amber: #8a6408;
+  --tty-cyan: #146b66;
+}
+
+@media print {
+  html[data-skin="bash"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f4f4f4;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #888888;
+    --link: #000000;
+    --frame: #333333;
+    --rail: #ffffff;
+    --rail-2: #eeeeee;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #888888;
+    --tty-code-bg: #f6f6f6;
+    --tty-scan: transparent;
+  }
+}
+
+/* ---- Pure monospace CLI / TTY typography ---- */
+:where(html[data-skin="bash"]) body {
+  font-family: var(--mono);
+  font-size: 0.94rem;
+  line-height: 1.66;
+  letter-spacing: -0.005em;
+}
+
+:where(html[data-skin="bash"]) h2, :where(html[data-skin="bash"]) h3, :where(html[data-skin="bash"]) h4, :where(html[data-skin="bash"]) h5, :where(html[data-skin="bash"]) h6 {
+  font-family: var(--mono);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+:where(html[data-skin="bash"]) .nav-pages a, :where(html[data-skin="bash"]) .btn small, :where(html[data-skin="bash"]) .lesson-row .meta, :where(html[data-skin="bash"]) .module-link small, :where(html[data-skin="bash"]) .r-title {
+  font-family: var(--mono);
+}
+
+/* ---- Linux framebuffer / CRT scanline console backdrop ---- */
+:where(html[data-skin="bash"]) .canvas {
+  background-color: var(--check-a);
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      var(--tty-scan) 0 1px,
+      transparent 1px 3px
+    );
+  background-size: auto;
+}
+
+html[data-skin="bash"][data-anim="off"] .canvas {
+  background-image: none;
+}
+
+/* ---- TUI / tmux-style crisp panes (zero rounded bubbles, zero pixel offset shadows) ---- */
+:where(html[data-skin="bash"]) .rail {
+  border-right: 1px solid var(--rail-line);
+}
+
+:where(html[data-skin="bash"]) .rail-head {
+  border-bottom: 1px dashed var(--rail-line);
+}
+
+:where(html[data-skin="bash"]) .rail-foot {
+  border-top: 1px dashed var(--rail-line);
+}
+
+:where(html[data-skin="bash"]) .topbar {
+  border-bottom: 1px solid var(--rail-line);
+}
+
+:where(html[data-skin="bash"]) .hero, :where(html[data-skin="bash"]) .sheet, :where(html[data-skin="bash"]) .panel, :where(html[data-skin="bash"]) .module-hero {
+  border: 1px solid var(--frame);
+  border-radius: 0;
+  box-shadow: 0 0 0 1px var(--line), 0 0 28px var(--tty-glow);
+}
+
+:where(html[data-skin="bash"]) .sheet-head {
+  border-top: 4px solid var(--hue);
+  border-bottom: 1px dashed var(--line-2);
+  padding-bottom: 18px;
+  margin-bottom: 22px;
+}
+
+:where(html[data-skin="bash"]) .module-hero {
+  border-top: 4px solid var(--accent);
+}
+
+:where(html[data-skin="bash"]) .module-hero .emblem {
+  border-radius: 0;
+  border: 1px solid var(--frame);
+  box-shadow: none;
+}
+
+:where(html[data-skin="bash"]) .emblem, :where(html[data-skin="bash"]) .emblem img {
+  image-rendering: auto;
+}
+
+/* ---- Authentic TTY prompt prefixes and blinking block cursor ---- */
+@keyframes tty-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+:where(html[data-skin="bash"]) .module-hero h1::before {
+  content: "$ ";
+  color: var(--link);
+  font-weight: 700;
+}
+
+:where(html[data-skin="bash"]) .module-hero h1::after {
+  content: "";
+  display: inline-block;
+  width: 0.48em;
+  height: 0.84em;
+  margin-left: 0.18em;
+  vertical-align: -0.06em;
+  background: var(--link);
+  animation: tty-blink 1.05s steps(1, end) infinite;
+}
+
+:where(html[data-skin="bash"]) .sheet-head h1::before {
+  content: "$ ";
+  color: var(--hue);
+  font-weight: 700;
+}
+
+:where(html[data-skin="bash"]) .section-title::before {
+  content: "##";
+  width: auto;
+  height: auto;
+  background: none;
+  color: var(--hue);
+  font-family: var(--mono);
+  font-weight: 700;
+  margin-right: 0.45em;
+  vertical-align: baseline;
+}
+
+:where(html[data-skin="bash"]) .nav-part-title::before {
+  content: "# ";
+  color: var(--rail-ink-2);
+}
+
+/* ---- TUI block progress bars [████████░░░░] ---- */
+:where(html[data-skin="bash"]) .bar {
+  height: 16px;
+  background: var(--tty-code-bg);
+  border: 1px solid var(--frame);
+  border-radius: 0;
+}
+
+:where(html[data-skin="bash"]) .bar.tall {
+  height: 22px;
+}
+
+:where(html[data-skin="bash"]) .bar.thin {
+  height: 10px;
+  border-width: 1px;
+}
+
+:where(html[data-skin="bash"]) .bar::after {
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 7px,
+    var(--sheet) 7px 9px
+  );
+}
+
+:where(html[data-skin="bash"]) .bar.thin::after {
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 4px,
+    var(--sheet) 4px 6px
+  );
+}
+
+:where(html[data-skin="bash"]) .rail-prog .bar {
+  border-width: 1px;
+  border-color: var(--rail-line);
+  background: var(--rail);
+}
+
+:where(html[data-skin="bash"]) .rail-prog .bar::after {
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 4px,
+    var(--rail) 4px 6px
+  );
+}
+
+/* ---- Square console swatches, cells & checkboxes ---- */
+:where(html[data-skin="bash"]) .sw {
+  clip-path: none;
+  border-radius: 0;
+  width: 11px;
+  height: 11px;
+}
+
+:where(html[data-skin="bash"]) .box, :where(html[data-skin="bash"]) .item-mark {
+  border-width: 1.5px;
+  border-radius: 0;
+  background: var(--tty-code-bg);
+}
+
+:where(html[data-skin="bash"]) .item-mark:hover {
+  box-shadow: none;
+  border-color: var(--link);
+}
+
+:where(html[data-skin="bash"]) .cell {
+  border-radius: 0;
+  border-width: 1px;
+}
+
+/* ---- ncurses / reverse-video buttons, tabs & cards ---- */
+:where(html[data-skin="bash"]) .btn, :where(html[data-skin="bash"]) .done-btn, :where(html[data-skin="bash"]) .vp-btn, :where(html[data-skin="bash"]) .bar-btn, :where(html[data-skin="bash"]) .find-btn, :where(html[data-skin="bash"]) .off-tab {
+  border: 1px solid var(--line-2);
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--mono);
+}
+
+:where(html[data-skin="bash"]) .btn:hover, :where(html[data-skin="bash"]) .done-btn:hover, :where(html[data-skin="bash"]) .vp-btn:hover:not(:disabled), :where(html[data-skin="bash"]) .bar-btn:hover, :where(html[data-skin="bash"]) .off-tab:hover {
+  background: var(--ink);
+  color: var(--sheet);
+  border-color: var(--ink);
+}
+
+:where(html[data-skin="bash"]) .btn.primary {
+  border: 1px solid var(--link);
+  box-shadow: none;
+}
+
+:where(html[data-skin="bash"]) .btn.primary:hover {
+  filter: brightness(1.12);
+  background: var(--accent);
+  color: var(--on-accent, #ffffff);
+  border-color: var(--focus);
+}
+
+:where(html[data-skin="bash"]) .btn:active, :where(html[data-skin="bash"]) .done-btn:active, :where(html[data-skin="bash"]) .vp-btn:active {
+  transform: none;
+  box-shadow: none;
+}
+
+:where(html[data-skin="bash"]) .find-btn {
+  border: 1px solid var(--rail-line);
+  background: var(--rail-2);
+  box-shadow: none;
+}
+
+:where(html[data-skin="bash"]) .find-btn:hover {
+  background: var(--rail-ink);
+  color: var(--rail);
+  border-color: var(--rail-ink);
+}
+
+:where(html[data-skin="bash"]) .find-btn:hover kbd {
+  color: var(--rail);
+  border-color: var(--rail);
+}
+
+:where(html[data-skin="bash"]) .rail-tabs {
+  border: 1px solid var(--rail-line);
+  border-radius: 0;
+}
+
+:where(html[data-skin="bash"]) .rail-tabs button + button {
+  border-left: 1px solid var(--rail-line);
+}
+
+:where(html[data-skin="bash"]) .chap, :where(html[data-skin="bash"]) .lesson-row, :where(html[data-skin="bash"]) .start-card, :where(html[data-skin="bash"]) .pager-link, :where(html[data-skin="bash"]) .practice, :where(html[data-skin="bash"]) .twin, :where(html[data-skin="bash"]) .off-panel, :where(html[data-skin="bash"]) .off-os-panel, :where(html[data-skin="bash"]) .finder-box {
+  border-width: 1px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+:where(html[data-skin="bash"]) .chap {
+  border-top-width: 3px;
+}
+
+:where(html[data-skin="bash"]) .lesson-row {
+  border-left-width: 4px;
+}
+
+:where(html[data-skin="bash"]) .lesson-row:hover {
+  border-color: var(--link);
+  border-left-color: var(--c);
+  box-shadow: none;
+  background: color-mix(in srgb, var(--band) 80%, var(--link) 8%);
+}
+
+:where(html[data-skin="bash"]) .start-card {
+  border: 1px solid var(--frame);
+  border-left: 4px solid var(--link);
+}
+
+:where(html[data-skin="bash"]) .start-card:hover {
+  border-color: var(--link);
+}
+
+:where(html[data-skin="bash"]) .pager-link {
+  border: 1px solid var(--line-2);
+}
+
+:where(html[data-skin="bash"]) .pager-link:hover {
+  border-color: var(--link);
+  background: var(--band);
+}
+
+:where(html[data-skin="bash"]) .chip {
+  border: 1px solid var(--line-2);
+  border-radius: 0;
+  padding: 3px 9px 3px 7px;
+  font-size: 12.5px;
+}
+
+:where(html[data-skin="bash"]) .chip:hover {
+  border-color: var(--link);
+}
+
+/* ---- Terminal command blocks, inline code, keycaps & man-style <dl> ---- */
+:where(html[data-skin="bash"]) pre {
+  background: var(--tty-code-bg);
+  border: 1px solid var(--line-2);
+  border-left: 3px solid var(--link);
+  border-radius: 0;
+  padding: 13px 16px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+:where(html[data-skin="bash"]) code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  background: var(--tty-code-bg);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: 0.05em 0.35em;
+}
+
+:where(html[data-skin="bash"]) pre code {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+:where(html[data-skin="bash"]) var {
+  font-family: var(--mono);
+  font-style: italic;
+  color: var(--tty-amber);
+}
+
+:where(html[data-skin="bash"]) samp {
+  font-family: var(--mono);
+  color: var(--tty-cyan);
+}
+
+:where(html[data-skin="bash"]) kbd {
+  font-family: var(--mono);
+  border: 1px solid var(--key-edge);
+  border-bottom-width: 2px;
+  border-radius: 0;
+  background: var(--key-bg);
+  font-size: 0.85em;
+}
+
+:where(html[data-skin="bash"]) blockquote {
+  border-left: 3px solid var(--link);
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+  background: var(--tty-code-bg);
+}
+
+/* GNU man / texinfo definition lists */
+:where(html[data-skin="bash"]) dl.bash-dl {
+  margin: 1.1em 0 1.5em;
+}
+
+:where(html[data-skin="bash"]) dl.bash-dl > dt {
+  margin-top: 1.15em;
+  padding: 4px 10px;
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 0.92rem;
+  background: var(--band);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--link);
+  color: var(--ink);
+}
+
+:where(html[data-skin="bash"]) dl.bash-dl > dt:first-child {
+  margin-top: 0;
+}
+
+:where(html[data-skin="bash"]) dl.bash-dl > dd {
+  margin: 0.5em 0 0.9em 0;
+  padding: 0 0 0 1.3em;
+  border-left: 1px dashed var(--line-2);
+}
+
+:where(html[data-skin="bash"]) dl.bash-dl > dd > p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---- Guide callouts (Start from / Check) in CLI style ---- */
+:where(html[data-skin="bash"]) .start-from, :where(html[data-skin="bash"]) .check-line, :where(html[data-skin="bash"]) .callout {
+  border-radius: 0;
+  border-width: 1px;
+  border-left-width: 3px;
+}
+
+/* ---- Layout safeguards for converted docs tables & figures ---- */
+:where(html[data-skin="bash"]) .table-wrap {
+  border: 1px solid var(--line-2);
+  border-radius: 0;
+}
+
+:where(html[data-skin="bash"]) .table-wrap.keys {
+  border: 1px solid var(--frame);
+  border-radius: 0;
+}
+
+:where(html[data-skin="bash"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="bash"]) .table-wrap th {
+  white-space: normal;
+  border-bottom: 1px solid var(--frame);
+}
+
+:where(html[data-skin="bash"]) figure {
+  max-width: 100%;
+}
+
+/* ---- Narrow screens ---- */
+@media (max-width: 720px) {
+  :where(html[data-skin="bash"]) .hero, :where(html[data-skin="bash"]) .sheet, :where(html[data-skin="bash"]) .panel, :where(html[data-skin="bash"]) .module-hero {
+    box-shadow: none;
+  }
+  :where(html[data-skin="bash"]) dl.bash-dl > dd {
+    padding-left: 0.85em;
+  }
+}
+

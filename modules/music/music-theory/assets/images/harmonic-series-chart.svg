@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="Harmonic Overtone Series Above C2">
+  <rect width="760" height="300" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="288" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="280" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">The Harmonic (Overtone) Series Above C2 (65.4 Hz)</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Integer multiples f, 2f, 3f… produce the octave, fifth, major triad, and pure ratios vs. 12-TET</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <rect x="34" y="88" width="47" height="140" rx="3" fill="#246b6e" opacity="0.22" stroke="#246b6e" stroke-width="1.5"/>
+  <text x="57.5" y="80" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#246b6e">C2</text>
+  <text x="57.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=1</text>
+  <text x="57.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">1:1</text>
+  <text x="57.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#246b6e">0¢</text>
+  <rect x="93" y="124" width="47" height="104" rx="3" fill="#246b6e" opacity="0.22" stroke="#246b6e" stroke-width="1.5"/>
+  <text x="116.5" y="116" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#246b6e">C3</text>
+  <text x="116.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=2</text>
+  <text x="116.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">2:1</text>
+  <text x="116.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#246b6e">0¢</text>
+  <rect x="152" y="140" width="47" height="88" rx="3" fill="#2e548a" opacity="0.22" stroke="#2e548a" stroke-width="1.5"/>
+  <text x="175.5" y="132" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#2e548a">G3</text>
+  <text x="175.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=3</text>
+  <text x="175.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">3:1</text>
+  <text x="175.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#2e548a">+2¢</text>
+  <rect x="211" y="150" width="47" height="78" rx="3" fill="#246b6e" opacity="0.22" stroke="#246b6e" stroke-width="1.5"/>
+  <text x="234.5" y="142" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#246b6e">C4</text>
+  <text x="234.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=4</text>
+  <text x="234.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">4:1</text>
+  <text x="234.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#246b6e">0¢</text>
+  <rect x="270" y="157" width="47" height="71" rx="3" fill="#b07d24" opacity="0.22" stroke="#b07d24" stroke-width="1.5"/>
+  <text x="293.5" y="149" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#b07d24">E4</text>
+  <text x="293.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=5</text>
+  <text x="293.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">5:1</text>
+  <text x="293.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#b07d24">−14¢</text>
+  <rect x="329" y="163" width="47" height="65" rx="3" fill="#2e548a" opacity="0.22" stroke="#2e548a" stroke-width="1.5"/>
+  <text x="352.5" y="155" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#2e548a">G4</text>
+  <text x="352.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=6</text>
+  <text x="352.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">6:1</text>
+  <text x="352.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#2e548a">+2¢</text>
+  <rect x="388" y="167" width="47" height="61" rx="3" fill="#9e3640" opacity="0.22" stroke="#9e3640" stroke-width="1.5"/>
+  <text x="411.5" y="159" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#9e3640">B♭4*</text>
+  <text x="411.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=7</text>
+  <text x="411.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">7:1</text>
+  <text x="411.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#9e3640">−31¢</text>
+  <rect x="447" y="170" width="47" height="58" rx="3" fill="#246b6e" opacity="0.22" stroke="#246b6e" stroke-width="1.5"/>
+  <text x="470.5" y="162" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#246b6e">C5</text>
+  <text x="470.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=8</text>
+  <text x="470.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">8:1</text>
+  <text x="470.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#246b6e">0¢</text>
+  <rect x="506" y="173" width="47" height="55" rx="3" fill="#3f6e4b" opacity="0.22" stroke="#3f6e4b" stroke-width="1.5"/>
+  <text x="529.5" y="165" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#3f6e4b">D5</text>
+  <text x="529.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=9</text>
+  <text x="529.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">9:1</text>
+  <text x="529.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#3f6e4b">+4¢</text>
+  <rect x="565" y="175" width="47" height="53" rx="3" fill="#b07d24" opacity="0.22" stroke="#b07d24" stroke-width="1.5"/>
+  <text x="588.5" y="167" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#b07d24">E5</text>
+  <text x="588.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=10</text>
+  <text x="588.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">10:1</text>
+  <text x="588.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#b07d24">−14¢</text>
+  <rect x="624" y="177" width="47" height="51" rx="3" fill="#9e3640" opacity="0.22" stroke="#9e3640" stroke-width="1.5"/>
+  <text x="647.5" y="169" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#9e3640">F♯5*</text>
+  <text x="647.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=11</text>
+  <text x="647.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">11:1</text>
+  <text x="647.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#9e3640">−49¢</text>
+  <rect x="683" y="179" width="47" height="49" rx="3" fill="#2e548a" opacity="0.22" stroke="#2e548a" stroke-width="1.5"/>
+  <text x="706.5" y="171" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="12" font-weight="700" fill="#2e548a">G5</text>
+  <text x="706.5" y="246" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#1a1d28">n=12</text>
+  <text x="706.5" y="261" text-anchor="middle" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="9.5" fill="#4c5163">12:1</text>
+  <text x="706.5" y="275" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#2e548a">+2¢</text>
+  <text x="380" y="292" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5" fill="#4c5163">Partials 4–5–6 form a pure Just Major Triad (C–E–G). *Partials 7 and 11 sit noticeably flat of 12-tone equal temperament.</text>
+
+</svg>

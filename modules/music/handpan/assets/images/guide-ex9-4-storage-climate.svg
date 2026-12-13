@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 354" width="760" height="354" role="img" aria-label="Exercise 9.4 Visual: Storage, Humidity &amp; Temperature Safety Audit">
+  <title>Exercise 9.4 Visual: Storage, Humidity &amp; Temperature Safety Audit</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="353" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 9.4 Visual: Storage, Humidity &amp; Temperature Safety Audit</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Keep your handpan breathing, dry, and thermally stable between sessions</text>
+    
+    <rect x="20" y="68" width="350" height="270" rx="8" fill="#e1f3ea" stroke="#257852" stroke-width="1.5"/>
+    <text x="195" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#257852">✓ SAFE STORAGE &amp; CLIMATE</text>
+    <text x="38" y="124" font-size="10" font-weight="700" fill="#19212a">1. Open Breathable Storage</text>
+    <text x="38" y="142" font-size="9.3" fill="#4f5c69">Wall mount, wooden stand, or padded shelf at home.</text>
+    <text x="38" y="172" font-size="10" font-weight="700" fill="#19212a">2. Stable Room Climate</text>
+    <text x="38" y="190" font-size="9.3" fill="#4f5c69">15–26 °C (60–78 °F) and 35–55% relative humidity.</text>
+    <text x="38" y="220" font-size="10" font-weight="700" fill="#19212a">3. Smart Case Travel</text>
+    <text x="38" y="238" font-size="9.3" fill="#4f5c69">Wipe bone-dry first; keep a fresh silica desiccant pack</text>
+    <text x="38" y="254" font-size="9.3" fill="#4f5c69">inside hard shell; unzip immediately upon returning home.</text>
+    <text x="38" y="286" font-size="10" font-weight="700" fill="#19212a">4. Acclimation Window</text>
+    <text x="38" y="304" font-size="9.3" fill="#4f5c69">After cold transit, let pan warm 20 min before playing.</text>
+
+    <rect x="390" y="68" width="350" height="270" rx="8" fill="#fae7e7" stroke="#b83d3d" stroke-width="1.5"/>
+    <text x="565" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#b83d3d">✗ RUST &amp; DETUNING HAZARDS</text>
+    <text x="408" y="124" font-size="10" font-weight="700" fill="#19212a">1. Long-Term Zipped Bag Storage</text>
+    <text x="408" y="142" font-size="9.3" fill="#4f5c69">Traps residual skin moisture → flash rust on nitrided steel.</text>
+    <text x="408" y="172" font-size="10" font-weight="700" fill="#19212a">2. Direct Sun / Parked Car Heat</text>
+    <text x="408" y="190" font-size="9.3" fill="#4f5c69">Steel expands unevenly → audible pitch drift &amp; stress.</text>
+    <text x="408" y="220" font-size="10" font-weight="700" fill="#19212a">3. Coastal Salt Spray &amp; Dew</text>
+    <text x="408" y="238" font-size="9.3" fill="#4f5c69">Beach air corrodes even stainless pans without wiping + oil.</text>
+    <text x="408" y="272" font-size="10" font-weight="700" fill="#19212a">4. Stacking Objects on the Dome</text>
+    <text x="408" y="290" font-size="9.3" fill="#4f5c69">Weight on tonefields permanently dents tuning geometry.</text>
+    
+  </g>
+</svg>

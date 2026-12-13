@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 348" width="760" height="348" role="img" aria-label="Exercise 8.2 Visual: Rolling 6-Note Harp Arpeggios">
+  <title>Exercise 8.2 Visual: Rolling 6-Note Harp Arpeggios</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="347" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 8.2 Visual: Rolling 6-Note Harp Arpeggios</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Roll chords smoothly up and down like a harp so every overtone blooms without metallic clash</text>
+    
+    <rect x="20" y="68" width="230" height="264" rx="8" fill="#f8ece0" stroke="#c87d32" stroke-width="1.4"/>
+    <text x="135" y="90" text-anchor="middle" font-size="11.5" font-weight="800" fill="#7d4916">1. D Minor Roll</text>
+    <circle cx="142" cy="203" r="76" fill="#000000" opacity="0.14"/>
+<circle cx="142" cy="200" r="76" fill="#7f5b37" stroke="#182028" stroke-width="1.5"/>
+<circle cx="142" cy="200" r="71.5" fill="url(#panShell)" stroke="#8898aa" stroke-width="0.9"/>
+<circle cx="142" cy="200" r="68.08" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
+<circle cx="142" cy="200" r="23.880000000000003" fill="none" stroke="#9aa9b8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="142" cy="200" r="19.98" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="1.8"/>
+<circle cx="142" cy="200" r="8.3916" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+<text x="142" y="204" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">D</text>
+<g transform="translate(123.9,243.8) rotate(202.5)">
+<ellipse cx="0" cy="0" rx="16.1" ry="12.2" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.8" ry="4.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="123.9" y="247.3" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">1</text>
+<g transform="translate(160.1,243.8) rotate(157.5)">
+<ellipse cx="0" cy="0" rx="15.4" ry="11.9" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.6" ry="4.3" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="160.1" y="247.3" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">2</text>
+<g transform="translate(98.2,218.1) rotate(247.5)">
+<ellipse cx="0" cy="0" rx="14.5" ry="11.3" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.2" ry="4.1" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="98.2" y="221.6" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">3</text>
+<g transform="translate(185.8,218.1) rotate(112.5)">
+<ellipse cx="0" cy="0" rx="13.8" ry="10.9" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.0" ry="3.9" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="185.8" y="221.6" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">4</text>
+<g transform="translate(98.2,181.9) rotate(292.5)">
+<ellipse cx="0" cy="0" rx="13.2" ry="10.3" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="4.7" ry="3.7" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="98.2" y="185.4" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">5</text>
+<g transform="translate(185.8,181.9) rotate(427.5)">
+<ellipse cx="0" cy="0" rx="12.5" ry="10.0" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="4.5" ry="3.6" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="185.8" y="185.4" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">6</text>
+<g transform="translate(123.9,156.2) rotate(337.5)">
+<ellipse cx="0" cy="0" rx="11.9" ry="9.3" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="4.3" ry="3.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="123.9" y="159.7" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">7</text>
+<g transform="translate(160.1,156.2) rotate(382.5)">
+<ellipse cx="0" cy="0" rx="11.3" ry="9.0" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="4.1" ry="3.2" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="160.1" y="159.7" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">8</text>
+    <text x="135" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.2" font-weight="800" fill="#19212a">D → 4 → 6 → 8 → 6 → 4</text>
+    <text x="135" y="314" text-anchor="middle" font-size="8.8" fill="#4f5c69">6-note waltz / harp wave</text>
+
+    <rect x="265" y="68" width="230" height="264" rx="8" fill="#e7ebf8" stroke="#4a5c9e" stroke-width="1.4"/>
+    <text x="380" y="90" text-anchor="middle" font-size="11.5" font-weight="800" fill="#4a5c9e">2. Bb Major 7 Roll</text>
+    <circle cx="380" cy="203" r="76" fill="#000000" opacity="0.14"/>
+<circle cx="380" cy="200" r="76" fill="#7f5b37" stroke="#182028" stroke-width="1.5"/>
+<circle cx="380" cy="200" r="71.5" fill="url(#panShell)" stroke="#8898aa" stroke-width="0.9"/>
+<circle cx="380" cy="200" r="68.08" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
+<circle cx="380" cy="200" r="23.880000000000003" fill="none" stroke="#9aa9b8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="380" cy="200" r="19.98" fill="url(#dingDome)" stroke="#f5d49c" stroke-width="1.8"/>
+<circle cx="380" cy="200" r="8.3916" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+<text x="380" y="204" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">D</text>
+<g transform="translate(361.9,243.8) rotate(202.5)">
+<ellipse cx="0" cy="0" rx="16.1" ry="12.2" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.8" ry="4.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="361.9" y="247.3" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">1</text>
+<g transform="translate(398.1,243.8) rotate(157.5)">
+<ellipse cx="0" cy="0" rx="15.4" ry="11.9" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.6" ry="4.3" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="398.1" y="247.3" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">2</text>
+<g transform="translate(336.2,218.1) rotate(247.5)">
+<ellipse cx="0" cy="0" rx="14.5" ry="11.3" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.2" ry="4.1" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="336.2" y="221.6" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">3</text>
+<g transform="translate(423.8,218.1) rotate(112.5)">
+<ellipse cx="0" cy="0" rx="13.8" ry="10.9" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.0" ry="3.9" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="423.8" y="221.6" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">4</text>
+<g transform="translate(336.2,181.9) rotate(292.5)">
+<ellipse cx="0" cy="0" rx="13.2" ry="10.3" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="4.7" ry="3.7" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="336.2" y="185.4" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">5</text>
+<g transform="translate(423.8,181.9) rotate(427.5)">
+<ellipse cx="0" cy="0" rx="12.5" ry="10.0" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="4.5" ry="3.6" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="423.8" y="185.4" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">6</text>
+<g transform="translate(361.9,156.2) rotate(337.5)">
+<ellipse cx="0" cy="0" rx="11.9" ry="9.3" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="4.3" ry="3.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="361.9" y="159.7" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">7</text>
+<g transform="translate(398.1,156.2) rotate(382.5)">
+<ellipse cx="0" cy="0" rx="11.3" ry="9.0" fill="url(#tfRight)" stroke="#ffe0a8" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="4.1" ry="3.2" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="398.1" y="159.7" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">8</text>
+    <text x="380" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.2" font-weight="800" fill="#19212a">2 → 4 → 6 → 8 → 6 → 4</text>
+    <text x="380" y="314" text-anchor="middle" font-size="8.8" fill="#4f5c69">Lifting cinematic color</text>
+
+    <rect x="510" y="68" width="230" height="264" rx="8" fill="#e2f3f3" stroke="#1d7a7d" stroke-width="1.4"/>
+    <text x="625" y="90" text-anchor="middle" font-size="11.5" font-weight="800" fill="#1d7a7d">3. A Minor 7 / C Roll</text>
+    <circle cx="618" cy="203" r="76" fill="#000000" opacity="0.14"/>
+<circle cx="618" cy="200" r="76" fill="#7f5b37" stroke="#182028" stroke-width="1.5"/>
+<circle cx="618" cy="200" r="71.5" fill="url(#panShell)" stroke="#8898aa" stroke-width="0.9"/>
+<circle cx="618" cy="200" r="68.08" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
+<circle cx="618" cy="200" r="23.880000000000003" fill="none" stroke="#9aa9b8" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="3 2"/>
+<circle cx="618" cy="200" r="19.98" fill="url(#dingDome)" stroke="#f5d49c" stroke-width="1.8"/>
+<circle cx="618" cy="200" r="8.3916" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+<text x="618" y="204" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">D</text>
+<g transform="translate(599.9,243.8) rotate(202.5)">
+<ellipse cx="0" cy="0" rx="16.1" ry="12.2" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.8" ry="4.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="599.9" y="247.3" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">1</text>
+<g transform="translate(636.1,243.8) rotate(157.5)">
+<ellipse cx="0" cy="0" rx="15.4" ry="11.9" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.6" ry="4.3" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="636.1" y="247.3" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">2</text>
+<g transform="translate(574.2,218.1) rotate(247.5)">
+<ellipse cx="0" cy="0" rx="14.5" ry="11.3" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="5.2" ry="4.1" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="574.2" y="221.6" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">3</text>
+<g transform="translate(661.8,218.1) rotate(112.5)">
+<ellipse cx="0" cy="0" rx="13.8" ry="10.9" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="5.0" ry="3.9" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="661.8" y="221.6" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">4</text>
+<g transform="translate(574.2,181.9) rotate(292.5)">
+<ellipse cx="0" cy="0" rx="13.2" ry="10.3" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="4.7" ry="3.7" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="574.2" y="185.4" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">5</text>
+<g transform="translate(661.8,181.9) rotate(427.5)">
+<ellipse cx="0" cy="0" rx="12.5" ry="10.0" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="4.5" ry="3.6" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="661.8" y="185.4" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">6</text>
+<g transform="translate(599.9,156.2) rotate(337.5)">
+<ellipse cx="0" cy="0" rx="11.9" ry="9.3" fill="url(#tfLeft)" stroke="#9cf0f2" stroke-width="2.0"/>
+<ellipse cx="0" cy="0" rx="4.3" ry="3.4" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="599.9" y="159.7" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">7</text>
+<g transform="translate(636.1,156.2) rotate(382.5)">
+<ellipse cx="0" cy="0" rx="11.3" ry="9.0" fill="url(#tfIdle)" stroke="#7e8f9f" stroke-width="1.3"/>
+<ellipse cx="0" cy="0" rx="4.1" ry="3.2" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.24" stroke-width="0.7"/>
+</g>
+<text x="636.1" y="159.7" text-anchor="middle" font-size="9" font-weight="800" fill="#ffffff">8</text>
+    <text x="625" y="294" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.2" font-weight="800" fill="#19212a">1 → 3 → 5 → 7 → 5 → 3</text>
+    <text x="625" y="314" text-anchor="middle" font-size="8.8" fill="#4f5c69">Mirror left-side cascade</text>
+    
+  </g>
+</svg>

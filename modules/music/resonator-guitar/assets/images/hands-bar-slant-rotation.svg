@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" width="780" height="360" role="img" aria-label="Left-Hand Finger Rotation for Forward and Reverse Steel-Bar Slants">
+  <title>Left-Hand Finger Rotation for Forward and Reverse Steel-Bar Slants</title>
+  <defs>
+    <linearGradient id="hAlum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7fa"/>
+      <stop offset="50%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#96a0ac"/>
+    </linearGradient>
+    <linearGradient id="hBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c478"/>
+      <stop offset="50%" stop-color="#c95e1a"/>
+      <stop offset="100%" stop-color="#873c0d"/>
+    </linearGradient>
+    <linearGradient id="hWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="779" height="359" rx="10" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1d1619">
+    <rect x="1" y="1" width="778" height="52" rx="9" fill="#221a1e"/>
+<rect x="1" y="42" width="778" height="11" fill="#221a1e"/>
+<rect x="1" y="51" width="778" height="3" fill="#c95e1a"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#fdf6ec">Exercises 8.3 &amp; 8.4 Visual: How Your Left Hand Pivots the Steel Bar for Slants</text>
+<text x="20" y="43" font-size="11.5" fill="#d4c3b6">Steer slants gently with your thumb and middle finger while keeping your index finger relaxed on top</text>
+
+        <rect x="20" y="68" width="236" height="272" rx="8" fill="#e2edf7" stroke="#3b6594" stroke-width="1.5"/>
+        <text x="138" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#3b6594">1. Straight Bar (0°)</text>
+        <text x="138" y="105" text-anchor="middle" font-size="9.2" fill="#57484f">Major chords: I (0), IV (5), V (7)</text>
+        <rect x="34" y="116" width="208" height="136" rx="6" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+        <line x1="78" y1="126" x2="78" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="138" y1="126" x2="138" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="198" y1="126" x2="198" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="46" y1="142" x2="230" y2="142" stroke="#3b6594" stroke-width="1.20"/><line x1="46" y1="168" x2="230" y2="168" stroke="#3b6594" stroke-width="1.48"/><line x1="46" y1="194" x2="230" y2="194" stroke="#3b6594" stroke-width="1.76"/><line x1="46" y1="220" x2="230" y2="220" stroke="#3b6594" stroke-width="2.04"/>
+        <g transform="translate(138, 181) rotate(0)">
+          <rect x="-13" y="-50" width="26" height="100" rx="8" fill="url(#hAlum)" stroke="#1d1619" stroke-width="1.8"/>
+          <rect x="-8" y="-26" width="16" height="52" rx="6" fill="#3b6594" opacity="0.88"/>
+          <text x="0" y="3" text-anchor="middle" font-size="8.2" font-weight="700" fill="#fff">IND</text>
+          <!-- Thumb on bass/heel side (bottom-left), Middle on treble/tip side (top-right) -->
+          <circle cx="-18" cy="28" r="8.5" fill="#3b6594" stroke="#fff" stroke-width="1.2"/>
+          <text x="-18" y="31" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">T</text>
+          <circle cx="18" cy="-24" r="8.5" fill="#3b6594" stroke="#fff" stroke-width="1.2"/>
+          <text x="18" y="-21" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">M</text>
+        </g>
+        <text x="138" y="246" text-anchor="middle" font-size="8.5" font-weight="700" fill="#3b6594">Nut ←  90° Square  → Bridge</text><text x="36" y="274" font-size="9.5" font-weight="700" fill="#1d1619">• Parallel to fret wire</text><text x="36" y="292" font-size="9.4" fill="#57484f">• All 6 strings ring in tune</text><text x="36" y="312" font-size="9.5" font-weight="700" fill="#3b6594">Thumb &amp; Middle aligned</text>
+        <rect x="272" y="68" width="236" height="272" rx="8" fill="#fbead8" stroke="#c95e1a" stroke-width="1.5"/>
+        <text x="390" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#c95e1a">2. Forward Slant (Tip UP)</text>
+        <text x="390" y="105" text-anchor="middle" font-size="9.2" fill="#57484f">Ex 8.3: Maj 3rds (3–4), D (2–3–4)</text>
+        <rect x="286" y="116" width="208" height="136" rx="6" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+        <line x1="330" y1="126" x2="330" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="390" y1="126" x2="390" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="450" y1="126" x2="450" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="298" y1="142" x2="482" y2="142" stroke="#3b6594" stroke-width="1.20"/><line x1="298" y1="168" x2="482" y2="168" stroke="#3b6594" stroke-width="1.48"/><line x1="298" y1="194" x2="482" y2="194" stroke="#3b6594" stroke-width="1.76"/><line x1="298" y1="220" x2="482" y2="220" stroke="#3b6594" stroke-width="2.04"/>
+        <g transform="translate(390, 181) rotate(18)">
+          <rect x="-13" y="-50" width="26" height="100" rx="8" fill="url(#hAlum)" stroke="#1d1619" stroke-width="1.8"/>
+          <rect x="-8" y="-26" width="16" height="52" rx="6" fill="#c95e1a" opacity="0.88"/>
+          <text x="0" y="3" text-anchor="middle" font-size="8.2" font-weight="700" fill="#fff">IND</text>
+          <!-- Thumb on bass/heel side (bottom-left), Middle on treble/tip side (top-right) -->
+          <circle cx="-18" cy="28" r="8.5" fill="#3b6594" stroke="#fff" stroke-width="1.2"/>
+          <text x="-18" y="31" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">T</text>
+          <circle cx="18" cy="-24" r="8.5" fill="#3b6594" stroke="#fff" stroke-width="1.2"/>
+          <text x="18" y="-21" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">M</text>
+        </g>
+        <line x1="404" y1="128" x2="434" y2="128" stroke="#c95e1a" stroke-width="2.4"/><polygon points="430,123 440,128 430,133" fill="#c95e1a"/><line x1="376" y1="238" x2="346" y2="238" stroke="#c95e1a" stroke-width="2.4"/><polygon points="350,233 340,238 350,243" fill="#c95e1a"/><text x="288" y="274" font-size="9.5" font-weight="700" fill="#1d1619">• Push TIP forward (toward bridge)</text><text x="288" y="292" font-size="9.4" fill="#57484f">• Pull HEEL slightly back with Thumb</text><text x="288" y="312" font-size="9.5" font-weight="700" fill="#c95e1a">Unlocks 3-string D major!</text>
+        <rect x="524" y="68" width="236" height="272" rx="8" fill="#dcf2ef" stroke="#177c72" stroke-width="1.5"/>
+        <text x="642" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#177c72">3. Reverse Slant (Tip BACK)</text>
+        <text x="642" y="105" text-anchor="middle" font-size="9.2" fill="#57484f">Ex 8.4: Minors (2–1, 5–4) &amp; D7</text>
+        <rect x="538" y="116" width="208" height="136" rx="6" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+        <line x1="582" y1="126" x2="582" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="642" y1="126" x2="642" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="702" y1="126" x2="702" y2="236" stroke="#858f9b" stroke-width="1.6"/><line x1="550" y1="142" x2="734" y2="142" stroke="#3b6594" stroke-width="1.20"/><line x1="550" y1="168" x2="734" y2="168" stroke="#3b6594" stroke-width="1.48"/><line x1="550" y1="194" x2="734" y2="194" stroke="#3b6594" stroke-width="1.76"/><line x1="550" y1="220" x2="734" y2="220" stroke="#3b6594" stroke-width="2.04"/>
+        <g transform="translate(642, 181) rotate(-18)">
+          <rect x="-13" y="-50" width="26" height="100" rx="8" fill="url(#hAlum)" stroke="#1d1619" stroke-width="1.8"/>
+          <rect x="-8" y="-26" width="16" height="52" rx="6" fill="#177c72" opacity="0.88"/>
+          <text x="0" y="3" text-anchor="middle" font-size="8.2" font-weight="700" fill="#fff">IND</text>
+          <!-- Thumb on bass/heel side (bottom-left), Middle on treble/tip side (top-right) -->
+          <circle cx="-18" cy="28" r="8.5" fill="#3b6594" stroke="#fff" stroke-width="1.2"/>
+          <text x="-18" y="31" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">T</text>
+          <circle cx="18" cy="-24" r="8.5" fill="#3b6594" stroke="#fff" stroke-width="1.2"/>
+          <text x="18" y="-21" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">M</text>
+        </g>
+        <line x1="628" y1="128" x2="598" y2="128" stroke="#177c72" stroke-width="2.4"/><polygon points="602,123 592,128 602,133" fill="#177c72"/><line x1="656" y1="238" x2="686" y2="238" stroke="#177c72" stroke-width="2.4"/><polygon points="682,233 692,238 682,243" fill="#177c72"/><text x="540" y="274" font-size="9.5" font-weight="700" fill="#1d1619">• Pull TIP back (toward nut)</text><text x="540" y="292" font-size="9.4" fill="#57484f">• Push HEEL forward with Thumb</text><text x="540" y="312" font-size="9.5" font-weight="700" fill="#177c72">Unlocks Am, Cm, Em &amp; D7!</text>
+  </g>
+</svg>

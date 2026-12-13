@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" role="img" aria-label="Chromatic Scale Fingerings for Piano and CBA">
+  <title>Chromatic Scale Fingerings for Piano and CBA</title>
+  <rect x="0.5" y="0.5" width="799" height="359" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="798" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="798" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="798" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Exercises 7.1–7.3 Visual: Chromatic Scale Fingerings (Piano vs. C/B-System CBA)</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Keep right wrist straight and bellows pressure completely even while crossing fingers smoothly</text>
+<rect x="20" y="70" width="372" height="270" rx="8" fill="#fae8eb" stroke="#a8263b" stroke-width="1.5"/>
+<text x="206" y="94" text-anchor="middle" font-size="12.5" font-weight="700" fill="#a8263b">1. Piano Accordion: C &amp; G Major Scales</text>
+<rect x="34" y="106" width="344" height="106" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<rect x="46" y="122" width="34" height="58" rx="4" fill="#ffffff" stroke="#1c161e" stroke-width="1.1"/>
+<text x="63" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#1c161e">C</text>
+<text x="63" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">1</text>
+<rect x="86" y="122" width="34" height="58" rx="4" fill="#ffffff" stroke="#1c161e" stroke-width="1.1"/>
+<text x="103" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#1c161e">D</text>
+<text x="103" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">2</text>
+<rect x="126" y="122" width="34" height="58" rx="4" fill="#ffffff" stroke="#1c161e" stroke-width="1.1"/>
+<text x="143" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#1c161e">E</text>
+<text x="143" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">3</text>
+<rect x="166" y="122" width="34" height="58" rx="4" fill="#fae8eb" stroke="#a8263b" stroke-width="2"/>
+<text x="183" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#1c161e">F</text>
+<text x="183" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a8263b">1*</text>
+<rect x="206" y="122" width="34" height="58" rx="4" fill="#ffffff" stroke="#1c161e" stroke-width="1.1"/>
+<text x="223" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#1c161e">G</text>
+<text x="223" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">2</text>
+<rect x="246" y="122" width="34" height="58" rx="4" fill="#ffffff" stroke="#1c161e" stroke-width="1.1"/>
+<text x="263" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#1c161e">A</text>
+<text x="263" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">3</text>
+<rect x="286" y="122" width="34" height="58" rx="4" fill="#ffffff" stroke="#1c161e" stroke-width="1.1"/>
+<text x="303" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#1c161e">B</text>
+<text x="303" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">4</text>
+<rect x="326" y="122" width="34" height="58" rx="4" fill="#ffffff" stroke="#1c161e" stroke-width="1.1"/>
+<text x="343" y="144" text-anchor="middle" font-size="11" font-weight="700" fill="#1c161e">C</text>
+<text x="343" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d5284">5</text>
+<text x="206" y="200" text-anchor="middle" font-size="8.8" font-weight="700" fill="#a8263b">*Tuck Thumb (1) smoothly under Finger 3 on E → F!</text>
+<text x="36" y="236" font-size="9.5" font-weight="700" fill="#1c161e">Piano Drill Targets (Ex 7.1–7.3):</text>
+<text x="36" y="255" font-size="9.2" fill="#1c161e">• C Major: 1-2-3-[1]-2-3-4-5 up, 5-4-3-2-1-[3]-2-1 down.</text>
+<text x="36" y="273" font-size="9.2" fill="#1c161e">• G Major: same fingering, raising F → F# (4th finger on F#).</text>
+<text x="36" y="291" font-size="9.2" fill="#1c161e">• F Major: 1-2-3-4-[1]-2-3-4 (avoid thumb on black Bb key!).</text>
+<text x="36" y="312" font-size="9.2" font-weight="700" fill="#a8263b">• Watch elbow: never let wrist collapse downward!</text>
+<rect x="408" y="70" width="372" height="270" rx="8" fill="#e4eef9" stroke="#2d5284" stroke-width="1.5"/>
+<text x="594" y="94" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2d5284">2. CBA (C- &amp; B-System): Diagonal 3-Row Scale</text>
+<rect x="422" y="106" width="344" height="106" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<circle cx="446" cy="136" r="14" fill="#2d5284" stroke="#2d5284" stroke-width="1.5"/>
+<text x="446" y="140" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">C</text>
+<text x="446" y="204" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2d5284">f.2</text>
+<circle cx="487" cy="176" r="14" fill="#fffdf8" stroke="#2d5284" stroke-width="1.5"/>
+<text x="487" y="180" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">D</text>
+<text x="487" y="204" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2d5284">f.3</text>
+<circle cx="528" cy="156" r="14" fill="#fffdf8" stroke="#2d5284" stroke-width="1.5"/>
+<text x="528" y="160" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">E</text>
+<text x="528" y="204" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2d5284">f.4</text>
+<circle cx="569" cy="176" r="14" fill="#fffdf8" stroke="#2d5284" stroke-width="1.5"/>
+<text x="569" y="180" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">F</text>
+<text x="569" y="204" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2d5284">f.2</text>
+<circle cx="610" cy="156" r="14" fill="#fffdf8" stroke="#2d5284" stroke-width="1.5"/>
+<text x="610" y="160" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">G</text>
+<text x="610" y="204" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2d5284">f.3</text>
+<circle cx="651" cy="136" r="14" fill="#fffdf8" stroke="#2d5284" stroke-width="1.5"/>
+<text x="651" y="140" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">A</text>
+<text x="651" y="204" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2d5284">f.4</text>
+<circle cx="692" cy="176" r="14" fill="#fffdf8" stroke="#2d5284" stroke-width="1.5"/>
+<text x="692" y="180" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c161e">B</text>
+<text x="692" y="204" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2d5284">f.5</text>
+<circle cx="733" cy="136" r="14" fill="#2d5284" stroke="#2d5284" stroke-width="1.5"/>
+<text x="733" y="140" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">C</text>
+<text x="733" y="204" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2d5284">f.2</text>
+<text x="424" y="236" font-size="9.5" font-weight="700" fill="#1c161e">CBA Isomorphic Transposition Drill (Ex 7.3):</text>
+<text x="424" y="255" font-size="9.2" fill="#1c161e">• C-System: Play C Maj (R1-R3-R2-R3-R2-R1-R3-R1).</text>
+<text x="424" y="273" font-size="9.2" fill="#1c161e">• Shift hand DOWN 1 button → instant Eb Major (same shape!).</text>
+<text x="424" y="291" font-size="9.2" fill="#1c161e">• Shift INWARD 1 row (5-row) → instant C# / G Major!</text>
+<text x="424" y="312" font-size="9.2" font-weight="700" fill="#2d5284">• B-System: Mirror rows (R3-R1-R2-R1-R2-R3-R1-R3).</text>
+  </g>
+</svg>

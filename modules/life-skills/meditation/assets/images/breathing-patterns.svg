@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 398" width="780" height="398" role="img" aria-label="Structured Breathing Waveforms: Cyclic Sighing, Box Breathing, and Extended Exhale">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="396" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">Evidence-Based Structured Breathing Waveforms</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">Intentional pacing for autonomic downregulation (Balban et al., 2023; slow-breathing physiology)</text>
+
+  <!-- Row 1: Cyclic Sighing -->
+  <rect x="28" y="78" width="724" height="90" rx="10" fill="#e5efe9" stroke="#4a735c" stroke-width="1.8"/>
+  <text x="48" y="104" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#274736">Cyclic Sighing (Physiological Sigh)</text>
+  <text x="48" y="124" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#324a3c">Double nasal inhale (deep + top-off)</text>
+  <text x="48" y="142" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#324a3c">then long, slow sighing exhale.</text>
+  <polyline points="310,152 385,112 400,119 428,100 605,152 685,112 700,119 728,102" fill="none" stroke="#2f6647" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="342" y="102" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#2f6647">Inhale 1</text>
+  <text x="436" y="96" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#2f6647">+ Top-off</text>
+  <text x="486" y="160" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#2f6647">Long, Slow Exhale</text>
+
+  <!-- Row 2: Box Breathing -->
+  <rect x="28" y="182" width="724" height="90" rx="10" fill="#e6eff3" stroke="#3d6b7a" stroke-width="1.8"/>
+  <text x="48" y="208" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#244854">Box Breathing (4 – 4 – 4 – 4)</text>
+  <text x="48" y="228" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#2c414a">Equal inhale, hold, exhale, hold.</text>
+  <text x="48" y="246" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#2c414a">Steadies focus under high pressure.</text>
+  <polyline points="310,252 385,202 460,202 535,252 610,252 685,202 728,202" fill="none" stroke="#2f5d6e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="318" y="218" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#2f5d6e">In 4s</text>
+  <text x="406" y="196" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#2f5d6e">Hold 4s</text>
+  <text x="514" y="218" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#2f5d6e">Out 4s</text>
+  <text x="556" y="266" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#2f5d6e">Hold 4s</text>
+
+  <!-- Row 3: Extended Exhale -->
+  <rect x="28" y="286" width="724" height="90" rx="10" fill="#f3eee0" stroke="#8a6d3b" stroke-width="1.8"/>
+  <text x="48" y="312" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#5e4822">Extended-Exhale Breathing (4 – 6 or 4 – 8)</text>
+  <text x="48" y="332" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#473a22">No breath holds; exhale 1.5–2× longer</text>
+  <text x="48" y="350" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#473a22">than inhale for gentle vagal calming.</text>
+  <path d="M 310 356 C 345 356, 360 306, 395 306 C 445 306, 495 356, 555 356 C 590 356, 605 306, 640 306 C 680 306, 705 340, 728 352" fill="none" stroke="#785d2e" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="346" y="301" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#785d2e">In 4s</text>
+  <text x="476" y="370" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#785d2e">Gentle Exhale 6–8s</text>
+
+</svg>

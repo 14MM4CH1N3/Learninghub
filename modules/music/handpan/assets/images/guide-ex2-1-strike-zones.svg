@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 368" width="760" height="368" role="img" aria-label="Exercise 2.1 Visual: Tonefield Strike Zone Bullseye">
+  <title>Exercise 2.1 Visual: Tonefield Strike Zone Bullseye</title>
+  
+  <defs>
+    <radialGradient id="panShell" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#607082"/>
+      <stop offset="48%" stop-color="#3a4756"/>
+      <stop offset="86%" stop-color="#252f3a"/>
+      <stop offset="100%" stop-color="#182028"/>
+    </radialGradient>
+    <radialGradient id="panBronze" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e3a864"/>
+      <stop offset="55%" stop-color="#b66e2a"/>
+      <stop offset="100%" stop-color="#6e3d11"/>
+    </radialGradient>
+    <radialGradient id="dingDome" cx="38%" cy="35%" r="68%">
+      <stop offset="0%" stop-color="#f2c484"/>
+      <stop offset="52%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#754314"/>
+    </radialGradient>
+    <radialGradient id="tfIdle" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#4e5e70"/>
+      <stop offset="72%" stop-color="#354250"/>
+      <stop offset="100%" stop-color="#27313d"/>
+    </radialGradient>
+    <radialGradient id="tfLeft" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5ac4c7"/>
+      <stop offset="68%" stop-color="#1d7a7d"/>
+      <stop offset="100%" stop-color="#125052"/>
+    </radialGradient>
+    <radialGradient id="tfRight" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f2b86d"/>
+      <stop offset="68%" stop-color="#c87d32"/>
+      <stop offset="100%" stop-color="#874d17"/>
+    </radialGradient>
+    <radialGradient id="tfBoth" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#b08cc9"/>
+      <stop offset="68%" stop-color="#7c4e96"/>
+      <stop offset="100%" stop-color="#4d2d61"/>
+    </radialGradient>
+    <linearGradient id="steelSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e7f91"/>
+      <stop offset="50%" stop-color="#3b4857"/>
+      <stop offset="100%" stop-color="#1e2731"/>
+    </linearGradient>
+    <marker id="arrBronze" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#c87d32"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1d7a7d"/>
+    </marker>
+    <marker id="arrInk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#19212a"/>
+    </marker>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="759" height="367" rx="10" fill="#faf8f4" stroke="#d8cfc2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#19212a">
+    
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#161d26"/>
+    <rect x="1" y="42" width="758" height="11" fill="#161d26"/>
+    <rect x="1" y="51" width="758" height="3" fill="#c87d32"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#f8f4ec">Exercise 2.1 Visual: Tonefield Strike Zone Bullseye</text>
+    <text x="20" y="42" font-size="11" fill="#c9d2dc">Move outward from dimple to interstitial steel in 4 taps to hear how position shapes timbre</text>
+    
+    <rect x="20" y="68" width="420" height="284" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <text x="230" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#19212a">Four Target Zones on Note 1 (or Any Low Tonefield)</text>
+    <!-- Interstitial background -->
+    <rect x="44" y="106" width="372" height="226" rx="12" fill="#2e3a47" stroke="#647485" stroke-width="2"/>
+    <!-- Tonefield oval -->
+    <ellipse cx="230" cy="218" rx="132" ry="76" fill="url(#tfIdle)" stroke="#9fb1c2" stroke-width="2.5"/>
+    <!-- Sweet Spot Ring -->
+    <ellipse cx="230" cy="218" rx="92" ry="52" fill="none" stroke="#f2c484" stroke-width="3" stroke-dasharray="7 4"/>
+    <!-- Dimple -->
+    <ellipse cx="230" cy="218" rx="38" ry="22" fill="url(#dingDome)" stroke="#ffffff" stroke-width="1.8"/>
+
+    <!-- Numbered strike dots A, B, C, D -->
+    <circle cx="230" cy="218" r="13" fill="#7d4916" stroke="#ffffff" stroke-width="2"/>
+    <text x="230" y="222" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">A</text>
+
+    <circle cx="298" cy="218" r="14" fill="#257852" stroke="#ffffff" stroke-width="2.2"/>
+    <text x="298" y="222" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">B</text>
+
+    <circle cx="230" cy="148" r="13" fill="#4a5c9e" stroke="#ffffff" stroke-width="2"/>
+    <text x="230" y="152" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">C</text>
+
+    <circle cx="80" cy="144" r="13" fill="#864c7a" stroke="#ffffff" stroke-width="2"/>
+    <text x="80" y="148" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff">D</text>
+
+    <!-- Right descriptions -->
+    <rect x="456" y="68" width="284" height="284" rx="8" fill="#ffffff" stroke="#d8cfc2" stroke-width="1.2"/>
+    <text x="598" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#19212a">Listen &amp; Compare Each Zone</text>
+
+    <rect x="470" y="104" width="256" height="54" rx="6" fill="#f8ece0" stroke="#c87d32"/>
+    <text x="482" y="122" font-size="10" font-weight="800" fill="#7d4916">A — Dimple Center</text>
+    <text x="482" y="138" font-size="9" fill="#19212a">Deep, warm fundamental; slightly softer high</text>
+    <text x="482" y="150" font-size="9" fill="#19212a">overtones. Great for soft mellow passages.</text>
+
+    <rect x="470" y="166" width="256" height="54" rx="6" fill="#e1f3ea" stroke="#257852"/>
+    <text x="482" y="184" font-size="10" font-weight="800" fill="#257852">B — Sweet Spot Border (Primary!)</text>
+    <text x="482" y="200" font-size="9" fill="#19212a">Gold ring just outside dimple: maximum</text>
+    <text x="482" y="212" font-size="9" fill="#19212a">projection, balanced 1:2:3 bloom &amp; sustain.</text>
+
+    <rect x="470" y="228" width="256" height="52" rx="6" fill="#e7ebf8" stroke="#4a5c9e"/>
+    <text x="482" y="246" font-size="10" font-weight="800" fill="#4a5c9e">C — Outer Tonefield Edge / Shoulder</text>
+    <text x="482" y="262" font-size="9" fill="#19212a">Brighter, more shimmering octave &amp; fifth;</text>
+    <text x="482" y="274" font-size="9" fill="#19212a">less bass fundamental.</text>
+
+    <rect x="470" y="288" width="256" height="52" rx="6" fill="#f4e8f2" stroke="#864c7a"/>
+    <text x="482" y="306" font-size="10" font-weight="800" fill="#864c7a">D — Interstitial Steel (Outside Oval)</text>
+    <text x="482" y="322" font-size="9" fill="#19212a">Dry percussive click — zero melodic pitch.</text>
+    <text x="482" y="334" font-size="9" fill="#19212a">Used for ghost notes, Taks, and Slaps.</text>
+    
+  </g>
+</svg>

@@ -1,0 +1,339 @@
+/* The look of powershell, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="powershell"> is set. */
+/* ------------------------------------------------------------------------------------------
+   PowerShell 7.6 module theme: Windows Terminal PowerShell / Microsoft Fluent UI.
+   - Dark mode: Iconic PowerShell midnight-cobalt console (#012456 / #0b1d36) with Fluent
+     azure blue accents (#0178d4 / #5cb3ff) and crisp PSReadLine-inspired code panels.
+   - Light mode: Clean Microsoft Learn / Fluent daylight palette with matching ice-blue
+     --rail sidebar tokens that follow the Dark mode toggle cleanly.
+   - Modern Fluent geometry: soft 6px radii, subtle 1px borders and elevation, smooth
+     progress bars (replacing base 3px offset shadows and stepped bars), and converted-docs
+     layout safeguards for tables, figures, and Microsoft Learn admonitions.
+   ------------------------------------------------------------------------------------------ */
+
+html[data-skin="powershell"] {
+  color-scheme: dark;
+  --display: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: "Cascadia Mono", "Cascadia Code", Consolas, "Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --check-a: #061326;
+  --check-b: #061326;
+  --sheet: #0b1d36;
+  --band: #10284a;
+  --ink: #e6f0fa;
+  --ink-2: #a4bed8;
+  --ink-3: #7595b8;
+  --line: #1c3a63;
+  --line-2: #2c558c;
+  --link: #5cb3ff;
+  --focus: #7dc4ff;
+  --key-bg: #132d52;
+  --key-edge: #3b6ca8;
+  --mark: #4c4314;
+  --frame: #254b7c;
+  --rail: #040d1b;
+  --rail-2: #0d213d;
+  --rail-ink: #e6f0fa;
+  --rail-ink-2: #8fb0d4;
+  --rail-line: #1a355c;
+  --mat-a: #0f2442;
+  --mat-b: #163157;
+  --icon-bg: transparent;
+  --ok: #5cd68d;
+  --hue: #0178d4;
+  --ps-code-bg: #04152e;
+  --ps-code-border: #1e4b85;
+  --ps-console-bar: #0178d4;
+  --ps-shadow: 0 2px 10px rgba(0, 7, 20, 0.42);
+  --ps-admon-note: #2b88d8;
+  --ps-admon-tip: #2fa86e;
+  --ps-admon-important: #9b6dff;
+  --ps-admon-warning: #e0a82e;
+  --ps-admon-caution: #e05a5a;
+}
+
+html[data-skin="powershell"][data-theme="light"] {
+  color-scheme: light;
+  --check-a: #edf3fa;
+  --check-b: #edf3fa;
+  --sheet: #ffffff;
+  --band: #f3f7fc;
+  --ink: #10243d;
+  --ink-2: #3b5573;
+  --ink-3: #5b7491;
+  --line: #d4e2f0;
+  --line-2: #adc4dc;
+  --link: #005a9e;
+  --focus: #005a9e;
+  --key-bg: #ebf2fa;
+  --key-edge: #8aa8c7;
+  --mark: #ffe680;
+  --frame: #b5cbe0;
+  --rail: #e3eef9;
+  --rail-2: #d2e3f5;
+  --rail-ink: #10243d;
+  --rail-ink-2: #375270;
+  --rail-line: #b4cde6;
+  --mat-a: #ffffff;
+  --mat-b: #e6eff8;
+  --icon-bg: transparent;
+  --ok: #107c41;
+  --hue: #0178d4;
+  --ps-code-bg: #f4f8fc;
+  --ps-code-border: #c3d7ec;
+  --ps-console-bar: #0178d4;
+  --ps-shadow: 0 2px 8px rgba(16, 36, 61, 0.08);
+  --ps-admon-note: #0067b8;
+  --ps-admon-tip: #107c41;
+  --ps-admon-important: #6b47c6;
+  --ps-admon-warning: #b07400;
+  --ps-admon-caution: #c42b1c;
+}
+
+@media print {
+  html[data-skin="powershell"] {
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f5f7fa;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #888888;
+    --link: #000000;
+    --frame: #333333;
+    --rail: #ffffff;
+    --rail-2: #f0f0f0;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #aaaaaa;
+    --ps-code-bg: #f6f8fa;
+    --ps-code-border: #cccccc;
+    --ps-shadow: none;
+  }
+}
+
+/* ---- Clean Fluent UI typography ---- */
+:where(html[data-skin="powershell"]) body {
+  font-family: var(--display);
+  font-size: 0.98rem;
+  line-height: 1.68;
+}
+
+:where(html[data-skin="powershell"]) h1, :where(html[data-skin="powershell"]) h2, :where(html[data-skin="powershell"]) h3, :where(html[data-skin="powershell"]) h4, :where(html[data-skin="powershell"]) h5, :where(html[data-skin="powershell"]) h6 {
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+:where(html[data-skin="powershell"]) .page-title, :where(html[data-skin="powershell"]) .sheet h1, :where(html[data-skin="powershell"]) .hero h1 {
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+}
+
+:where(html[data-skin="powershell"]) .nav-pages a, :where(html[data-skin="powershell"]) .nav-sub a, :where(html[data-skin="powershell"]) .nav-extra, :where(html[data-skin="powershell"]) .nav-part, :where(html[data-skin="powershell"]) .btn small, :where(html[data-skin="powershell"]) .lesson-row .meta, :where(html[data-skin="powershell"]) .module-link small, :where(html[data-skin="powershell"]) .r-title {
+  font-family: var(--display);
+}
+
+:where(html[data-skin="powershell"]) code, :where(html[data-skin="powershell"]) pre, :where(html[data-skin="powershell"]) kbd, :where(html[data-skin="powershell"]) .k-keys code {
+  font-family: var(--mono);
+}
+
+/* ---- Modern Fluent / Windows Terminal geometry (override base 3px offset shadows) ---- */
+:where(html[data-skin="powershell"]) .canvas {
+  background-image: none;
+  background-color: var(--check-a);
+}
+
+:where(html[data-skin="powershell"]) .sheet, :where(html[data-skin="powershell"]) .card, :where(html[data-skin="powershell"]) .item, :where(html[data-skin="powershell"]) .start-card, :where(html[data-skin="powershell"]) .hero, :where(html[data-skin="powershell"]) .panel, :where(html[data-skin="powershell"]) .practice, :where(html[data-skin="powershell"]) .callout, :where(html[data-skin="powershell"]) .modal-card {
+  border-width: 1px;
+  border-color: var(--frame);
+  border-radius: 8px;
+  box-shadow: var(--ps-shadow);
+}
+
+:where(html[data-skin="powershell"]) .sheet {
+  border-top: 3px solid var(--ps-console-bar);
+}
+
+:where(html[data-skin="powershell"]) .emblem, :where(html[data-skin="powershell"]) .emblem-box, :where(html[data-skin="powershell"]) .hero-emblem, :where(html[data-skin="powershell"]) .emblem-img {
+  box-shadow: none;
+  border: 0;
+  background: transparent;
+}
+
+:where(html[data-skin="powershell"]) .btn, :where(html[data-skin="powershell"]) button.btn, :where(html[data-skin="powershell"]) a.btn, :where(html[data-skin="powershell"]) .btn.primary, :where(html[data-skin="powershell"]) .mark-btn {
+  border-width: 1px;
+  border-radius: 6px;
+  box-shadow: none;
+  font-weight: 600;
+}
+
+:where(html[data-skin="powershell"]) .btn:hover, :where(html[data-skin="powershell"]) button.btn:hover, :where(html[data-skin="powershell"]) a.btn:hover {
+  transform: none;
+  filter: brightness(1.06);
+}
+
+:where(html[data-skin="powershell"]) .chip {
+  border-width: 1px;
+  border-radius: 5px;
+  box-shadow: none;
+}
+
+/* Smooth Fluent progress bars (no stepped pixel ::after overlay) */
+:where(html[data-skin="powershell"]) .bar {
+  border-width: 1px;
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+:where(html[data-skin="powershell"]) .bar::after {
+  display: none;
+}
+
+:where(html[data-skin="powershell"]) .bar > i {
+  border-radius: 999px;
+}
+
+/* Exercise grid squares: crisp rounded tiles */
+:where(html[data-skin="powershell"]) .grid-sq, :where(html[data-skin="powershell"]) .sq {
+  border-radius: 3px;
+}
+
+/* ---- PowerShell console code blocks & inline code ---- */
+:where(html[data-skin="powershell"]) pre {
+  background: var(--ps-code-bg);
+  border: 1px solid var(--ps-code-border);
+  border-left: 3px solid var(--ps-console-bar);
+  border-radius: 6px;
+  padding: 0.9rem 1.05rem;
+  overflow-x: auto;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+:where(html[data-skin="powershell"]) pre code {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+:where(html[data-skin="powershell"]) :not(pre) > code {
+  background: var(--band);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.1em 0.36em;
+  font-size: 0.88em;
+}
+
+:where(html[data-skin="powershell"]) kbd {
+  border-radius: 4px;
+  border-width: 1px;
+  box-shadow: inset 0 -1px 0 var(--key-edge);
+}
+
+/* ---- Guide callouts (Start from / Check) ---- */
+:where(html[data-skin="powershell"]) .startfrom {
+  background: var(--band);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--hue);
+  border-radius: 6px;
+  padding: 0.65rem 0.9rem;
+}
+
+:where(html[data-skin="powershell"]) .check {
+  background: var(--band);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--ok);
+  border-radius: 6px;
+  padding: 0.65rem 0.9rem;
+}
+
+/* ---- Microsoft Learn admonitions (never using reserved .tip class) ---- */
+:where(html[data-skin="powershell"]) .admonition {
+  margin: 1.1rem 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--ps-admon-note);
+  border-radius: 6px;
+  background: var(--band);
+}
+
+:where(html[data-skin="powershell"]) .admonition > .admonition-title {
+  margin: 0 0 0.4rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ps-admon-note);
+}
+
+:where(html[data-skin="powershell"]) .admonition > :last-child {
+  margin-bottom: 0;
+}
+
+:where(html[data-skin="powershell"]) .admonition-tip {
+  border-left-color: var(--ps-admon-tip);
+}
+:where(html[data-skin="powershell"]) .admonition-tip > .admonition-title {
+  color: var(--ps-admon-tip);
+}
+
+:where(html[data-skin="powershell"]) .admonition-important {
+  border-left-color: var(--ps-admon-important);
+}
+:where(html[data-skin="powershell"]) .admonition-important > .admonition-title {
+  color: var(--ps-admon-important);
+}
+
+:where(html[data-skin="powershell"]) .admonition-warning {
+  border-left-color: var(--ps-admon-warning);
+}
+:where(html[data-skin="powershell"]) .admonition-warning > .admonition-title {
+  color: var(--ps-admon-warning);
+}
+
+:where(html[data-skin="powershell"]) .admonition-caution {
+  border-left-color: var(--ps-admon-caution);
+}
+:where(html[data-skin="powershell"]) .admonition-caution > .admonition-title {
+  color: var(--ps-admon-caution);
+}
+
+/* ---- Converted-docs layout safeguards (tables, figures, responsive) ---- */
+:where(html[data-skin="powershell"]) .table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  border-radius: 6px;
+}
+
+:where(html[data-skin="powershell"]) .table-wrap th {
+  white-space: normal;
+  vertical-align: top;
+}
+
+:where(html[data-skin="powershell"]) .table-wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="powershell"]) figure, :where(html[data-skin="powershell"]) figure.shot {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+:where(html[data-skin="powershell"]) figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+:where(html[data-skin="powershell"]) .page-source {
+  margin-top: 2rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  color: var(--ink-3);
+  font-size: 0.85rem;
+}
+

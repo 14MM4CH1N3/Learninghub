@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 386" width="760" height="386" role="img" aria-label="6-Hole and 4-Hole English Pendant Binary Fingering Chart">
+  <title>6-Hole and 4-Hole English Pendant Binary Fingering Chart</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="385" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#2e856e"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">6-Hole &amp; 4-Hole English Pendant Ocarina (Binary System)</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Invented by John Taylor (1964): 4 graded top holes combine in binary open-area sums + 2 thumbs for D6–E6</text><g transform="translate(32,68)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">C (C5)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Area 0 (All)</text>
+</g><g transform="translate(174,68)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">D (D5)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Open RM (+1)</text>
+</g><g transform="translate(316,68)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">E (E5)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Open RI (+2)</text>
+</g><g transform="translate(458,68)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">F (F5)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Open RI+RM</text>
+</g><g transform="translate(600,68)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">G (G5)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Open LI (+4)</text>
+</g><g transform="translate(32,192)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">A (A5)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Open LI+RM</text>
+</g><g transform="translate(174,192)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">B (B5)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Only LM+Th</text>
+</g><g transform="translate(316,192)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">High C (C6)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Thumbs only</text>
+</g><g transform="translate(458,192)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">High D (D6)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">Open RT</text>
+</g><g transform="translate(600,192)">
+<rect x="0" y="0" width="90" height="110" rx="7" fill="#ffffff" stroke="#d3c6b2"/>
+<rect x="5" y="4" width="80" height="17" rx="4" fill="#ddf2ec"/>
+<text x="45" y="16" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2e856e">High E (E6)</text>
+<ellipse cx="45" cy="49" rx="31" ry="23" fill="#efe6d6" stroke="#2e856e" stroke-width="1.2"/>
+<circle cx="28" cy="38" r="5.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="38" r="4.4" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="28" cy="58" r="6.2" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="62" cy="58" r="3.6" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="31" cy="83" r="4.8" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<circle cx="59" cy="83" r="4.8" fill="#ffffff" stroke="#2e856e" stroke-width="1.4"/>
+<text x="45" y="102" text-anchor="middle" font-size="8" font-weight="600" fill="#4d5d6b">All 6 Open</text>
+</g>
+    <rect x="20" y="320" width="720" height="54" rx="8" fill="#ddf2ec" stroke="#2e856e"/>
+    <text x="380" y="340" text-anchor="middle" font-size="10.2" font-weight="700" fill="#2e856e">How Binary Cross-Fingering Works (4-Hole = C5–C6; 6-Hole Adds Thumbs for D6–E6)</text>
+    <text x="380" y="358" text-anchor="middle" font-size="9.2" fill="#1a2229">Each top hole is sized differently (RM smallest → LM largest). Opening combinations increases total open area monotonically.</text>
+    
+  </g>
+</svg>

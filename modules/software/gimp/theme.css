@@ -1,0 +1,884 @@
+/* The look of gimp, made by build_hub.py from the theme.css in its pack: change that file and build again.
+   Every rule applies only while <html data-skin="gimp"> is set. */
+/* ------------------------------------------------------------------------------------------
+   GIMP 3.2 Darkroom & Contact-Sheet Retouching Studio Theme
+   Tailored to GIMP's color-accurate neutral warm-charcoal darkroom workspace, image-window
+   rulers, photographic calibration step-wedge, GTK darkroom toolbar buttons, color-chip
+   palette swatches, and archival cotton-rag light mode.
+   Replaces all pixel-art hub defaults (checkerboard canvas, hard offset shadows, stepped
+   bars, pixel ticks, purple viewer) with a calm, color-true photographic studio aesthetic.
+   Font: subsetted Cantarell ("GIMP Studio Sans", SIL OFL 1.1).
+   ------------------------------------------------------------------------------------------ */
+@font-face {
+  font-family: "GIMP Studio Sans";
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url(data:font/woff;base64,T1RUTwAMAIAAAwBAQ0ZGII2yl0gAAAgEAAA39UdERUYBbwGYAAA//AAAAC5HUE9TRHZMdQAAQCwAAAAgR1NVQtyF1bcAAEBMAAABPE9TLzJznPOxAAABMAAAAGBjbWFwuZvHogAABeQAAAH+aGVhZA9a9OEAAADMAAAANmhoZWEHBQPVAAABBAAAACRobXR4vJog8gAAQYgAAAM8bWF4cADRUAAAAAEoAAAABm5hbWVihILGAAABkAAABFRwb3N0/58AMgAAB+QAAAAgAAEAAAAATQ7qZN4dXw889QADA+gAAAAAxeCELQAAAADnN9/1/yv+/wQAA88AAQAGAAIAAAAAAAAAAQAAA9f/JwAABBj/K//IBAAAAQAAAAAAAAAAAAAAAAAAAM0AAFAAANEAAAAEAk4CvAAFAAACigJYAAAASwKKAlgAAAFeADIBJAAAAAAAAAAAAAAAAIAAAAMAACBgAAAAAAAAAABBQkFUACAAICXPAuP/JwD0A9cA2QAAAAEAAAAAAeYCtgAAACAAAwAAAAoAfgADAAEECQAAALoAAAADAAEECQABACAAugADAAEECQACAAgA2gADAAEECQADADIA4gADAAEECQAEACAAugADAAEECQAFABoBFAADAAEECQAGACYBLgADAAEECQAJAS4BVAADAAEECQANASACggADAAEECQAOADQDogBDAG8AcAB5AHIAaQBnAGgAdAAgADIAMAAxADkAIABUAGgAZQAgAEMAYQBuAHQAYQByAGUAbABsACAAUAByAG8AagBlAGMAdAAgAEEAdQB0AGgAbwByAHMAIAAoAGgAdAB0AHAAcwA6AC8ALwBnAGkAdABsAGEAYgAuAGcAbgBvAG0AZQAuAG8AcgBnAC8ARwBOAE8ATQBFAC8AYwBhAG4AdABhAHIAZQBsAGwALQBmAG8AbgB0AHMAKQBHAEkATQBQACAAUwB0AHUAZABpAG8AIABTAGEAbgBzAEIAbwBsAGQAMAAuADMAMAAxADsAQQBCAEEAVAA7AEMAYQBuAHQAYQByAGUAbABsAC0AQgBvAGwAZABWAGUAcgBzAGkAbwBuACAAMAAuADMAMAAxAEcASQBNAFAAUwB0AHUAZABpAG8AUwBhAG4AcwAtAEIAbwBsAGQARABhAHYAZQAgAEMAcgBvAHMAcwBsAGEAbgBkACwAIABOAGkAawBvAGwAYQB1AHMAIABXAGEAeAB3AGUAaQBsAGUAcgAsACAARgBsAG8AcgBpAGEAbgAgAEYAZQBjAGgAZQByACwAIABKAGEAYwBxAHUAZQBzACAATABlACAAQgBhAGkAbABsAHkALAAgAEUAYgBlAG4AIABTAG8AcgBrAGkAbgAsACAAQQBsAGUAeABlAGkAIABWAGEAbgB5AGEAcwBoAGkAbgAsACAAQQBsAGUAeABpAG8AcwAgAFoAYQB2AHIAYQBzACwAIABFAG0AaQBsAGkAbwBzACAAVABoAGUAbwBmAGEAbgBvAHUAcwAsACAASQByAGUAbgBlACAAVgBsAGEAYwBoAG8AdQBUAGgAaQBzACAARgBvAG4AdAAgAFMAbwBmAHQAdwBhAHIAZQAgAGkAcwAgAGwAaQBjAGUAbgBzAGUAZAAgAHUAbgBkAGUAcgAgAHQAaABlACAAUwBJAEwAIABPAHAAZQBuACAARgBvAG4AdAAgAEwAaQBjAGUAbgBzAGUALAAgAFYAZQByAHMAaQBvAG4AIAAxAC4AMQAuACAAVABoAGkAcwAgAGwAaQBjAGUAbgBzAGUAIABpAHMAIABhAHYAYQBpAGwAYQBiAGwAZQAgAHcAaQB0AGgAIABhACAARgBBAFEAIABhAHQAOgAgAGgAdAB0AHAAOgAvAC8AcwBjAHIAaQBwAHQAcwAuAHMAaQBsAC4AbwByAGcALwBPAEYATABoAHQAdABwADoALwAvAHMAYwByAGkAcAB0AHMALgBzAGkAbAAuAG8AcgBnAC8ATwBGAEwAAAACAAAAAwAAABQAAwABAAAAFAAEAeoAAAAaABAAAwAKAC8AOQB+AP8gFCAZIB0gIiAmIZMiEiXP//8AAAAgADAAOgCgIBMgGCAcICIgJiGQIhIlz///AAAASAAAAADgjeCN4IfgcOBmAADeoNrzAAEAGgAAADYAvgAAAAAAAAAAAAABcgAAAAAAAACrAI0AqQCUAK4AvQDEAKoAmQCaAJMAsQCJAJ8AiACVAIoAiwC3ALUAtgCPAMMAAQAJAAoADAAOABMAFAAVABYAGwAdAB4AHwAgACIAKQArACwALQAuAC8ANAA1ADYANwA5AJ0AlgCeALsAogDNADoAQgBDAEUARwBMAE0ATgBPAFUAVwBYAFkAWgBcAGMAZQBmAGcAaQBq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ARD/4wEQ/8kBEAA6ARD/6AEQ//IBEP/yAh0ASAExAEgDggBIAkcASAJHAEgCRgAqAkYAKgJGACoCRgAqAkYAKgJGACoCRgAqAkcASAJGAEgCRwAqAZoASAHfACcCdgBIAX8AGAI7AD8COwA/AjsAPwI7AD8COwA/Af8AAwMwAAUB8wACAf4AAwH+AAMB/gADAeoAKAGtACwBxwAqAnYALAHHAAkCKQAbAj4AHQJtABQCMwAjAlQALgIQABMCWAApAlQAKAE1AAUBlAAfAZkAIgObAAUDtAAFBBgAIgEPADIBDwAiAQ8AMgEPACID8ABSARQANQEUADUBv//+Ab8AGgEPADIBpgAuAeIAHgKyACQBbgAOAW4ADgAA/ysAAP+tAUEANAFBACABhAAsAYQAIwFwAFcBcAAmAZsAOgH0//YD6P/2AfT/9gHoADQB6AAhARAANAEQACECXwAjAl8AIQHXAEEBCQBBANIAAAJOAGYCTgAYAk4AOAJOADUCTgAOAk4AOgJOADoCTgBUAk4AOgJOADoCTgBVAk4AVQJOADcCTgAjAk4AOgJOACECUQBIA/UAOQKCACgCogA2AoIAKQKiACkCbwBIA+IAPwLFADYCugAZAiwASgNYAEECfgBHAdIAUQEdAFEBIABRAfQAOwCSAJYAUgB4) format("woff");
+}
+
+html[data-skin="gimp"] {
+  color-scheme: dark;
+  --display: "GIMP Studio Sans", "Cantarell", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --accent: #b35412;
+  --on: #ffffff;
+  --on-accent: #ffffff;
+  --check-a: #181715;
+  --check-b: #181715;
+  --sheet: #23211e;
+  --band: #2b2925;
+  --ink: #f0ece4;
+  --ink-2: #bdb6aa;
+  --ink-3: #928b7f;
+  --line: #383530;
+  --line-2: #504b43;
+  --link: #efa25a;
+  --key-bg: #302d29;
+  --key-edge: #6d665b;
+  --mark: #694c14;
+  --focus: #efa25a;
+  --frame: #6a6359;
+  --rail: #151412;
+  --rail-2: #22201d;
+  --rail-ink: #f2eee6;
+  --rail-ink-2: #b4ada1;
+  --rail-line: #39352f;
+  --mat-a: #c8c4bc;
+  --mat-b: #a8a49c;
+  --icon-bg: #d9d5cd;
+  --ok: #6cc98a;
+  --hue: #b35412;
+
+  /* GIMP darkroom tokens */
+  --gimp-ochre: #d97a2b;
+  --gimp-amber: #efa25a;
+  --gimp-glow: rgba(235, 168, 96, .048);
+  --gimp-vignette: rgba(0, 0, 0, .34);
+  --gimp-ruler-bg: #1e1d1a;
+  --gimp-ruler-tick: rgba(235, 226, 212, .22);
+  --gimp-ruler-major: rgba(235, 226, 212, .42);
+  --gimp-ruler-edge: #2f2c27;
+  --gimp-mat-inset: inset 0 0 0 1px rgba(255, 248, 236, .045);
+  --gimp-shadow: 0 2px 6px rgba(0, 0, 0, .48), 0 18px 42px rgba(0, 0, 0, .36);
+  --gimp-shadow-sm: 0 1px 3px rgba(0, 0, 0, .42), 0 4px 12px rgba(0, 0, 0, .24);
+  --gimp-btn-top: #37342f;
+  --gimp-btn-bot: #2c2a26;
+  --gimp-btn-hover: #413d37;
+  --gimp-btn-edge: #565047;
+  --gimp-btn-ink: #f0ece4;
+  --gimp-emblem-bg: #e4ded2;
+  --gimp-scrim: rgba(12, 11, 10, .72);
+  --gimp-step-wedge: linear-gradient(90deg,
+    #141312 0% 10%, #3a3733 10% 20%, #6d6860 20% 30%, #a9a297 30% 40%, #e6dfd3 40% 50%,
+    #b35412 50% 62%, #d9822b 62% 72%, #c94a38 72% 81%, #2d7d9a 81% 91%, #2d8a6e 91% 100%);
+  --tick: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 12'%3E%3Cpath d='M2.2 6.4l3.6 3.5L13.8 2.1' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+html[data-skin="gimp"][data-theme="light"] {
+  color-scheme: light;
+  --check-a: #e9e4da;
+  --check-b: #e9e4da;
+  --sheet: #fdfcf9;
+  --band: #f4f0e8;
+  --ink: #201e1a;
+  --ink-2: #524c43;
+  --ink-3: #6c655a;
+  --line: #ddd7cb;
+  --line-2: #bfb7a8;
+  --link: #99440d;
+  --key-bg: #f6f3ec;
+  --key-edge: #91887a;
+  --mark: #fce08b;
+  --focus: #99440d;
+  --frame: #8f8678;
+  --rail: #ebe6dc;
+  --rail-2: #dfd9cc;
+  --rail-ink: #201e1a;
+  --rail-ink-2: #524c43;
+  --rail-line: #c4bcb0;
+  --mat-a: #ffffff;
+  --mat-b: #e2ddd4;
+  --icon-bg: transparent;
+  --ok: #1f7a44;
+  --hue: #b35412;
+
+  --gimp-ochre: #b35412;
+  --gimp-amber: #99440d;
+  --gimp-glow: rgba(255, 252, 245, .65);
+  --gimp-vignette: rgba(88, 74, 52, .08);
+  --gimp-ruler-bg: #e1dbd0;
+  --gimp-ruler-tick: rgba(58, 50, 38, .24);
+  --gimp-ruler-major: rgba(58, 50, 38, .48);
+  --gimp-ruler-edge: #cbc3b4;
+  --gimp-mat-inset: inset 0 0 0 1px rgba(255, 255, 255, .85);
+  --gimp-shadow: 0 2px 6px rgba(42, 34, 22, .08), 0 14px 32px rgba(42, 34, 22, .09);
+  --gimp-shadow-sm: 0 1px 2px rgba(42, 34, 22, .09), 0 3px 9px rgba(42, 34, 22, .06);
+  --gimp-btn-top: #fdfcf9;
+  --gimp-btn-bot: #efeae0;
+  --gimp-btn-hover: #e7e1d4;
+  --gimp-btn-edge: #b8afa0;
+  --gimp-btn-ink: #201e1a;
+  --gimp-emblem-bg: #f6f2ea;
+  --gimp-scrim: rgba(32, 28, 22, .52);
+  --gimp-step-wedge: linear-gradient(90deg,
+    #1f1d1a 0% 10%, #4b4741 10% 20%, #7d776d 20% 30%, #b5aea2 30% 40%, #e9e4da 40% 50%,
+    #b35412 50% 62%, #cc721d 62% 72%, #b53d2d 72% 81%, #236a85 81% 91%, #1f7a5e 91% 100%);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Darkroom Stage & Image-Window Rulers (replaces Aseprite checkerboard canvas)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="gimp"]) .canvas {
+  background-color: var(--check-a);
+  background-image:
+    /* Top pixel ruler ticks (major every 40px, minor every 8px) + hairline border */
+    repeating-linear-gradient(90deg, var(--gimp-ruler-major) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(90deg, var(--gimp-ruler-tick) 0 1px, transparent 1px 8px),
+    linear-gradient(to bottom, var(--gimp-ruler-bg) 0 15px, var(--gimp-ruler-edge) 15px 16px, transparent 16px),
+    /* Left pixel ruler ticks + hairline border */
+    repeating-linear-gradient(180deg, var(--gimp-ruler-major) 0 1px, transparent 1px 40px),
+    repeating-linear-gradient(180deg, var(--gimp-ruler-tick) 0 1px, transparent 1px 8px),
+    linear-gradient(to right, var(--gimp-ruler-bg) 0 15px, var(--gimp-ruler-edge) 15px 16px, transparent 16px),
+    /* Subtle darkroom enlarger viewing-table pool & soft vignette */
+    radial-gradient(ellipse 75% 48% at 50% 0%, var(--gimp-glow), transparent 72%),
+    radial-gradient(ellipse 110% 90% at 50% 50%, transparent 58%, var(--gimp-vignette) 100%);
+  background-size:
+    100% 10px, 100% 5px, 100% 16px,
+    10px 100%, 5px 100%, 16px 100%,
+    100% 100%, 100% 100%;
+  background-position:
+    16px 6px, 16px 11px, 0 0,
+    6px 16px, 11px 16px, 0 0,
+    0 0, 0 0;
+  background-repeat: no-repeat;
+}
+
+:where(html[data-skin="gimp"]) body {
+  background: var(--check-a);
+  font-size: 1.015rem;
+  line-height: 1.68;
+}
+
+:where(html[data-skin="gimp"]) :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Navigation Rail & Mobile Topbar (GTK Darkroom Dockable)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="gimp"]) .rail {
+  border-right: 1px solid var(--rail-line);
+  box-shadow: 2px 0 18px rgba(0, 0, 0, .18);
+}
+:where(html[data-skin="gimp"]) .brand-name {
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+:where(html[data-skin="gimp"]) .nav-part-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--rail-ink-2);
+}
+:where(html[data-skin="gimp"]) .find-btn {
+  border-radius: 5px;
+  border: 1px solid var(--rail-line);
+  box-shadow: none;
+  background: var(--rail-2);
+  color: var(--rail-ink);
+}
+:where(html[data-skin="gimp"]) .find-btn:hover {
+  background: color-mix(in srgb, var(--accent) 18%, var(--rail-2));
+  border-color: var(--gimp-ochre);
+}
+:where(html[data-skin="gimp"]) .rail-tabs {
+  border: 1px solid var(--rail-line);
+  border-radius: 5px;
+  overflow: hidden;
+}
+:where(html[data-skin="gimp"]) .rail-tabs button {
+  color: var(--rail-ink-2);
+  background: var(--rail-2);
+}
+:where(html[data-skin="gimp"]) .rail-tabs button + button {
+  border-left: 1px solid var(--rail-line);
+}
+:where(html[data-skin="gimp"]) .rail-tabs button[aria-selected="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+}
+:where(html[data-skin="gimp"]) .nav-ch.is-active > .nav-row {
+  background: var(--rail-2);
+  box-shadow: inset 3px 0 0 var(--c, var(--accent));
+}
+:where(html[data-skin="gimp"]) .nav-pages a[aria-current="page"],
+:where(html[data-skin="gimp"]) .nav-single .nav-ch-link[aria-current="page"] {
+  background: color-mix(in srgb, var(--accent) 18%, var(--rail-2));
+  box-shadow: inset 3px 0 0 var(--gimp-amber);
+  color: var(--rail-ink);
+  font-weight: 700;
+}
+:where(html[data-skin="gimp"]) .switch-state {
+  border-radius: 999px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, .35);
+}
+:where(html[data-skin="gimp"]) .switch-state::after {
+  border-radius: 50%;
+}
+:where(html[data-skin="gimp"]) .topbar {
+  border-bottom: 1px solid var(--rail-line);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .18);
+}
+
+/* ------------------------------------------------------------------------------------------
+   Matted Photographic Sheets, Hero & Panels (replaces all hard offset shadows)
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="gimp"]) .hero,
+:where(html[data-skin="gimp"]) .sheet,
+:where(html[data-skin="gimp"]) .contents,
+:where(html[data-skin="gimp"]) .module-hero,
+:where(html[data-skin="gimp"]) .panel {
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  box-shadow: var(--gimp-mat-inset), var(--gimp-shadow);
+  background: var(--sheet);
+}
+
+:where(html[data-skin="gimp"]) .module-hero {
+  position: relative;
+  overflow: hidden;
+  border-top: 0;
+}
+/* Photographic grayscale + color calibration step-wedge bar along the top of the module hero */
+:where(html[data-skin="gimp"]) .module-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--gimp-step-wedge);
+  pointer-events: none;
+}
+:where(html[data-skin="gimp"]) .module-hero h1,
+:where(html[data-skin="gimp"]) .hero-title {
+  text-shadow: none;
+  font-weight: 700;
+  letter-spacing: -.015em;
+}
+:where(html[data-skin="gimp"]) .module-hero .emblem,
+:where(html[data-skin="gimp"]) .module-card .emblem,
+:where(html[data-skin="gimp"]) .rail-module .emblem {
+  box-shadow: var(--gimp-shadow-sm);
+  border-radius: 10px;
+  border: 1px solid var(--line-2);
+  background: var(--gimp-emblem-bg);
+  padding: 5px;
+}
+:where(html[data-skin="gimp"]) .emblem,
+:where(html[data-skin="gimp"]) .emblem img {
+  image-rendering: auto;
+}
+
+:where(html[data-skin="gimp"]) .sheet-head {
+  border-top: 4px solid var(--hue);
+  border-bottom: 1px solid var(--line);
+  border-radius: 5px 5px 0 0;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--hue) 8%, var(--band)), var(--sheet));
+}
+:where(html[data-skin="gimp"]) .sheet-head h1 {
+  font-weight: 700;
+  letter-spacing: -.015em;
+}
+:where(html[data-skin="gimp"]) .module-card {
+  border: 1px solid var(--line-2);
+  border-top: 4px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: var(--gimp-shadow);
+}
+:where(html[data-skin="gimp"]) .loading,
+:where(html[data-skin="gimp"]) .notice,
+:where(html[data-skin="gimp"]) .dlg,
+:where(html[data-skin="gimp"]) .finder-box {
+  border: 1px solid var(--line-2);
+  border-radius: 7px;
+  box-shadow: var(--gimp-shadow);
+}
+:where(html[data-skin="gimp"]) .dlg-wrap,
+:where(html[data-skin="gimp"]) .finder,
+:where(html[data-skin="gimp"]) .scrim {
+  background: var(--gimp-scrim);
+}
+:where(html[data-skin="gimp"]) .start-card {
+  border: 1px solid var(--line-2);
+  border-left: 5px solid var(--accent);
+  border-radius: 6px;
+  box-shadow: var(--gimp-shadow-sm);
+}
+:where(html[data-skin="gimp"]) .start-card:hover {
+  border-color: var(--gimp-ochre);
+  border-left-color: var(--accent);
+  background: var(--band);
+}
+:where(html[data-skin="gimp"]) .add-card {
+  border: 1px dashed var(--line-2);
+  border-radius: 6px;
+}
+:where(html[data-skin="gimp"]) .toast {
+  border: 1px solid var(--rail-line);
+  border-radius: 6px;
+  box-shadow: var(--gimp-shadow);
+}
+:where(html[data-skin="gimp"]) .toast button {
+  border: 1px solid var(--rail-line);
+  border-radius: 4px;
+}
+:where(html[data-skin="gimp"]) .tip:not(.admonition) {
+  border: 1px solid var(--line-2);
+  border-left: 4px solid var(--tip-c, var(--accent, var(--hue)));
+  border-radius: 6px;
+  box-shadow: var(--gimp-shadow);
+}
+
+/* ------------------------------------------------------------------------------------------
+   GTK Darkroom Buttons, Tabs & Segmented Controls
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="gimp"]) .btn,
+:where(html[data-skin="gimp"]) .done-btn,
+:where(html[data-skin="gimp"]) .vp-btn,
+:where(html[data-skin="gimp"]) .off-tab,
+:where(html[data-skin="gimp"]) .bar-btn,
+:where(html[data-skin="gimp"]) .finder-scope button {
+  color: var(--gimp-btn-ink);
+  background: linear-gradient(180deg, var(--gimp-btn-top), var(--gimp-btn-bot));
+  border: 1px solid var(--gimp-btn-edge);
+  border-radius: 5px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .06), var(--gimp-shadow-sm);
+  font-weight: 600;
+}
+:where(html[data-skin="gimp"]) .btn:hover,
+:where(html[data-skin="gimp"]) .done-btn:hover,
+:where(html[data-skin="gimp"]) .vp-btn:hover:not(:disabled),
+:where(html[data-skin="gimp"]) .off-tab:hover,
+:where(html[data-skin="gimp"]) .bar-btn:hover,
+:where(html[data-skin="gimp"]) .finder-scope button:hover {
+  background: var(--gimp-btn-hover);
+  border-color: var(--gimp-ochre);
+}
+:where(html[data-skin="gimp"]) .btn:active,
+:where(html[data-skin="gimp"]) .done-btn:active,
+:where(html[data-skin="gimp"]) .vp-btn:active:not(:disabled) {
+  transform: none;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .38);
+}
+:where(html[data-skin="gimp"]) .btn.primary {
+  color: var(--on-accent);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 88%, #ffffff), var(--accent));
+  border-color: color-mix(in srgb, var(--accent) 68%, #000000);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18), var(--gimp-shadow-sm);
+}
+:where(html[data-skin="gimp"]) .btn.primary:hover {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 80%, #ffffff), color-mix(in srgb, var(--accent) 90%, #ffffff));
+  filter: none;
+}
+:where(html[data-skin="gimp"]) .btn.primary:active {
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .42);
+}
+:where(html[data-skin="gimp"]) .done-btn.is-done {
+  background: color-mix(in srgb, var(--hue, var(--accent)) 20%, var(--sheet));
+  border-color: var(--hue, var(--accent));
+  color: var(--ink);
+}
+:where(html[data-skin="gimp"]) .btn[disabled],
+:where(html[data-skin="gimp"]) .vp-btn:disabled {
+  box-shadow: none;
+}
+:where(html[data-skin="gimp"]) .topbar .bar-btn {
+  background: var(--rail-2);
+  color: var(--rail-ink);
+  border-color: var(--rail-line);
+  box-shadow: none;
+}
+:where(html[data-skin="gimp"]) .filter-bar .seg {
+  border: 1px solid var(--gimp-btn-edge);
+  border-radius: 5px;
+  overflow: hidden;
+}
+:where(html[data-skin="gimp"]) .filter-bar .seg button {
+  color: var(--ink);
+  background: var(--band);
+  font-weight: 600;
+}
+:where(html[data-skin="gimp"]) .filter-bar .seg button + button {
+  border-left: 1px solid var(--gimp-btn-edge);
+}
+:where(html[data-skin="gimp"]) .filter-bar .seg button:hover {
+  background: var(--gimp-btn-hover);
+}
+:where(html[data-skin="gimp"]) .filter-bar .seg button[aria-pressed="true"],
+:where(html[data-skin="gimp"]) .finder-scope button[aria-pressed="true"],
+:where(html[data-skin="gimp"]) .off-tab[aria-selected="true"] {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+:where(html[data-skin="gimp"]) .filter-bar input,
+:where(html[data-skin="gimp"]) .finder-box input {
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Exposure-Scale Progress Bars, Palette Color-Chip Swatches & 4:3 Contact-Sheet Cells
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="gimp"]) .bar {
+  height: 11px;
+  background: var(--band);
+  border: 1px solid var(--line-2);
+  border-radius: 4px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, .28);
+}
+:where(html[data-skin="gimp"]) .bar > i {
+  border-radius: 3px 0 0 3px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--bar, var(--accent)) 84%, #000000), var(--bar, var(--accent)));
+  box-shadow: inset -2px 0 0 rgba(255, 255, 255, .36);
+}
+/* Subtle 25% exposure quartile ticks (replaces Aseprite pixel segments) */
+:where(html[data-skin="gimp"]) .bar::after {
+  background: linear-gradient(90deg,
+    transparent calc(25% - .5px), color-mix(in srgb, var(--sheet) 45%, transparent) 25%, transparent calc(25% + .5px),
+    transparent calc(50% - .5px), color-mix(in srgb, var(--sheet) 55%, transparent) 50%, transparent calc(50% + .5px),
+    transparent calc(75% - .5px), color-mix(in srgb, var(--sheet) 45%, transparent) 75%, transparent calc(75% + .5px));
+}
+:where(html[data-skin="gimp"]) .bar.thin { height: 7px; border-width: 1px; }
+:where(html[data-skin="gimp"]) .bar.tall { height: 18px; }
+:where(html[data-skin="gimp"]) .rail-prog .bar { height: 7px; border-width: 1px; border-color: var(--rail-line); }
+:where(html[data-skin="gimp"]) .bar.thin::after,
+:where(html[data-skin="gimp"]) .rail-prog .bar::after { display: none; }
+:where(html[data-skin="gimp"]) .off-bar { border: 1px solid var(--line-2); border-radius: 4px; overflow: hidden; }
+
+:where(html[data-skin="gimp"]) .box {
+  border: 1.5px solid var(--frame);
+  border-radius: 4px;
+}
+:where(html[data-skin="gimp"]) .box::after {
+  -webkit-mask-size: 14px 10px;
+  mask-size: 14px 10px;
+}
+:where(html[data-skin="gimp"]) .item-mark {
+  border: 1.5px solid var(--frame);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) .item-mark:hover {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--hue, var(--accent)) 35%, transparent);
+}
+
+/* Palette color-chip swatch tiles (distinct from Aseprite pixel-notch, Godot diamond & Blender circles) */
+:where(html[data-skin="gimp"]) .sw {
+  clip-path: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .28), 0 0 0 1px rgba(0, 0, 0, .38);
+}
+html[data-skin="gimp"][data-theme="light"] .sw {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .42), 0 0 0 1px rgba(32, 28, 22, .22);
+}
+:where(html[data-skin="gimp"]) .nav-pages a .mk,
+:where(html[data-skin="gimp"]) .chap-pages a .mk {
+  border-radius: 3px;
+  border-width: 1.5px;
+}
+:where(html[data-skin="gimp"]) .section-title {
+  border-top: 1px solid var(--line);
+  font-weight: 700;
+}
+:where(html[data-skin="gimp"]) .section-title::before {
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .25);
+}
+
+/* 4:3 contact-sheet thumbnail cells for the guide exercise map */
+:where(html[data-skin="gimp"]) .cell {
+  width: 19px;
+  height: 14px;
+  border-width: 1.5px;
+  border-radius: 2px;
+}
+:where(html[data-skin="gimp"]) .cell.is-done {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22);
+}
+:where(html[data-skin="gimp"]) a.cell:hover {
+  outline: 2px solid var(--gimp-amber);
+  outline-offset: 1px;
+}
+:where(html[data-skin="gimp"]) .map-label b {
+  border-radius: 3px;
+  font-weight: 700;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Chapters, Cards, Lessons, Pager, Chips & Guide Callouts
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="gimp"]) .chap {
+  border: 1px solid var(--line-2);
+  border-top: 4px solid var(--hue);
+  border-radius: 6px;
+}
+:where(html[data-skin="gimp"]) .card {
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) .card:hover {
+  border-color: var(--hue);
+  box-shadow: var(--gimp-shadow-sm);
+}
+:where(html[data-skin="gimp"]) .lesson-row {
+  border: 1px solid var(--line-2);
+  border-left: 5px solid var(--c);
+  border-radius: 6px;
+}
+:where(html[data-skin="gimp"]) .lesson-row:hover {
+  border-color: var(--gimp-ochre);
+  border-left-color: var(--c);
+  box-shadow: var(--gimp-shadow-sm);
+}
+:where(html[data-skin="gimp"]) .pager { border-top: 1px solid var(--line); }
+:where(html[data-skin="gimp"]) .pager-link {
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  box-shadow: var(--gimp-shadow-sm);
+}
+:where(html[data-skin="gimp"]) .pager-link:hover {
+  border-color: var(--hue);
+  background: var(--band);
+}
+:where(html[data-skin="gimp"]) .read-foot,
+:where(html[data-skin="gimp"]) .see-also,
+:where(html[data-skin="gimp"]) .item { border-top: 1px solid var(--line); }
+:where(html[data-skin="gimp"]) .backup-nudge { border: 1px dashed var(--line-2); border-radius: 5px; }
+
+:where(html[data-skin="gimp"]) .chip {
+  border: 1px solid var(--line-2);
+  border-radius: 4px;
+}
+:where(html[data-skin="gimp"]) .chip:hover {
+  border-color: var(--gimp-ochre);
+}
+:where(html[data-skin="gimp"]) .chip .sw {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  box-shadow: none;
+}
+:where(html[data-skin="gimp"]) p.startfrom {
+  border-left: 4px solid var(--line-2);
+  border-radius: 0 5px 5px 0;
+}
+:where(html[data-skin="gimp"]) p.check {
+  border: 1px solid color-mix(in srgb, var(--hue) 55%, var(--line-2));
+  border-left: 5px solid var(--hue);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) .practice,
+:where(html[data-skin="gimp"]) .twin,
+:where(html[data-skin="gimp"]) aside.embed,
+:where(html[data-skin="gimp"]) .off-panel {
+  border: 1px solid var(--line-2);
+  border-left: 5px solid var(--hue);
+  border-radius: 6px;
+}
+:where(html[data-skin="gimp"]) .practice a,
+:where(html[data-skin="gimp"]) .chk-btn,
+:where(html[data-skin="gimp"]) .dlg .choice label {
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) .r-kind {
+  border: 1px solid var(--line-2);
+  border-radius: 4px;
+}
+:where(html[data-skin="gimp"]) .dlg .warn {
+  border: 1px solid #b3261e;
+  border-radius: 5px;
+}
+
+/* ------------------------------------------------------------------------------------------
+   Content Typography, Proof-Mat Figures, Tables, Keycaps & Neutral Darkroom Lightbox
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="gimp"]) hr:not([class]) {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line-2) 15%, var(--line-2) 85%, transparent);
+}
+:where(html[data-skin="gimp"]) blockquote {
+  border-left: 4px solid var(--hue);
+  border-radius: 0 5px 5px 0;
+}
+:where(html[data-skin="gimp"]) kbd {
+  border: 1px solid var(--key-edge);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+:where(html[data-skin="gimp"]) pre {
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) .table-wrap,
+:where(html[data-skin="gimp"]) .table-wrap.keys {
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) th {
+  border-bottom: 1px solid var(--line-2);
+}
+:where(html[data-skin="gimp"]) figure.shot img {
+  border: 1px solid var(--line-2);
+  border-radius: 3px;
+  box-shadow: var(--gimp-shadow-sm);
+}
+:where(html[data-skin="gimp"]) figure.shot img.zoomable:hover {
+  box-shadow: 0 0 0 2px var(--hue), var(--gimp-shadow-sm);
+}
+:where(html[data-skin="gimp"]) a.video {
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  box-shadow: var(--gimp-shadow-sm);
+}
+:where(html[data-skin="gimp"]) .play { border-radius: 50%; }
+:where(html[data-skin="gimp"]) .video-player video {
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  box-shadow: var(--gimp-shadow);
+}
+:where(html[data-skin="gimp"]) .off-os-panel {
+  border: 1px solid var(--line-2);
+  border-top: 4px solid var(--hue);
+  border-radius: 0 0 6px 6px;
+}
+:where(html[data-skin="gimp"]) .off-cmd code {
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) img.missing {
+  border: 1px dashed var(--line-2);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) .qr-box {
+  border: 1px solid var(--line-2);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) .qr-brand-img {
+  background: transparent;
+  image-rendering: auto;
+}
+
+/* Color-neutral darkroom lightbox (replaces Aseprite purple zoomer) */
+:where(html[data-skin="gimp"]) .zoomer { background: rgba(18, 17, 16, .97); color: #f0ece4; }
+:where(html[data-skin="gimp"]) .zoom-canvas {
+  background-color: #c8c4bc;
+  background-image: conic-gradient(#a8a49c 25%, transparent 0 50%, #a8a49c 0 75%, transparent 0);
+}
+:where(html[data-skin="gimp"]) .zoom-bar { background: rgba(28, 26, 24, .96); border-color: #3d3933; border-width: 1px; }
+:where(html[data-skin="gimp"]) .zoom-count,
+:where(html[data-skin="gimp"]) .zoom-dim,
+:where(html[data-skin="gimp"]) .zoom-hint { color: #b5aea2; }
+:where(html[data-skin="gimp"]) .zbtn {
+  color: #f0ece4;
+  background: linear-gradient(180deg, #3c3832, #2f2c27);
+  border: 1px solid #575148;
+  border-radius: 5px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .45);
+}
+:where(html[data-skin="gimp"]) .zbtn:hover { background: #49443d; border-color: #d97a2b; }
+:where(html[data-skin="gimp"]) .zbtn:focus-visible,
+:where(html[data-skin="gimp"]) .zoom-stage:focus-visible { outline-color: #efa25a; }
+:where(html[data-skin="gimp"]) .znav {
+  color: #f0ece4;
+  background: rgba(45, 42, 37, .88);
+  border: 1px solid #575148;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .45);
+}
+:where(html[data-skin="gimp"]) .znav:hover { background: #524c44; }
+
+/* ------------------------------------------------------------------------------------------
+   GIMP DocBook Content Elements
+   ------------------------------------------------------------------------------------------ */
+:where(html[data-skin="gimp"]) aside.admonition {
+  margin: 1.25em 0 1.5em;
+  padding: .85em 1.15em .95em;
+  background: var(--band);
+  border: 1px solid var(--line-2);
+  border-left: 5px solid var(--hue);
+  border-radius: 5px;
+}
+:where(html[data-skin="gimp"]) aside.admonition > :last-child { margin-bottom: 0; }
+:where(html[data-skin="gimp"]) aside.admonition p.admonition-title {
+  margin: 0 0 .4em;
+  font: 700 .95rem/1.3 var(--display);
+  letter-spacing: .02em;
+  color: var(--ink);
+  max-width: none;
+}
+/* Neutralize hub .tip floating tooltip rule (30-tips.css) on DocBook <aside class="admonition tip"> */
+:where(html[data-skin="gimp"]) aside.admonition.tip {
+  position: static;
+  z-index: auto;
+  left: auto;
+  top: auto;
+  width: auto;
+  max-width: none;
+  margin: 1.25em 0 1.5em;
+  padding: .85em 1.15em .95em;
+  background: var(--band);
+  color: var(--ink);
+  text-align: left;
+  border: 1px solid var(--line-2);
+  border-left: 5px solid var(--ok);
+  border-radius: 5px;
+  box-shadow: none;
+  font: inherit;
+}
+:where(html[data-skin="gimp"]) aside.admonition.tip p {
+  margin: 0 0 1.05em;
+  max-width: 68ch;
+}
+:where(html[data-skin="gimp"]) aside.admonition.tip p.admonition-title {
+  margin: 0 0 .4em;
+  font: 700 .95rem/1.3 var(--display);
+  letter-spacing: .02em;
+  color: var(--ink);
+  max-width: none;
+}
+:where(html[data-skin="gimp"]) aside.admonition.tip > :last-child { margin-bottom: 0; }
+:where(html[data-skin="gimp"]) aside.admonition.warning,
+:where(html[data-skin="gimp"]) aside.admonition.caution { border-left-color: #d97724; }
+:where(html[data-skin="gimp"]) aside.admonition.important { border-left-color: #c94a38; }
+
+/* Multi-image Before/After figures (common in GIMP filter docs) */
+:where(html[data-skin="gimp"]) figure.multi-shot .shot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+:where(html[data-skin="gimp"]) figure.multi-shot .shot-cell { min-width: 0; }
+:where(html[data-skin="gimp"]) figure.multi-shot .shot-cell img { margin: 0 auto; }
+:where(html[data-skin="gimp"]) figure.multi-shot .shot-cap {
+  margin-top: .5em;
+  font-size: .86rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+:where(html[data-skin="gimp"]) figure.multi-shot .shot-cap p { margin: 0; }
+:where(html[data-skin="gimp"]) figure.shot figcaption {
+  margin-top: .65em;
+  font-size: .88rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+:where(html[data-skin="gimp"]) figure.shot figcaption .fig-title {
+  margin: 0 0 .25em;
+  color: var(--ink);
+}
+
+/* Inline GIMP stock tool/UI icons stay readable on dark surfaces */
+:where(html[data-skin="gimp"]) img.ui-icon {
+  display: inline-block;
+  vertical-align: -3px;
+  padding: 2px;
+  border-radius: 3px;
+  background: var(--icon-bg);
+}
+
+/* DocBook UI path spans & GTK widget badges */
+:where(html[data-skin="gimp"]) .guimenu,
+:where(html[data-skin="gimp"]) .guisubmenu,
+:where(html[data-skin="gimp"]) .guimenuitem {
+  font-family: var(--display);
+  font-size: .92em;
+  font-weight: 600;
+}
+:where(html[data-skin="gimp"]) .guibutton,
+:where(html[data-skin="gimp"]) .guilabel {
+  display: inline-block;
+  padding: 0 .38em;
+  font: 600 .86em/1.45 var(--display);
+  color: var(--ink);
+  background: var(--band);
+  border: 1px solid var(--line-2);
+  border-radius: 3px;
+}
+:where(html[data-skin="gimp"]) .variablelist dt {
+  margin-top: .85em;
+  font-weight: 700;
+}
+:where(html[data-skin="gimp"]) .variablelist dd {
+  margin: .2em 0 .6em 1.4em;
+}
+:where(html[data-skin="gimp"]) ul.simplelist {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+:where(html[data-skin="gimp"]) .tip-kicker,
+:where(html[data-skin="gimp"]) .tip-text,
+:where(html[data-skin="gimp"]) .tip-meta { overflow-wrap: anywhere; }
+
+@media (max-width: 860px) {
+  :where(html[data-skin="gimp"]) .hero,
+  :where(html[data-skin="gimp"]) .sheet,
+  :where(html[data-skin="gimp"]) .contents,
+  :where(html[data-skin="gimp"]) .module-hero,
+  :where(html[data-skin="gimp"]) .panel,
+  :where(html[data-skin="gimp"]) .module-card {
+    box-shadow: var(--gimp-shadow-sm);
+  }
+}
+
+/* Print: clean archival light theme */
+@media print {
+  html[data-skin="gimp"], html[data-skin="gimp"][data-theme] {
+    color-scheme: light;
+    --check-a: #ffffff;
+    --check-b: #ffffff;
+    --sheet: #ffffff;
+    --band: #f4f2ee;
+    --ink: #000000;
+    --ink-2: #333333;
+    --ink-3: #555555;
+    --line: #cccccc;
+    --line-2: #999999;
+    --link: #000000;
+    --key-bg: #f4f4f4;
+    --key-edge: #666666;
+    --mark: #ffe27a;
+    --focus: #000000;
+    --frame: #333333;
+    --rail: #ffffff;
+    --rail-2: #eeeeee;
+    --rail-ink: #000000;
+    --rail-ink-2: #333333;
+    --rail-line: #999999;
+    --mat-a: #ffffff;
+    --mat-b: #e6e6e6;
+    --icon-bg: transparent;
+    --ok: #1f7a44;
+    --hue: #b35412;
+    --gimp-shadow: none;
+    --gimp-shadow-sm: none;
+  }
+  :where(html[data-skin="gimp"]) .hero,
+  :where(html[data-skin="gimp"]) .sheet,
+  :where(html[data-skin="gimp"]) .contents,
+  :where(html[data-skin="gimp"]) .module-hero,
+  :where(html[data-skin="gimp"]) .panel { box-shadow: none; border: 0; }
+  :where(html[data-skin="gimp"]) .canvas { background: none; }
+  :where(html[data-skin="gimp"]) aside.admonition.tip { display: block !important; }
+}
+

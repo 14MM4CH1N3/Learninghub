@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Python emblem">
+  <defs>
+    <linearGradient id="py-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#132236"/>
+      <stop offset="100%" stop-color="#0b1522"/>
+    </linearGradient>
+    <linearGradient id="py-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5a9fd4"/>
+      <stop offset="100%" stop-color="#306998"/>
+    </linearGradient>
+    <linearGradient id="py-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe873"/>
+      <stop offset="100%" stop-color="#e5b222"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="url(#py-bg)" stroke="#2b4c73" stroke-width="3"/>
+  <!-- Upper-left Python blue snake -->
+  <path fill="url(#py-blue)" d="M63.4 22c-18.8 0-17.6 8.1-17.6 8.1l.02 8.4h17.9v2.5H38.7S26 39.6 26 59.5s10.9 19.2 10.9 19.2h6.5v-9.2s-.35-10.9 10.7-10.9h18.4s10.3.17 10.3-10V32.1S84.4 22 63.4 22zm-10.2 5.9a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8z"/>
+  <!-- Lower-right Python gold snake -->
+  <path fill="url(#py-gold)" d="M64.6 106c18.8 0 17.6-8.1 17.6-8.1l-.02-8.4H64.3V87h25s12.7 1.4 12.7-18.5-10.9-19.2-10.9-19.2h-6.5v9.2s.35 10.9-10.7 10.9H55.5s-10.3-.17-10.3 10v16.5S43.6 106 64.6 106zm10.2-5.9a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8z"/>
+</svg>

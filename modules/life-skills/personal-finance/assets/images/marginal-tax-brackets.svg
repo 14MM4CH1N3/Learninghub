@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img">
+  <title>How Progressive Marginal Tax Brackets Work</title>
+  
+  <rect x="0" y="0" width="760" height="350" rx="8" fill="#faf6ec"/>
+  <rect x="6" y="6" width="748" height="338" rx="5" fill="none" stroke="#c5b592" stroke-width="1.2"/>
+  <line x1="24" y1="62" x2="736" y2="62" stroke="#9c7624" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="736" y2="66" stroke="#c5b592" stroke-width="0.8"/>
+  <text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#17241e">How Progressive Marginal Tax Brackets Actually Fill</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475a50">Only the dollars inside each tier are taxed at that tier's rate &#8212; never your whole income</text>
+
+
+  <rect x="36" y="220" width="146" height="84" rx="4" fill="#d9ede5" stroke="#1f6a52" stroke-width="1.5"/>
+  <text x="109" y="246" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#124233">0%</text>
+  <text x="109" y="266" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#17241e">Standard Deduction</text>
+  <text x="109" y="284" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">Untaxed base layer</text>
+
+  <rect x="202" y="182" width="146" height="122" rx="4" fill="#dcebf4" stroke="#2a5d7c" stroke-width="1.5"/>
+  <text x="275" y="212" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#2a5d7c">10%</text>
+  <text x="275" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#17241e">1st Taxable Tier</text>
+  <text x="275" y="250" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">First slice of taxable</text>
+  <text x="275" y="264" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">income taxed at 10%</text>
+
+  <rect x="368" y="144" width="146" height="160" rx="4" fill="#f5ecd6" stroke="#9c7624" stroke-width="1.5"/>
+  <text x="441" y="176" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#9c7624">12%</text>
+  <text x="441" y="196" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#17241e">2nd Taxable Tier</text>
+  <text x="441" y="214" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">Middle slice taxed</text>
+  <text x="441" y="228" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">at 12% (previous</text>
+  <text x="441" y="242" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#475a50">dollars stay at 10%)</text>
+
+  <rect x="534" y="102" width="190" height="202" rx="4" fill="#e6e1f2" stroke="#584a7c" stroke-width="1.5"/>
+  <rect x="534" y="102" width="190" height="58" rx="4" fill="#584a7c" fill-opacity="0.18"/>
+  <text x="629" y="132" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#584a7c">22% (Marginal)</text>
+  <text x="629" y="152" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#584a7c">ONLY top overflow dollars</text>
+  <text x="629" y="188" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#17241e">Raise Myth Busted:</text>
+  <text x="629" y="206" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">Earning $1 more in a higher</text>
+  <text x="629" y="221" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">bracket never lowers your</text>
+  <text x="629" y="236" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">net take-home income.</text>
+  <text x="629" y="264" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#124233">Effective Rate &lt; Marginal</text>
+
+  <line x1="28" y1="316" x2="732" y2="316" stroke="#c5b592" stroke-width="1"/>
+  <text x="380" y="335" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#475a50">Effective Tax Rate = Total Income Tax Paid &#247; Total Gross Income (always lower than your top marginal bracket)</text>
+</svg>

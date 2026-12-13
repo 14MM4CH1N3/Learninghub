@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" role="img" aria-label="The Accordion Family: Diatonic vs. Chromatic Instruments">
+  <title>The Accordion Family: Diatonic vs. Chromatic Instruments</title>
+  <defs>
+    <linearGradient id="crimsonGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9354d"/>
+      <stop offset="55%" stop-color="#9e2034"/>
+      <stop offset="100%" stop-color="#6b1322"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5d184"/>
+      <stop offset="50%" stop-color="#c88a22"/>
+      <stop offset="100%" stop-color="#87560d"/>
+    </linearGradient>
+    <linearGradient id="pearlGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e8edf2"/>
+      <stop offset="100%" stop-color="#c2ccd6"/>
+    </linearGradient>
+    <linearGradient id="bellowsGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#221d24"/>
+      <stop offset="50%" stop-color="#3a323e"/>
+      <stop offset="100%" stop-color="#1a151c"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="819" height="429" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="818" height="54" rx="9" fill="#1c161e"/>
+    <rect x="1" y="44" width="818" height="11" fill="#1c161e"/>
+    <rect x="1" y="53" width="818" height="3" fill="#a8263b"/>
+    <text x="20" y="26" font-size="16" font-weight="700" fill="#fdf6ec">The Accordion Family: Diatonic vs. Chromatic Instruments</text>
+    <text x="20" y="44" font-size="11.5" fill="#d8c8be">All share free-reed + bellows acoustics, but split into Bisonoric (Push ≠ Pull) and Unisonoric (Push = Pull)</text>
+<rect x="20" y="74" width="185" height="336" rx="8" fill="#e1f3ea" stroke="#23704d" stroke-width="1.6"/>
+<text x="112.5" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#23704d">1. Diatonic 2-Row</text>
+<text x="112.5" y="114" text-anchor="middle" font-size="10.2" fill="#594e56">Melodeon (D/G, G/C)</text>
+<rect x="66.5" y="122" width="92" height="18" rx="9" fill="#23704d"/>
+<text x="112.5" y="134" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">BISONORIC</text>
+<rect x="34" y="150" width="157" height="118" rx="6" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+<rect x="52" y="174" width="22" height="72" rx="4" fill="#23704d"/>
+<rect x="74" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="85" y="178" width="10" height="64" fill="#423846" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="96" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="107" y="178" width="10" height="64" fill="#423846" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="118" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="129" y="168" width="42" height="84" rx="5" fill="#23704d"/>
+<circle cx="145" cy="180" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="145" cy="190" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="145" cy="200" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="145" cy="210" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="145" cy="220" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="145" cy="230" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="145" cy="240" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="156" cy="183" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="156" cy="193" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="156" cy="203" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="156" cy="213" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="156" cy="223" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="156" cy="233" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<circle cx="156" cy="243" r="3.2" fill="#fffdf8" stroke="#1c161e" stroke-width="0.8"/>
+<text x="34" y="288" font-size="10.2" fill="#1c161e">• Push ≠ Pull per button</text>
+<text x="34" y="307" font-size="10.2" fill="#1c161e">• 21–23 treble buttons</text>
+<text x="34" y="326" font-size="10.2" fill="#1c161e">• 8 or 12 bass buttons</text>
+<text x="34" y="345" font-size="10.2" fill="#1c161e">• Keys: 2 major scales</text>
+<text x="34" y="364" font-size="10.2" fill="#1c161e">• Styles: Irish, English,</text>
+<text x="34" y="383" font-size="10.2" fill="#1c161e">  French, Quebecois</text>
+<rect x="218" y="74" width="185" height="336" rx="8" fill="#e0f2f2" stroke="#1d7373" stroke-width="1.6"/>
+<text x="310.5" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d7373">2. Diatonic 3-Row</text>
+<text x="310.5" y="114" text-anchor="middle" font-size="10.2" fill="#594e56">Conjunto / Steirische</text>
+<rect x="264.5" y="122" width="92" height="18" rx="9" fill="#1d7373"/>
+<text x="310.5" y="134" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">BISONORIC</text>
+<rect x="232" y="150" width="157" height="118" rx="6" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+<rect x="250" y="174" width="22" height="72" rx="4" fill="#1d7373"/>
+<rect x="272" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="283" y="178" width="10" height="64" fill="#423846" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="294" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="305" y="178" width="10" height="64" fill="#423846" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="316" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="327" y="168" width="42" height="84" rx="5" fill="#1d7373"/>
+<circle cx="339" cy="180" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="339" cy="190" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="339" cy="200" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="339" cy="210" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="339" cy="220" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="339" cy="230" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="339" cy="240" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="348" cy="183" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="348" cy="193" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="348" cy="203" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="348" cy="213" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="348" cy="223" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="348" cy="233" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="348" cy="243" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="357" cy="180" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="357" cy="190" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="357" cy="200" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="357" cy="210" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="357" cy="220" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="357" cy="230" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<circle cx="357" cy="240" r="2.7" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<text x="232" y="288" font-size="10.2" fill="#1c161e">• Push ≠ Pull per button</text>
+<text x="232" y="307" font-size="10.2" fill="#1c161e">• 31–34 treble buttons</text>
+<text x="232" y="326" font-size="10.2" fill="#1c161e">• 12 bass buttons</text>
+<text x="232" y="345" font-size="10.2" fill="#1c161e">• Keys: 3 rows (G/C/F)</text>
+<text x="232" y="364" font-size="10.2" fill="#1c161e">• Styles: Tex-Mex, Norteño,</text>
+<text x="232" y="383" font-size="10.2" fill="#1c161e">  Vallenato, Alpine folk</text>
+<rect x="416" y="74" width="185" height="336" rx="8" fill="#fae8eb" stroke="#a8263b" stroke-width="1.6"/>
+<text x="508.5" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#a8263b">3. Piano Accordion</text>
+<text x="508.5" y="114" text-anchor="middle" font-size="10.2" fill="#594e56">Chromatic Piano Treble</text>
+<rect x="462.5" y="122" width="92" height="18" rx="9" fill="#a8263b"/>
+<text x="508.5" y="134" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">UNISONORIC</text>
+<rect x="430" y="150" width="157" height="118" rx="6" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+<rect x="448" y="174" width="22" height="72" rx="4" fill="#a8263b"/>
+<rect x="470" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="481" y="178" width="10" height="64" fill="#423846" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="492" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="503" y="178" width="10" height="64" fill="#423846" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="514" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="525" y="168" width="42" height="84" rx="5" fill="#a8263b"/>
+<rect x="543" y="174" width="20" height="8" rx="1" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<rect x="543" y="179" width="12" height="4.5" rx="0.8" fill="#1c161e"/>
+<rect x="543" y="183" width="20" height="8" rx="1" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<rect x="543" y="188" width="12" height="4.5" rx="0.8" fill="#1c161e"/>
+<rect x="543" y="192" width="20" height="8" rx="1" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<rect x="543" y="201" width="20" height="8" rx="1" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<rect x="543" y="206" width="12" height="4.5" rx="0.8" fill="#1c161e"/>
+<rect x="543" y="210" width="20" height="8" rx="1" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<rect x="543" y="215" width="12" height="4.5" rx="0.8" fill="#1c161e"/>
+<rect x="543" y="219" width="20" height="8" rx="1" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<rect x="543" y="224" width="12" height="4.5" rx="0.8" fill="#1c161e"/>
+<rect x="543" y="228" width="20" height="8" rx="1" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<rect x="543" y="237" width="20" height="8" rx="1" fill="#fffdf8" stroke="#1c161e" stroke-width="0.7"/>
+<text x="430" y="288" font-size="10.2" fill="#1c161e">• Push = Pull same pitch</text>
+<text x="430" y="307" font-size="10.2" fill="#1c161e">• 26–41 piano keys (F3–A6)</text>
+<text x="430" y="326" font-size="10.2" fill="#1c161e">• 48–120 Stradella basses</text>
+<text x="430" y="345" font-size="10.2" fill="#1c161e">• All 12 keys equally</text>
+<text x="430" y="364" font-size="10.2" fill="#1c161e">• Styles: Jazz, Polka,</text>
+<text x="430" y="383" font-size="10.2" fill="#1c161e">  Tango, Classical, Pop</text>
+<rect x="614" y="74" width="185" height="336" rx="8" fill="#e4eef9" stroke="#2d5284" stroke-width="1.6"/>
+<text x="706.5" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5284">4. Chromatic Button</text>
+<text x="706.5" y="114" text-anchor="middle" font-size="10.2" fill="#594e56">CBA (C- &amp; B-System)</text>
+<rect x="660.5" y="122" width="92" height="18" rx="9" fill="#2d5284"/>
+<text x="706.5" y="134" text-anchor="middle" font-size="9" font-weight="700" fill="#ffffff">UNISONORIC</text>
+<rect x="628" y="150" width="157" height="118" rx="6" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+<rect x="646" y="174" width="22" height="72" rx="4" fill="#2d5284"/>
+<rect x="668" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="679" y="178" width="10" height="64" fill="#423846" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="690" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="701" y="178" width="10" height="64" fill="#423846" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="712" y="178" width="10" height="64" fill="#29222b" stroke="#e5b869" stroke-width="0.9"/>
+<rect x="723" y="168" width="42" height="84" rx="5" fill="#2d5284"/>
+<circle cx="733.0" cy="178.0" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="733.0" cy="186.8" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="733.0" cy="195.6" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="733.0" cy="204.4" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="733.0" cy="213.2" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="733.0" cy="222.0" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="733.0" cy="230.8" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="733.0" cy="239.60000000000002" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="740.5" cy="181.0" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="740.5" cy="189.8" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="740.5" cy="198.6" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="740.5" cy="207.4" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="740.5" cy="216.2" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="740.5" cy="225.0" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="740.5" cy="233.8" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="740.5" cy="242.60000000000002" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="748.0" cy="178.0" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="748.0" cy="186.8" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="748.0" cy="195.6" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="748.0" cy="204.4" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="748.0" cy="213.2" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="748.0" cy="222.0" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="748.0" cy="230.8" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="748.0" cy="239.60000000000002" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="755.5" cy="181.0" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="755.5" cy="189.8" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="755.5" cy="198.6" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="755.5" cy="207.4" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="755.5" cy="216.2" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="755.5" cy="225.0" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="755.5" cy="233.8" r="2.4" fill="#fffdf8" stroke="#1c161e" stroke-width="0.6"/>
+<circle cx="755.5" cy="242.60000000000002" r="2.4" fill="#1c161e" stroke="#1c161e" stroke-width="0.6"/>
+<text x="628" y="288" font-size="10.2" fill="#1c161e">• Push = Pull same pitch</text>
+<text x="628" y="307" font-size="10.2" fill="#1c161e">• 3–5 rows (62–106 btns)</text>
+<text x="628" y="326" font-size="10.2" fill="#1c161e">• 120 Stradella / Free-Bass</text>
+<text x="628" y="345" font-size="10.2" fill="#1c161e">• Isomorphic 3-shape scales</text>
+<text x="628" y="364" font-size="10.2" fill="#1c161e">• Styles: French Musette,</text>
+<text x="628" y="383" font-size="10.2" fill="#1c161e">  Russian Bayan, Classical</text>
+  </g>
+</svg>

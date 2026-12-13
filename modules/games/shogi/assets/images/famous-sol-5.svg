@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 348" width="900" height="348" role="img">
+  <title>Solution to Shogi Puzzle 5: Cracking the Classic Mino Castle</title>
+  <defs>
+    <linearGradient id="kaya" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebd09a"/>
+      <stop offset="50%" stop-color="#e2bd76"/>
+      <stop offset="100%" stop-color="#d7ab5e"/>
+    </linearGradient>
+    <linearGradient id="koma" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf3dc"/>
+      <stop offset="100%" stop-color="#eed7a8"/>
+    </linearGradient>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#b33b28"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#256d57"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1a130d"/>
+    </marker>
+  </defs>
+  <rect width="900" height="348" rx="10" fill="#faf4e8" stroke="#cbb48b" stroke-width="1.5"/>
+  <text x="20" y="27" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="15" font-weight="800" fill="#256d57">Illustrated Solution — Puzzle 5: Cracking the Classic Mino Castle</text>
+  <text x="880" y="26" text-anchor="end" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="12" font-weight="700" fill="#5e4b38">Verified 5-ply Mate</text>
+  <line x1="18" y1="36" x2="882" y2="36" stroke="#cbb48b" stroke-width="1"/>
+  <rect x="16.0" y="46" width="277.3" height="288" rx="8" fill="#fffaf0" stroke="#cbb48b" stroke-width="1.2"/>
+  <text x="28.0" y="66" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11.5" font-weight="700" fill="#b33b28">1. S*7a → 1... G6a-7a</text>
+  <text x="28.0" y="82" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.8" fill="#5e4b38">S*7a (if K-9b, 2. G*8b mates!)</text>
+  <rect x="25.166666666666657" y="143.0" width="223" height="140" rx="3" fill="#8b5d2a"/>
+  <rect x="29.166666666666657" y="147.0" width="215" height="132" fill="url(#kaya)"/>
+  <rect x="29.166666666666657" y="147.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="29.166666666666657" y="191.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="29.166666666666657" y="235.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="116.16666666666666" y="148.0" width="41" height="42" fill="rgba(179,59,40,0.22)"/>
+  <line x1="29.166666666666657" y1="147.0" x2="29.166666666666657" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="72.16666666666666" y1="147.0" x2="72.16666666666666" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="115.16666666666666" y1="147.0" x2="115.16666666666666" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="158.16666666666666" y1="147.0" x2="158.16666666666666" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="201.16666666666666" y1="147.0" x2="201.16666666666666" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="244.16666666666666" y1="147.0" x2="244.16666666666666" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="29.166666666666657" y1="147.0" x2="244.16666666666666" y2="147.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="29.166666666666657" y1="191.0" x2="244.16666666666666" y2="191.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="29.166666666666657" y1="235.0" x2="244.16666666666666" y2="235.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="29.166666666666657" y1="279.0" x2="244.16666666666666" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <text x="50.66666666666666" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">9</text>
+  <text x="93.66666666666666" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">8</text>
+  <text x="136.66666666666666" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">7</text>
+  <text x="179.66666666666666" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">6</text>
+  <text x="222.66666666666666" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">5</text>
+  <text x="258.16666666666663" y="173.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">一</text>
+  <text x="274.16666666666663" y="173.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(a)</text>
+  <text x="258.16666666666663" y="217.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">二</text>
+  <text x="274.16666666666663" y="217.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(b)</text>
+  <text x="258.16666666666663" y="261.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">三</text>
+  <text x="274.16666666666663" y="261.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(c)</text>
+  <line x1="167.6" y1="169.0" x2="147.4" y2="169.0" stroke="#2c5a7a" stroke-width="2.6" stroke-dasharray="5,4" marker-end="url(#arr-ink)"/>
+  <g transform="translate(93.7,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">玉</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">K</text>
+  </g>
+
+  <g transform="translate(136.7,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">銀</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">S</text>
+  </g>
+
+  <g transform="translate(179.7,169.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">金</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">G</text>
+  </g>
+
+  <g transform="translate(222.7,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">金</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">G</text>
+  </g>
+
+  <g transform="translate(50.7,169.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">香</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">L</text>
+  </g>
+
+  <g transform="translate(93.7,169.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">桂</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">N</text>
+  </g>
+
+  <g transform="translate(50.7,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(93.7,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(136.7,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(222.7,169.0) rotate(0)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#b8291d">龍</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#b8291d" opacity="0.82">+R</text>
+  </g>
+
+  <g transform="translate(179.7,257.0) rotate(0)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">桂</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">N</text>
+  </g>
+
+  <g transform="translate(136.7,169.0) rotate(0)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#b33b28" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">銀</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">S</text>
+  </g>
+
+  <rect x="120.7" y="136.9" width="32" height="14" rx="4" fill="#b33b28"/>
+  <text x="136.7" y="146.9" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="9.5" font-weight="700" fill="#ffffff">S*7a</text>
+  <text x="302.3" y="195.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="800" fill="#8b5d2a">→</text>
+  <rect x="311.3" y="46" width="277.3" height="288" rx="8" fill="#fffaf0" stroke="#cbb48b" stroke-width="1.2"/>
+  <text x="323.3" y="66" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11.5" font-weight="700" fill="#b33b28">2. +R5a-7a → 2... K8b-9b</text>
+  <text x="323.3" y="82" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.8" fill="#5e4b38">Dragon crashes in (by N 6c)</text>
+  <rect x="320.5" y="143.0" width="223" height="140" rx="3" fill="#8b5d2a"/>
+  <rect x="324.5" y="147.0" width="215" height="132" fill="url(#kaya)"/>
+  <rect x="324.5" y="147.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="324.5" y="191.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="324.5" y="235.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="411.5" y="148.0" width="41" height="42" fill="rgba(179,59,40,0.22)"/>
+  <rect x="325.5" y="192.0" width="41" height="42" fill="rgba(44,90,122,0.16)"/>
+  <line x1="324.5" y1="147.0" x2="324.5" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="367.5" y1="147.0" x2="367.5" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="410.5" y1="147.0" x2="410.5" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="453.5" y1="147.0" x2="453.5" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="496.5" y1="147.0" x2="496.5" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="539.5" y1="147.0" x2="539.5" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="324.5" y1="147.0" x2="539.5" y2="147.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="324.5" y1="191.0" x2="539.5" y2="191.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="324.5" y1="235.0" x2="539.5" y2="235.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="324.5" y1="279.0" x2="539.5" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <text x="346.0" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">9</text>
+  <text x="389.0" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">8</text>
+  <text x="432.0" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">7</text>
+  <text x="475.0" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">6</text>
+  <text x="518.0" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">5</text>
+  <text x="553.5" y="173.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">一</text>
+  <text x="569.5" y="173.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(a)</text>
+  <text x="553.5" y="217.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">二</text>
+  <text x="569.5" y="217.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(b)</text>
+  <text x="553.5" y="261.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">三</text>
+  <text x="569.5" y="261.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(c)</text>
+  <line x1="506.0" y1="169.0" x2="442.8" y2="169.0" stroke="#b33b28" stroke-width="2.6" marker-end="url(#arr-red)"/>
+  <line x1="377.0" y1="213.0" x2="356.8" y2="213.0" stroke="#2c5a7a" stroke-width="2.6" stroke-dasharray="5,4" marker-end="url(#arr-ink)"/>
+  <g transform="translate(389.0,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">玉</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">K</text>
+  </g>
+
+  <g transform="translate(432.0,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">銀</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">S</text>
+  </g>
+
+  <g transform="translate(518.0,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">金</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">G</text>
+  </g>
+
+  <g transform="translate(346.0,169.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">香</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">L</text>
+  </g>
+
+  <g transform="translate(389.0,169.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">桂</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">N</text>
+  </g>
+
+  <g transform="translate(346.0,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(389.0,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(432.0,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(475.0,257.0) rotate(0)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">桂</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">N</text>
+  </g>
+
+  <g transform="translate(432.0,169.0) rotate(0)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#b33b28" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#b8291d">龍</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#b8291d" opacity="0.82">+R</text>
+  </g>
+
+  <text x="597.7" y="195.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="800" fill="#8b5d2a">→</text>
+  <rect x="606.7" y="46" width="277.3" height="288" rx="8" fill="#f4faf6" stroke="#256d57" stroke-width="1.8"/>
+  <text x="618.7" y="66" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11.5" font-weight="700" fill="#256d57">3. G*8b — CHECKMATE!</text>
+  <text x="618.7" y="82" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="10.8" fill="#5e4b38">Gold supported by Dragon 7a</text>
+  <rect x="615.8333333333333" y="143.0" width="223" height="140" rx="3" fill="#8b5d2a"/>
+  <rect x="619.8333333333333" y="147.0" width="215" height="132" fill="url(#kaya)"/>
+  <rect x="619.8333333333333" y="147.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="619.8333333333333" y="191.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="619.8333333333333" y="235.0" width="215" height="44" fill="#b33b28" opacity="0.10"/>
+  <rect x="663.8333333333333" y="192.0" width="41" height="42" fill="rgba(37,109,87,0.24)"/>
+  <rect x="620.8333333333333" y="192.0" width="41" height="42" fill="rgba(179,59,40,0.16)"/>
+  <line x1="619.8333333333333" y1="147.0" x2="619.8333333333333" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="662.8333333333333" y1="147.0" x2="662.8333333333333" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="705.8333333333333" y1="147.0" x2="705.8333333333333" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="748.8333333333333" y1="147.0" x2="748.8333333333333" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="791.8333333333333" y1="147.0" x2="791.8333333333333" y2="279.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="834.8333333333333" y1="147.0" x2="834.8333333333333" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="619.8333333333333" y1="147.0" x2="834.8333333333333" y2="147.0" stroke="#1a130d" stroke-width="1.6"/>
+  <line x1="619.8333333333333" y1="191.0" x2="834.8333333333333" y2="191.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="619.8333333333333" y1="235.0" x2="834.8333333333333" y2="235.0" stroke="#1a130d" stroke-width="0.9"/>
+  <line x1="619.8333333333333" y1="279.0" x2="834.8333333333333" y2="279.0" stroke="#1a130d" stroke-width="1.6"/>
+  <text x="641.3333333333333" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">9</text>
+  <text x="684.3333333333333" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">8</text>
+  <text x="727.3333333333333" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">7</text>
+  <text x="770.3333333333333" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">6</text>
+  <text x="813.3333333333333" y="136.0" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">5</text>
+  <text x="848.8333333333333" y="173.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">一</text>
+  <text x="864.8333333333333" y="173.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(a)</text>
+  <text x="848.8333333333333" y="217.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">二</text>
+  <text x="864.8333333333333" y="217.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(b)</text>
+  <text x="848.8333333333333" y="261.0" text-anchor="middle" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="13" font-weight="700" fill="#231a12">三</text>
+  <text x="864.8333333333333" y="261.0" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="11" fill="#5e4b38">(c)</text>
+  <line x1="672.3" y1="213.0" x2="652.1" y2="213.0" stroke="#256d57" stroke-width="2.6" marker-end="url(#arr-teal)"/>
+  <g transform="translate(641.3,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">玉</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">K</text>
+  </g>
+
+  <g transform="translate(727.3,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">銀</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">S</text>
+  </g>
+
+  <g transform="translate(813.3,213.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">金</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">G</text>
+  </g>
+
+  <g transform="translate(641.3,169.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">香</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">L</text>
+  </g>
+
+  <g transform="translate(684.3,169.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">桂</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">N</text>
+  </g>
+
+  <g transform="translate(641.3,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(684.3,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(727.3,257.0) rotate(180)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">歩</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">P</text>
+  </g>
+
+  <g transform="translate(770.3,257.0) rotate(0)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">桂</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">N</text>
+  </g>
+
+  <g transform="translate(727.3,169.0) rotate(0)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#b8291d">龍</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#b8291d" opacity="0.82">+R</text>
+  </g>
+
+  <g transform="translate(684.3,213.0) rotate(0)">
+    <polygon points="0.0,-17.8 13.0,-9.3 16.6,17.8 -16.6,17.8 -13.0,-9.3" fill="url(#koma)" stroke="#256d57" stroke-width="2.2" stroke-linejoin="round"/>
+    <text x="0" y="-1.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="16.3" font-weight="700" fill="#1a130d">金</text>
+    <text x="0" y="13.9" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="8.1" font-weight="700" fill="#1a130d" opacity="0.82">G</text>
+  </g>
+
+  <rect x="668.3" y="180.9" width="32" height="14" rx="4" fill="#b33b28"/>
+  <text x="684.3" y="190.9" text-anchor="middle" font-family='"Plex Mono", ui-monospace, "SF Mono", "DejaVu Sans Mono", Menlo, monospace' font-size="9.5" font-weight="700" fill="#ffffff">G*8b</text>
+</svg>

@@ -1,0 +1,1451 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive Shogi Board Lab</title>
+<style>
+:root {
+  --wood-hi: #efd49f;
+  --wood-mid: #e1b86d;
+  --wood-lo: #cfa050;
+  --wood-edge: #7b4e1f;
+  --wood-dark: #3d2410;
+  --panel-bg: #f8efdc;
+  --panel-2: #efe1c4;
+  --ink: #22160c;
+  --ink-2: #5c4630;
+  --line: #bfa47a;
+  --red: #b33b28;
+  --teal: #1f6b53;
+  --blue: #265678;
+  --gold: #a97319;
+  --koma-hi: #fdf4de;
+  --koma-lo: #ecd3a0;
+  --koma-edge: #795023;
+  --jp: "Noto Serif CJK JP","Hiragino Mincho ProN","Yu Mincho","IPAexMincho","DejaVu Serif",serif;
+  --ui: system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans CJK JP",sans-serif;
+  --mono: ui-monospace,"SF Mono","DejaVu Sans Mono",Menlo,monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #26180d; color: var(--ink); font-family: var(--ui); font-size: 14px; line-height: 1.45; }
+.lab {
+  background: linear-gradient(180deg, #faf2e2, #f2e4c8);
+  border: 2px solid var(--wood-edge);
+  border-radius: 8px;
+  overflow: hidden;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.lab-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 9px 13px;
+  background: linear-gradient(180deg, #4b2d14, #371f0d);
+  color: #f9ecd2;
+  border-bottom: 2px solid var(--wood-edge);
+}
+.lab-title { font-weight: 800; font-size: 13.5px; letter-spacing: .01em; display: flex; align-items: center; gap: 8px; }
+.lab-badge {
+  display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: 11px; font-weight: 700;
+  background: var(--red); color: #fffaf0; text-transform: uppercase; letter-spacing: .04em;
+}
+.lab-badge.ok { background: var(--teal); }
+.lab-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.tbtn {
+  appearance: none; border: 1px solid #966837; background: #5a371a; color: #fae9c8;
+  border-radius: 4px; padding: 4px 9px; font-size: 12px; font-weight: 600; cursor: pointer;
+  transition: background .12s, border-color .12s;
+}
+.tbtn:hover { background: #6f4521; border-color: #d6a45c; }
+.tbtn.on { background: var(--red); border-color: #f3b19c; color: #fff; }
+.tbtn:disabled { opacity: .45; cursor: not-allowed; }
+
+.lab-main {
+  display: grid;
+  grid-template-columns: minmax(270px, auto) minmax(240px, 1fr);
+  gap: 14px;
+  padding: 12px 14px 14px;
+  align-items: start;
+  flex: 1;
+}
+@media (max-width: 680px) {
+  .lab-main { grid-template-columns: 1fr; padding: 10px; gap: 10px; }
+}
+
+/* Board column */
+.board-col { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.komadai {
+  width: 100%; max-width: 396px; min-height: 46px;
+  background: linear-gradient(180deg, #d7ae67, #c69648);
+  border: 1.5px solid var(--wood-edge); border-radius: 6px;
+  padding: 5px 8px;
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,.18);
+}
+.komadai-lbl {
+  font-size: 11px; font-weight: 800; color: #3b220c; text-transform: uppercase;
+  letter-spacing: .03em; margin-right: 4px; white-space: nowrap;
+}
+.hand-empty { font-size: 11.5px; font-style: italic; color: #5b3c1b; }
+.hand-btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 40px; padding: 0; border: 0; background: transparent; cursor: pointer;
+}
+.hand-btn.sel .koma { box-shadow: 0 0 0 2.5px var(--red); transform: translateY(-2px); }
+.hand-cnt {
+  position: absolute; right: -3px; bottom: -2px; min-width: 16px; height: 16px; padding: 0 3px;
+  border-radius: 8px; background: var(--wood-dark); color: #fff6e4; font-size: 10px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center; pointer-events: none;
+}
+
+/* Shogiban Grid */
+.board-shell {
+  position: relative;
+  padding: 20px 26px 10px 10px;
+  background: linear-gradient(135deg, #98652e, #6f4419);
+  border: 2px solid var(--wood-dark);
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(34,22,12,.22);
+  max-width: 100%;
+}
+.file-row {
+  display: grid; margin-bottom: 3px;
+  text-align: center; font-size: 11px; font-weight: 800; color: #faebd0;
+}
+.board-wrap { display: flex; align-items: stretch; }
+.board-grid {
+  display: grid;
+  background: linear-gradient(160deg, var(--wood-hi), var(--wood-mid) 52%, var(--wood-lo));
+  border: 2px solid #22160c;
+  position: relative;
+}
+.rank-col {
+  display: grid; margin-left: 5px;
+  align-items: center; text-align: center;
+  font-size: 10.5px; font-weight: 700; color: #faebd0; line-height: 1.05;
+  width: 20px;
+}
+.sq {
+  position: relative;
+  border: 0.5px solid rgba(34,22,12,.68);
+  padding: 0; margin: 0;
+  background: transparent;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  user-select: none;
+}
+.sq.zone-b { background: rgba(179,59,40,.09); }
+.sq.zone-w { background: rgba(38,86,120,.08); }
+.sq.sel { background: rgba(179,59,40,.30) !important; box-shadow: inset 0 0 0 2px var(--red); }
+.sq.last { background: rgba(212,158,34,.32); }
+.sq.target { box-shadow: inset 0 0 0 2.5px var(--teal); background: rgba(31,107,83,.22) !important; }
+.sq.wrong { background: rgba(179,59,40,.34) !important; }
+.sq.legal::after {
+  content: ""; position: absolute; width: 11px; height: 11px; border-radius: 50%;
+  background: rgba(31,107,83,.62); pointer-events: none; z-index: 3;
+}
+.sq.legal.has-piece::after {
+  width: calc(100% - 6px); height: calc(100% - 6px); border-radius: 4px;
+  background: transparent; border: 2.5px solid rgba(179,59,40,.78);
+}
+.sq.hoshi::before {
+  content: ""; position: absolute; width: 6px; height: 6px; border-radius: 50%;
+  background: #22160c; right: -3.5px; bottom: -3.5px; z-index: 2; pointer-events: none;
+}
+.sq:hover { background: rgba(255,250,235,.22); }
+
+/* Pentagonal wooden Koma */
+.koma {
+  width: 84%; height: 88%;
+  background: linear-gradient(180deg, var(--koma-hi), var(--koma-lo));
+  clip-path: polygon(50% 2%, 88% 22%, 98% 98%, 2% 98%, 12% 22%);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  position: relative;
+  filter: drop-shadow(0 1px 1.2px rgba(42,24,8,.55));
+  transition: transform .12s ease;
+  pointer-events: none;
+}
+.koma.w { transform: rotate(180deg); }
+.koma-kanji {
+  font-family: var(--jp); font-weight: 800; line-height: 1;
+  color: #1c120a; font-size: var(--kfs, 18px);
+  margin-top: 2px;
+}
+.koma.prom .koma-kanji { color: #b72419; }
+.koma-en {
+  font-family: var(--mono); font-size: var(--efs, 8.5px); font-weight: 800;
+  color: rgba(28,18,10,.78); line-height: 1; margin-top: 1px;
+}
+.koma.prom .koma-en { color: rgba(183,36,25,.88); }
+.hide-en .koma-en { display: none; }
+
+/* Side control / verification panel */
+.side-col { display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+.card {
+  background: #fffaf0;
+  border: 1.5px solid var(--line);
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+.card h4 { margin: 0 0 5px; font-size: 13px; color: var(--wood-dark); display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.goal-txt { margin: 0; font-size: 12.8px; color: var(--ink); }
+.sub-tabs { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.stab {
+  border: 1.5px solid var(--line); background: var(--panel-2); color: var(--ink);
+  border-radius: 4px; padding: 3px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+}
+.stab.active { background: var(--red); border-color: var(--wood-dark); color: #fffaf0; }
+.stab.solved { border-color: var(--teal); color: var(--teal); }
+.stab.solved.active { background: var(--teal); color: #fff; }
+
+.status-box {
+  padding: 8px 10px; border-radius: 6px; font-size: 12.6px; font-weight: 600;
+  border: 1.5px solid var(--line); background: var(--panel-2); color: var(--ink);
+}
+.status-box.ok { background: #e3f4ec; border-color: var(--teal); color: #124836; }
+.status-box.err { background: #fbe8e4; border-color: var(--red); color: #7e1f12; }
+.status-box.info { background: #edf3f8; border-color: var(--blue); color: #183d58; }
+
+.act-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.abtn {
+  border: 1.5px solid var(--wood-edge); background: var(--panel-2); color: var(--ink);
+  border-radius: 5px; padding: 6px 11px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.abtn:hover { filter: brightness(.96); }
+.abtn.primary { background: var(--red); color: #fffaf0; border-color: var(--wood-dark); }
+.abtn.verify { background: var(--teal); color: #fffaf0; border-color: #134a38; }
+
+/* Piece placement tray */
+.tray { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.tray-item {
+  display: inline-flex; align-items: center; gap: 5px; padding: 4px 7px;
+  border: 1.5px solid var(--line); border-radius: 5px; background: var(--panel-bg);
+  cursor: pointer; font-size: 12px; font-weight: 700; color: var(--ink);
+}
+.tray-item.sel { border-color: var(--red); background: #fbe9e2; box-shadow: 0 0 0 1px var(--red); }
+
+/* Interactive Quiz / Scenario / Calculator inputs */
+.q-block { display: flex; flex-direction: column; gap: 7px; margin-top: 6px; }
+.q-prompt { font-size: 12.6px; font-weight: 700; color: var(--ink); }
+.q-opts { display: flex; flex-direction: column; gap: 5px; }
+.q-opt {
+  text-align: left; padding: 7px 9px; border-radius: 5px; border: 1.5px solid var(--line);
+  background: var(--panel-bg); color: var(--ink); font-size: 12.3px; cursor: pointer; font-weight: 500;
+}
+.q-opt:hover { border-color: var(--wood-edge); background: var(--panel-2); }
+.q-opt.chosen { border-color: var(--blue); background: #e5eff7; font-weight: 700; }
+.q-opt.right { border-color: var(--teal); background: #dff3ea; font-weight: 700; }
+.q-opt.wrong { border-color: var(--red); background: #fbe6e2; }
+.q-input {
+  width: 100%; padding: 6px 8px; border: 1.5px solid var(--line); border-radius: 5px;
+  font-family: var(--mono); font-size: 12px; background: #fff; color: var(--ink);
+}
+
+/* Furigoma & Clock & SFEN extras */
+.furi-row { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
+.furi-pawn {
+  width: 38px; height: 42px; display: flex; align-items: center; justify-content: center;
+  font-family: var(--jp); font-weight: 800; font-size: 17px;
+  background: linear-gradient(180deg, var(--koma-hi), var(--koma-lo));
+  clip-path: polygon(50% 2%, 88% 22%, 98% 98%, 2% 98%, 12% 22%);
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,.45));
+}
+.furi-pawn.to { color: #b72419; }
+.furi-pawn.edge { opacity: .6; outline: 2px dashed var(--blue); }
+
+.clock-bar {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px;
+}
+.clk {
+  padding: 7px 9px; border-radius: 5px; border: 1.5px solid var(--line); background: var(--panel-bg);
+  text-align: center;
+}
+.clk.active { border-color: var(--red); background: #fcebe5; }
+.clk-t { font-family: var(--mono); font-size: 16px; font-weight: 800; }
+.clk-l { font-size: 11px; color: var(--ink-2); font-weight: 700; }
+
+.sfen-box {
+  font-family: var(--mono); font-size: 11px; background: var(--panel-2);
+  border: 1px solid var(--line); border-radius: 4px; padding: 5px 7px;
+  word-break: break-all; color: var(--ink);
+}
+.kifu-log {
+  font-family: var(--mono); font-size: 11.5px; max-height: 76px; overflow-y: auto;
+  background: var(--panel-bg); border: 1px solid var(--line); border-radius: 4px; padding: 5px 7px;
+}
+
+/* Promotion modal overlay */
+.modal-bg {
+  position: fixed; inset: 0; background: rgba(24,14,6,.62);
+  display: none; align-items: center; justify-content: center; z-index: 50;
+}
+.modal-bg.open { display: flex; }
+.modal {
+  background: #fffaf0; border: 2px solid var(--wood-edge); border-radius: 8px;
+  padding: 16px 18px; width: 280px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.4);
+}
+.modal h3 { margin: 0 0 8px; font-size: 15px; color: var(--wood-dark); }
+.modal p { margin: 0 0 12px; font-size: 12.5px; color: var(--ink-2); }
+.modal-btns { display: flex; gap: 10px; justify-content: center; }
+.pchoice {
+  flex: 1; padding: 9px 10px; border-radius: 6px; border: 2px solid var(--wood-edge);
+  background: var(--panel-2); cursor: pointer; font-weight: 800; font-size: 13px; color: var(--ink);
+}
+.pchoice.prom { background: #fbe8e2; border-color: var(--red); color: #961e14; }
+.pchoice:hover { filter: brightness(.95); }
+</style>
+</head>
+<body>
+<div class="lab" id="labRoot">
+  <header class="lab-head">
+    <div class="lab-title">
+      <span class="lab-badge" id="labBadge">Interactive Board</span>
+      <span id="labTitle">Loading Shogi Lab…</span>
+    </div>
+    <div class="lab-tools">
+      <button type="button" class="tbtn" id="btnLegal" title="Highlight legal moves when a piece is selected">Move Hints: Off</button>
+      <button type="button" class="tbtn on" id="btnEn" title="Toggle English piece letters">Letters: On</button>
+      <button type="button" class="tbtn" id="btnUndo">Undo</button>
+      <button type="button" class="tbtn" id="btnReset">Reset</button>
+    </div>
+  </header>
+
+  <main class="lab-main">
+    <section class="board-col">
+      <div class="komadai" id="handW" aria-label="Gote (White) pieces in hand"></div>
+      <div class="board-shell">
+        <div class="file-row" id="fileRow"></div>
+        <div class="board-wrap">
+          <div class="board-grid" id="boardGrid"></div>
+          <div class="rank-col" id="rankCol"></div>
+        </div>
+      </div>
+      <div class="komadai" id="handB" aria-label="Sente (Black) pieces in hand"></div>
+    </section>
+
+    <section class="side-col">
+      <div class="card">
+        <h4><span id="taskHeading">Interactive Challenge</span><span id="stepProg" style="font-size:11.5px;color:var(--ink-2)"></span></h4>
+        <p class="goal-txt" id="goalText"></p>
+        <div class="sub-tabs" id="subTabs" style="display:none"></div>
+        <div class="tray" id="placeTray" style="display:none"></div>
+      </div>
+
+      <div class="status-box info" id="statusBox" aria-live="polite">Ready. Interact with the Shogi board to begin.</div>
+
+      <div class="card" id="extraCard" style="display:none"></div>
+
+      <div class="act-row" id="actionRow"></div>
+
+      <div class="card" id="logCard" style="display:none">
+        <h4><span>Move Log &amp; Live SFEN</span><button type="button" class="tbtn" id="btnCopySfen" style="padding:2px 7px;font-size:11px">Copy SFEN</button></h4>
+        <div class="kifu-log" id="kifuLog">No moves played yet.</div>
+        <div class="sfen-box" id="sfenBox" style="margin-top:6px"></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="modal-bg" id="promModal" role="dialog" aria-modal="true">
+  <div class="modal">
+    <h3 id="promTitle">Promote this piece?</h3>
+    <p id="promDesc">This move crosses or occurs inside the promotion zone.</p>
+    <div class="modal-btns">
+      <button type="button" class="pchoice prom" id="btnPromYes">Promote (+ 成)</button>
+      <button type="button" class="pchoice" id="btnPromNo">Decline (= 不成)</button>
+    </div>
+  </div>
+</div>
+
+<script src="shogi-exercises.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  const KANJI = {
+    K:"玉", K2:"王", R:"飛", B:"角", G:"金", S:"銀", N:"桂", L:"香", P:"歩",
+    "+R":"龍", "+B":"馬", "+S":"全", "+N":"圭", "+L":"杏", "+P":"と"
+  };
+  const NAMES = {
+    K:"King", R:"Rook", B:"Bishop", G:"Gold", S:"Silver", N:"Knight", L:"Lance", P:"Pawn",
+    "+R":"Dragon (+R)", "+B":"Horse (+B)", "+S":"Prom. Silver (+S)", "+N":"Prom. Knight (+N)", "+L":"Prom. Lance (+L)", "+P":"Tokin (+P)"
+  };
+  const RANK_JP = ["一","二","三","四","五","六","七","八","九"];
+  const RANK_EN = ["a","b","c","d","e","f","g","h","i"];
+  const HAND_ORDER = ["R","B","G","S","N","L","P"];
+
+  function sqKey(f, r) { return f + RANK_EN[r - 1]; }
+  function parseSq(s) { return [parseInt(s[0], 10), RANK_EN.indexOf(s[1]) + 1]; }
+  function cloneBoard(b) { const o = {}; for (const k in b) o[k] = { o: b[k].o, p: b[k].p }; return o; }
+  function cloneHands(h) { return { b: h.b.slice(), w: h.w.slice() }; }
+
+  // =========================================================================
+  // Full Official FESA / JSA Shogi Rules Engine
+  // =========================================================================
+  function rawAttacks(piece, owner, f, r, board) {
+    const d = owner === "b" ? -1 : 1;
+    const res = [];
+    const add = (nf, nr) => { if (nf >= 1 && nf <= 9 && nr >= 1 && nr <= 9) res.push([nf, nr]); };
+    const slide = (df, dr) => {
+      let nf = f + df, nr = r + dr;
+      while (nf >= 1 && nf <= 9 && nr >= 1 && nr <= 9) {
+        res.push([nf, nr]);
+        if (board[sqKey(nf, nr)]) break;
+        nf += df; nr += dr;
+      }
+    };
+    if (piece === "G" || piece === "+S" || piece === "+N" || piece === "+L" || piece === "+P") {
+      [[0,d],[-1,d],[1,d],[-1,0],[1,0],[0,-d]].forEach(([df,dr]) => add(f+df, r+dr));
+    } else if (piece === "S") {
+      [[0,d],[-1,d],[1,d],[-1,-d],[1,-d]].forEach(([df,dr]) => add(f+df, r+dr));
+    } else if (piece === "K" || piece === "K2") {
+      for (let df=-1; df<=1; df++) for (let dr=-1; dr<=1; dr++) if (df||dr) add(f+df, r+dr);
+    } else if (piece === "N") {
+      add(f-1, r+2*d); add(f+1, r+2*d);
+    } else if (piece === "P") {
+      add(f, r+d);
+    } else if (piece === "L") {
+      slide(0, d);
+    } else if (piece === "R" || piece === "+R") {
+      slide(1,0); slide(-1,0); slide(0,1); slide(0,-1);
+      if (piece === "+R") { add(f+1,r+1); add(f+1,r-1); add(f-1,r+1); add(f-1,r-1); }
+    } else if (piece === "B" || piece === "+B") {
+      slide(1,1); slide(1,-1); slide(-1,1); slide(-1,-1);
+      if (piece === "+B") { add(f+1,r); add(f-1,r); add(f,r+1); add(f,r-1); }
+    }
+    return res;
+  }
+
+  function inCheck(board, owner) {
+    let ksq = null;
+    for (const k in board) {
+      if (board[k].o === owner && (board[k].p === "K" || board[k].p === "K2")) { ksq = k; break; }
+    }
+    if (!ksq) return false;
+    const opp = owner === "b" ? "w" : "b";
+    for (const k in board) {
+      if (board[k].o !== opp) continue;
+      const [f, r] = parseSq(k);
+      for (const [af, ar] of rawAttacks(board[k].p, opp, f, r, board)) {
+        if (sqKey(af, ar) === ksq) return true;
+      }
+    }
+    return false;
+  }
+
+  function canPromote(piece, owner, r1, r2) {
+    if (!["R","B","S","N","L","P"].includes(piece)) return false;
+    return owner === "b" ? (r1 <= 3 || r2 <= 3) : (r1 >= 7 || r2 >= 7);
+  }
+  function mustPromote(piece, owner, r2) {
+    if (piece === "P" || piece === "L") return owner === "b" ? r2 === 1 : r2 === 9;
+    if (piece === "N") return owner === "b" ? r2 <= 2 : r2 >= 8;
+    return false;
+  }
+
+  function hasAnyLegalMove(board, hands, owner) {
+    const opp = owner === "b" ? "w" : "b";
+    // Board moves
+    for (const k in board) {
+      if (board[k].o !== owner) continue;
+      const [f, r] = parseSq(k);
+      const pc = board[k].p;
+      for (const [nf, nr] of rawAttacks(pc, owner, f, r, board)) {
+        const nk = sqKey(nf, nr);
+        if (board[nk] && board[nk].o === owner) continue;
+        const nb = cloneBoard(board);
+        delete nb[k];
+        nb[nk] = { o: owner, p: mustPromote(pc, owner, nr) ? "+" + pc : pc };
+        if (!inCheck(nb, owner)) return true;
+      }
+    }
+    // Drops (can interpose checks)
+    const uniqueHand = Array.from(new Set(hands[owner] || []));
+    for (const pc of uniqueHand) {
+      for (let f = 1; f <= 9; f++) {
+        for (let r = 1; r <= 9; r++) {
+          const dk = sqKey(f, r);
+          if (board[dk]) continue;
+          if (checkDropLegality(board, hands, owner, pc, f, r, true).ok) return true;
+        }
+      }
+    }
+    return false;
+  }
+
+  function checkDropLegality(board, hands, owner, pc, f, r, skipUchiCheck) {
+    const dk = sqKey(f, r);
+    if (board[dk]) return { ok: false, reason: "Square " + dk + " is already occupied." };
+    if ((pc === "P" || pc === "L") && ((owner === "b" && r === 1) || (owner === "w" && r === 9))) {
+      return { ok: false, reason: "Illegal immobile drop (FESA Art. 3.11b / JSA §2.4.2): a " + NAMES[pc] + " cannot be dropped on the last rank." };
+    }
+    if (pc === "N" && ((owner === "b" && r <= 2) || (owner === "w" && r >= 8))) {
+      return { ok: false, reason: "Illegal immobile drop (FESA Art. 3.11b / JSA §2.4.2): a Knight cannot be dropped on the last two ranks." };
+    }
+    if (pc === "P") {
+      for (const k in board) {
+        const [pf] = parseSq(k);
+        if (board[k].o === owner && board[k].p === "P" && pf === f) {
+          return { ok: false, reason: "Illegal Nifu (Double Pawn — FESA Art. 3.11a / JSA §2.4.1): you already have an unpromoted Pawn on file " + f + "!" };
+        }
+      }
+    }
+    const nb = cloneBoard(board);
+    nb[dk] = { o: owner, p: pc };
+    if (inCheck(nb, owner)) {
+      return { ok: false, reason: "Illegal move: leaves your own King in check!" };
+    }
+    const opp = owner === "b" ? "w" : "b";
+    if (!skipUchiCheck && pc === "P" && inCheck(nb, opp)) {
+      const nh = cloneHands(hands);
+      const idx = nh[owner].indexOf("P");
+      if (idx >= 0) nh[owner].splice(idx, 1);
+      if (!hasAnyLegalMove(nb, nh, opp)) {
+        return { ok: false, reason: "Illegal Uchifuzume (Pawn-Drop Mate — FESA Art. 3.11c / JSA §2.4.3): delivering immediate checkmate by dropping a Pawn is forbidden!" };
+      }
+    }
+    return { ok: true };
+  }
+
+  function legalMovesFrom(board, owner, fromKey) {
+    const cell = board[fromKey];
+    if (!cell || cell.o !== owner) return [];
+    const [f, r] = parseSq(fromKey);
+    const out = [];
+    for (const [nf, nr] of rawAttacks(cell.p, owner, f, r, board)) {
+      const nk = sqKey(nf, nr);
+      if (board[nk] && board[nk].o === owner) continue;
+      const nb = cloneBoard(board);
+      delete nb[fromKey];
+      nb[nk] = { o: owner, p: mustPromote(cell.p, owner, nr) ? "+" + cell.p : cell.p };
+      if (!inCheck(nb, owner)) out.push(nk);
+    }
+    return out;
+  }
+
+  function toSFEN(board, hands, turn, ply) {
+    const rows = [];
+    for (let r = 1; r <= 9; r++) {
+      let row = "", empty = 0;
+      for (let f = 9; f >= 1; f--) {
+        const c = board[sqKey(f, r)];
+        if (!c) { empty++; continue; }
+        if (empty) { row += empty; empty = 0; }
+        const p = c.p.replace("K2", "K");
+        const isP = p.startsWith("+");
+        const ch = isP ? p[1] : p;
+        row += (isP ? "+" : "") + (c.o === "b" ? ch.toUpperCase() : ch.toLowerCase());
+      }
+      if (empty) row += empty;
+      rows.push(row);
+    }
+    let hs = "";
+    for (const side of ["b", "w"]) {
+      for (const pc of HAND_ORDER) {
+        const cnt = (hands[side] || []).filter(x => x === pc).length;
+        if (cnt > 0) hs += (cnt > 1 ? cnt : "") + (side === "b" ? pc : pc.toLowerCase());
+      }
+    }
+    return rows.join("/") + " " + turn + " " + (hs || "-") + " " + ply;
+  }
+
+  function standardBoard() {
+    const b = {};
+    const back = ["L","N","S","G","K","G","S","N","L"];
+    for (let i = 0; i < 9; i++) {
+      const f = 9 - i;
+      b[sqKey(f, 1)] = { o: "w", p: back[i] };
+      b[sqKey(f, 3)] = { o: "w", p: "P" };
+      b[sqKey(f, 7)] = { o: "b", p: "P" };
+      b[sqKey(f, 9)] = { o: "b", p: back[i] === "K" ? "K2" : back[i] };
+    }
+    b["8b"] = { o: "w", p: "R" }; b["2b"] = { o: "w", p: "B" };
+    b["2h"] = { o: "b", p: "R" }; b["8h"] = { o: "b", p: "B" };
+    return b;
+  }
+
+  // =========================================================================
+  // Interactive Lab Controller
+  // =========================================================================
+  const EX_MAP = window.SHOGI_EXERCISES || {};
+  const exId = (location.hash.match(/ex=([^&]+)/) || [null, "11.1"])[1];
+  const exDef = EX_MAP[exId] || EX_MAP["11.1"];
+
+  let subIdx = 0;
+  let solvedSubs = {};
+  let cfg = null;
+  let board = {};
+  let hands = { b: [], w: [] };
+  let turn = "b";
+  let ply = 1;
+  let history = [];
+  let moveLog = [];
+  let selectedSq = null;
+  let selectedHand = null; // { owner, piece }
+  let selectedTray = null; // { owner, piece }
+  let lastSq = null;
+  let showLegal = false;
+  let showEn = true;
+  let stepIdx = 0;
+  let puzzleNode = null;
+  let verified = false;
+  let pendingProm = null;
+  let clkTimer = null;
+  let clkState = { b: 60, w: 60, active: null, byo: 30 };
+
+  const $ = id => document.getElementById(id);
+
+  function setStatus(msg, cls) {
+    const el = $("statusBox");
+    el.className = "status-box " + (cls || "info");
+    el.textContent = msg;
+  }
+
+  function markVerified(msg) {
+    verified = true;
+    solvedSubs[subIdx] = true;
+    const badge = $("labBadge");
+    badge.className = "lab-badge ok";
+    badge.textContent = "✓ Verified";
+    setStatus(msg || "Verified! Knowledge check passed — you can now tick 'Mark as done' below.", "ok");
+    renderSubTabs();
+  }
+
+  function activeConfig() {
+    if (exDef.variants && exDef.variants.length) return exDef.variants[subIdx];
+    return exDef;
+  }
+
+  function parseSFEN(sfen) {
+    const [bStr, tStr, hStr, pStr] = sfen.trim().split(/\s+/);
+    const b = {}, h = { b: [], w: [] };
+    const rows = bStr.split("/");
+    rows.forEach((row, ri) => {
+      let f = 9;
+      for (let i = 0; i < row.length; i++) {
+        const ch = row[i];
+        if (ch >= "1" && ch <= "9") { f -= parseInt(ch, 10); continue; }
+        let prom = false, c = ch;
+        if (ch === "+") { prom = true; c = row[++i]; }
+        const o = c === c.toUpperCase() ? "b" : "w";
+        const p = (prom ? "+" : "") + c.toUpperCase();
+        b[sqKey(f, ri + 1)] = { o, p };
+        f--;
+      }
+    });
+    if (hStr && hStr !== "-") {
+      let num = "";
+      for (const ch of hStr) {
+        if (ch >= "0" && ch <= "9") { num += ch; continue; }
+        const cnt = num ? parseInt(num, 10) : 1; num = "";
+        const o = ch === ch.toUpperCase() ? "b" : "w";
+        for (let k = 0; k < cnt; k++) h[o].push(ch.toUpperCase());
+      }
+    }
+    return { board: b, hands: h, turn: tStr || "b", ply: parseInt(pStr || "1", 10) };
+  }
+
+  function buildInitialBoard(c) {
+    if (c.sfen) return parseSFEN(c.sfen).board;
+    if (c.start === "standard") return standardBoard();
+    if (c.start === "handicap") {
+      const b = standardBoard();
+      (c.removeInit || []).forEach(sq => delete b[sq]);
+      return b;
+    }
+    const b = {};
+    for (const [sq, val] of Object.entries(c.board || {})) {
+      b[sq] = { o: val[0], p: val[1] };
+    }
+    return b;
+  }
+
+  function loadVariant(idx) {
+    subIdx = idx || 0;
+    cfg = activeConfig();
+    if (cfg.sfen) {
+      const sp = parseSFEN(cfg.sfen);
+      board = sp.board;
+      hands = sp.hands;
+      turn = cfg.turn || sp.turn;
+      ply = cfg.ply || sp.ply;
+    } else {
+      board = buildInitialBoard(cfg);
+      hands = { b: (cfg.handB || []).slice(), w: (cfg.handW || []).slice() };
+      turn = cfg.turn || "b";
+      ply = cfg.ply || 1;
+    }
+    history = [];
+    moveLog = [];
+    selectedSq = null;
+    selectedHand = null;
+    selectedTray = null;
+    lastSq = null;
+    stepIdx = 0;
+    verified = !!solvedSubs[subIdx];
+    puzzleNode = cfg.tree || null;
+    if (clkTimer) { clearInterval(clkTimer); clkTimer = null; }
+
+    $("labTitle").textContent = exDef.title || ("Exercise " + exId);
+    const badge = $("labBadge");
+    if (verified) { badge.className = "lab-badge ok"; badge.textContent = "✓ Verified"; }
+    else { badge.className = "lab-badge"; badge.textContent = cfg.badge || "Interactive Board"; }
+
+    $("taskHeading").textContent = cfg.heading || "Interactive Challenge";
+    $("goalText").textContent = cfg.goal || "";
+    $("stepProg").textContent = "";
+    renderSubTabs();
+    renderTray();
+    renderExtra();
+    renderActions();
+    renderAll();
+
+    if (cfg.mode === "square") {
+      updateSquarePrompt();
+    } else if (cfg.mode === "move" && cfg.steps) {
+      updateStepPrompt();
+    } else if (cfg.mode === "puzzle") {
+      setStatus(cfg.intro || "Your turn (Sente ▲). Click a piece on the board or on your komadai to play a forcing check!", "info");
+    } else if (cfg.mode === "place") {
+      setStatus(cfg.intro || (cfg.removeMode ? "Click the exact Gote pieces to remove from the board, then press Check Board." : "Select a piece from the tray above and click squares on the board, then press Check Board."), "info");
+    } else if (cfg.mode === "sandbox") {
+      setStatus(cfg.intro || "Full legal 9×9 Shogi board ready! Play moves for both sides — all official rules, promotions, komadai drops, and live SFEN are active.", "info");
+    } else {
+      setStatus(cfg.intro || "Inspect the board and complete the verification check below.", "info");
+    }
+  }
+
+  function renderSubTabs() {
+    const el = $("subTabs");
+    if (!exDef.variants || !exDef.variants.length) { el.style.display = "none"; return; }
+    el.style.display = "flex";
+    el.innerHTML = "";
+    exDef.variants.forEach((v, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "stab" + (i === subIdx ? " active" : "") + (solvedSubs[i] ? " solved" : "");
+      b.textContent = (solvedSubs[i] ? "✓ " : "") + v.tab;
+      b.onclick = () => loadVariant(i);
+      el.appendChild(b);
+    });
+  }
+
+  function renderTray() {
+    const el = $("placeTray");
+    if (cfg.mode !== "place" || !cfg.tray || !cfg.tray.length) { el.style.display = "none"; return; }
+    el.style.display = "flex";
+    el.innerHTML = "";
+    cfg.tray.forEach((item, i) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      const isSel = selectedTray && selectedTray.o === item[0] && selectedTray.p === item[1];
+      b.className = "tray-item" + (isSel ? " sel" : "");
+      b.textContent = KANJI[item[1]] + " " + (item[2] || NAMES[item[1]]);
+      b.onclick = () => {
+        selectedTray = isSel ? null : { o: item[0], p: item[1] };
+        renderTray();
+      };
+      el.appendChild(b);
+      if (i === 0 && !selectedTray) selectedTray = { o: item[0], p: item[1] };
+    });
+    // Re-highlight default selection
+    if (selectedTray) {
+      Array.from(el.children).forEach((ch, idx) => {
+        const it = cfg.tray[idx];
+        ch.classList.toggle("sel", selectedTray.o === it[0] && selectedTray.p === it[1]);
+      });
+    }
+  }
+
+  function renderExtra() {
+    const card = $("extraCard");
+    card.innerHTML = "";
+    let used = false;
+
+    // Furigoma interactive 5-pawn toss simulator
+    if (cfg.furigoma) {
+      used = true;
+      const h = document.createElement("h4");
+      h.textContent = "Furigoma Five-Pawn Toss Simulator";
+      card.appendChild(h);
+      const row = document.createElement("div");
+      row.className = "furi-row";
+      row.id = "furiRow";
+      card.appendChild(row);
+      const res = document.createElement("div");
+      res.id = "furiRes";
+      res.style.cssText = "font-size:12px;color:var(--ink-2);margin-bottom:6px;";
+      res.textContent = "Press Toss 5 Pawns to simulate an official Furigoma trial.";
+      card.appendChild(res);
+      const btn = document.createElement("button");
+      btn.type = "button"; btn.className = "abtn primary"; btn.textContent = "Toss 5 Pawns";
+      btn.onclick = () => {
+        row.innerHTML = "";
+        let fu = 0, to = 0, edge = 0;
+        for (let i = 0; i < 5; i++) {
+          const r = Math.random();
+          const d = document.createElement("div");
+          if (r < 0.08) { edge++; d.className = "furi-pawn edge"; d.textContent = "立"; d.title = "Standing/leaning (excluded)"; }
+          else if (r < 0.54) { fu++; d.className = "furi-pawn"; d.textContent = "歩"; d.title = "Fu (Pawn)"; }
+          else { to++; d.className = "furi-pawn to"; d.textContent = "と"; d.title = "To (Tokin)"; }
+          row.appendChild(d);
+        }
+        const ruling = fu > to ? "Sente (Black ▲) goes to the tosser (" + fu + " Fu vs " + to + " To)."
+          : to > fu ? "Sente (Black ▲) goes to the opponent (" + to + " To vs " + fu + " Fu)."
+          : "Tie (" + fu + "–" + to + (edge ? ", " + edge + " excluded" : "") + ") → Re-toss all 5 pawns!";
+        res.textContent = ruling;
+      };
+      card.appendChild(btn);
+    }
+
+    // Interactive Shogi Clock simulator
+    if (cfg.clock) {
+      used = true;
+      const h = document.createElement("h4");
+      h.textContent = "Interactive Shogi Clock (Main + 30s Byo-yomi)";
+      card.appendChild(h);
+      const bar = document.createElement("div");
+      bar.className = "clock-bar";
+      bar.innerHTML = '<div class="clk" id="clkB"><div class="clk-l">Sente ▲</div><div class="clk-t" id="clkBT">01:00</div></div>'
+        + '<div class="clk" id="clkW"><div class="clk-l">Gote △</div><div class="clk-t" id="clkWT">01:00</div></div>';
+      card.appendChild(bar);
+      const ctl = document.createElement("div");
+      ctl.className = "act-row"; ctl.style.marginTop = "7px";
+      const bStart = document.createElement("button"); bStart.type="button"; bStart.className="abtn primary"; bStart.textContent="Start Sente Clock";
+      const bPress = document.createElement("button"); bPress.type="button"; bPress.className="abtn"; bPress.textContent="Press Clock (Switch)";
+      const bStop = document.createElement("button"); bStop.type="button"; bStop.className="abtn"; bStop.textContent="Stop Both";
+      const fmt = s => String(Math.floor(s/60)).padStart(2,"0") + ":" + String(s%60).padStart(2,"0");
+      const paintClk = () => {
+        $("clkBT").textContent = fmt(clkState.b);
+        $("clkWT").textContent = fmt(clkState.w);
+        $("clkB").classList.toggle("active", clkState.active === "b");
+        $("clkW").classList.toggle("active", clkState.active === "w");
+      };
+      const tick = () => {
+        if (!clkState.active) return;
+        if (clkState[clkState.active] > 0) clkState[clkState.active]--;
+        paintClk();
+      };
+      bStart.onclick = () => { clkState.active = "b"; if (!clkTimer) clkTimer = setInterval(tick, 1000); paintClk(); };
+      bPress.onclick = () => { if (!clkState.active) clkState.active = "b"; else clkState.active = clkState.active === "b" ? "w" : "b"; if (!clkTimer) clkTimer = setInterval(tick, 1000); paintClk(); };
+      bStop.onclick = () => { clkState.active = null; if (clkTimer) { clearInterval(clkTimer); clkTimer = null; } paintClk(); };
+      ctl.append(bStart, bPress, bStop);
+      card.appendChild(ctl);
+    }
+
+    // Interactive Quiz / Verification checks (multiple-choice or exact input)
+    if (cfg.questions && cfg.questions.length) {
+      used = true;
+      const qb = document.createElement("div");
+      qb.className = "q-block";
+      cfg.questions.forEach((q, qi) => {
+        const pr = document.createElement("div");
+        pr.className = "q-prompt";
+        pr.textContent = (cfg.questions.length > 1 ? (qi + 1) + ". " : "") + q.q;
+        qb.appendChild(pr);
+        if (q.type === "input") {
+          const inp = document.createElement("input");
+          inp.type = "text"; inp.className = "q-input"; inp.id = "qin-" + qi;
+          inp.placeholder = q.placeholder || "Type your answer…";
+          qb.appendChild(inp);
+        } else {
+          const opts = document.createElement("div");
+          opts.className = "q-opts";
+          q.opts.forEach((opt, oi) => {
+            const b = document.createElement("button");
+            b.type = "button"; b.className = "q-opt";
+            b.dataset.qi = qi; b.dataset.oi = oi;
+            b.textContent = opt;
+            b.onclick = () => {
+              opts.querySelectorAll(".q-opt").forEach(x => x.classList.remove("chosen", "right", "wrong"));
+              b.classList.add("chosen");
+            };
+            opts.appendChild(b);
+          });
+          qb.appendChild(opts);
+        }
+      });
+      card.appendChild(qb);
+    }
+
+    card.style.display = used ? "block" : "none";
+  }
+
+  function renderActions() {
+    const row = $("actionRow");
+    row.innerHTML = "";
+    if (cfg.mode === "place") {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "abtn verify"; b.textContent = "Check Board";
+      b.onclick = checkPlacement;
+      row.appendChild(b);
+    }
+    if (cfg.questions && cfg.questions.length) {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "abtn verify"; b.textContent = "Check Answers";
+      b.onclick = checkQuestions;
+      row.appendChild(b);
+    }
+    if (cfg.mode === "sandbox") {
+      const sel = document.createElement("select");
+      sel.className = "abtn"; sel.title = "Load preset setup";
+      [["standard","Even 40-Piece Start"],["lance","Lance Handicap"],["bishop","Bishop Handicap"],["rook","Rook Handicap"],["2pc","2-Piece Handicap"],["4pc","4-Piece Handicap"],["6pc","6-Piece Handicap"]].forEach(([v,t]) => {
+        const o = document.createElement("option"); o.value = v; o.textContent = t; sel.appendChild(o);
+      });
+      sel.onchange = () => {
+        board = standardBoard(); hands = { b: [], w: [] }; moveLog = []; history = []; ply = 1;
+        const rem = { lance:["1a"], bishop:["2b"], rook:["8b"], "2pc":["8b","2b"], "4pc":["8b","2b","1a","9a"], "6pc":["8b","2b","1a","9a","2a","8a"] }[sel.value] || [];
+        rem.forEach(s => delete board[s]);
+        turn = rem.length ? "w" : "b";
+        setStatus("Loaded " + sel.options[sel.selectedIndex].text + ". " + (turn === "b" ? "Sente ▲" : "Uwate △") + " to move.", "info");
+        renderAll();
+      };
+      row.appendChild(sel);
+      if (cfg.sandboxCheck) {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "abtn verify"; b.textContent = cfg.sandboxCheckLabel || "Verify Position & SFEN";
+        b.onclick = () => {
+          const total = Object.keys(board).length + hands.b.length + hands.w.length;
+          if (moveLog.length >= (cfg.minMoves || 2)) {
+            markVerified("Verified! Played " + moveLog.length + " legal plies (" + total + " pieces accounted for). Live SFEN generated cleanly.");
+          } else {
+            setStatus("Play at least " + (cfg.minMoves || 2) + " legal moves on the board first (currently " + moveLog.length + ").", "err");
+          }
+        };
+        row.appendChild(b);
+      }
+    }
+    if (cfg.hint) {
+      const h = document.createElement("button");
+      h.type = "button"; h.className = "abtn"; h.textContent = "Hint";
+      h.onclick = () => setStatus("Hint: " + cfg.hint, "info");
+      row.appendChild(h);
+    }
+    $("logCard").style.display = (cfg.showLog || cfg.mode === "puzzle" || cfg.mode === "sandbox" || cfg.mode === "move") ? "block" : "none";
+  }
+
+  function updateSquarePrompt() {
+    const targets = cfg.targets || [];
+    if (stepIdx >= targets.length) {
+      markVerified("All " + targets.length + " target squares verified! Great board vision.");
+      $("stepProg").textContent = targets.length + "/" + targets.length;
+      return;
+    }
+    const cur = targets[stepIdx];
+    $("stepProg").textContent = "Step " + (stepIdx + 1) + "/" + targets.length;
+    setStatus("Click square: " + cur.label, "info");
+  }
+
+  function updateStepPrompt() {
+    const steps = cfg.steps || [];
+    if (stepIdx >= steps.length) {
+      markVerified("All " + steps.length + " board tasks completed accurately!");
+      $("stepProg").textContent = steps.length + "/" + steps.length;
+      return;
+    }
+    $("stepProg").textContent = "Task " + (stepIdx + 1) + "/" + steps.length;
+    setStatus(steps[stepIdx].prompt, "info");
+  }
+
+  function checkPlacement() {
+    if (cfg.removeMode) {
+      const expectedMissing = new Set(cfg.expectMissing || []);
+      const std = standardBoard();
+      const actualMissing = new Set(Object.keys(std).filter(k => !board[k]));
+      const extraRemoved = Array.from(actualMissing).filter(k => !expectedMissing.has(k));
+      const stillPresent = Array.from(expectedMissing).filter(k => !actualMissing.has(k));
+      if (!extraRemoved.length && !stillPresent.length) {
+        markVerified("Exact handicap setup verified! All removed pieces belong in the piece box.");
+      } else {
+        const parts = [];
+        if (stillPresent.length) parts.push("Still need to remove: " + stillPresent.join(", "));
+        if (extraRemoved.length) parts.push("Should NOT be removed: " + extraRemoved.join(", "));
+        setStatus(parts.join(" · "), "err");
+      }
+      return;
+    }
+    const exp = cfg.expectBoard || {};
+    const errors = [];
+    for (const [sq, val] of Object.entries(exp)) {
+      const got = board[sq];
+      if (!got || got.o !== val[0] || got.p.replace("K2","K") !== val[1].replace("K2","K")) {
+        errors.push(sq + " needs " + (val[0] === "b" ? "Sente " : "Gote ") + NAMES[val[1].replace("K2","K")]);
+      }
+    }
+    if (cfg.strictCount && Object.keys(board).length !== Object.keys(exp).length) {
+      errors.push("Remove extra pieces not belonging to this setup.");
+    }
+    if (!errors.length) {
+      markVerified("Board setup verified 100%! Every piece is on its official square.");
+    } else {
+      setStatus("Check failed (" + errors.length + "): " + errors.slice(0, 3).join("; ") + (errors.length > 3 ? "…" : ""), "err");
+    }
+  }
+
+  function checkQuestions() {
+    const qs = cfg.questions || [];
+    let wrong = 0;
+    qs.forEach((q, qi) => {
+      if (q.type === "input") {
+        const inp = $("qin-" + qi);
+        const val = (inp.value || "").trim().replace(/\s+/g, " ");
+        const ok = (q.accept || []).some(a => val.toLowerCase() === a.toLowerCase());
+        inp.style.borderColor = ok ? "var(--teal)" : "var(--red)";
+        if (!ok) wrong++;
+      } else {
+        const btns = Array.from(document.querySelectorAll('.q-opt[data-qi="' + qi + '"]'));
+        const chosen = btns.find(b => b.classList.contains("chosen"));
+        btns.forEach(b => b.classList.remove("right", "wrong"));
+        if (!chosen) { wrong++; return; }
+        const ok = parseInt(chosen.dataset.oi, 10) === q.ans;
+        chosen.classList.add(ok ? "right" : "wrong");
+        if (!ok) wrong++;
+      }
+    });
+    if (wrong === 0) {
+      markVerified(cfg.passMsg || "All checks passed! You demonstrated accurate mastery of this rule.");
+    } else {
+      setStatus(wrong + " item(s) need another look. Review the board or Docs chip above and try again.", "err");
+    }
+  }
+
+  // =========================================================================
+  // Board Rendering & Interaction
+  // =========================================================================
+  function getGridBounds() {
+    const files = cfg.files || [9,8,7,6,5,4,3,2,1];
+    const ranks = cfg.ranks || [1,2,3,4,5,6,7,8,9];
+    return { files, ranks };
+  }
+
+  function renderAll() {
+    const { files, ranks } = getGridBounds();
+    const ncols = files.length, nrows = ranks.length;
+    const cellW = ncols <= 5 ? 52 : (ncols <= 6 ? 46 : 38);
+    const cellH = nrows <= 5 ? 56 : (nrows <= 6 ? 49 : 41);
+    const kfs = cellW >= 46 ? "21px" : "17px";
+    const efs = cellW >= 46 ? "9.5px" : "8px";
+
+    $("labRoot").classList.toggle("hide-en", !showEn);
+
+    // File numbers
+    const fr = $("fileRow");
+    fr.style.gridTemplateColumns = `repeat(${ncols}, ${cellW}px)`;
+    fr.innerHTML = files.map(f => `<div>${f}</div>`).join("");
+
+    // Rank labels
+    const rc = $("rankCol");
+    rc.style.gridTemplateRows = `repeat(${nrows}, ${cellH}px)`;
+    rc.innerHTML = ranks.map(r => `<div>${RANK_JP[r-1]}<br><span style="opacity:.75;font-size:9px">${RANK_EN[r-1]}</span></div>`).join("");
+
+    // Legal highlights if requested
+    const legalSet = new Set();
+    if (showLegal && selectedSq && (cfg.mode === "move" || cfg.mode === "puzzle" || cfg.mode === "sandbox" || cfg.mode === "check")) {
+      legalMovesFrom(board, turn, selectedSq).forEach(k => legalSet.add(k));
+    } else if (showLegal && selectedHand) {
+      for (const f of files) for (const r of ranks) {
+        if (checkDropLegality(board, hands, selectedHand.owner, selectedHand.piece, f, r, false).ok) {
+          legalSet.add(sqKey(f, r));
+        }
+      }
+    }
+
+    // Board cells
+    const grid = $("boardGrid");
+    grid.style.gridTemplateColumns = `repeat(${ncols}, ${cellW}px)`;
+    grid.style.gridTemplateRows = `repeat(${nrows}, ${cellH}px)`;
+    grid.style.setProperty("--kfs", kfs);
+    grid.style.setProperty("--efs", efs);
+    grid.innerHTML = "";
+
+    const hoshi = new Set(ncols === 9 && nrows === 9 ? ["7c","4c","7f","4f"] : []);
+
+    for (const r of ranks) {
+      for (const f of files) {
+        const k = sqKey(f, r);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "sq";
+        btn.dataset.sq = k;
+        btn.setAttribute("aria-label", "Square " + k);
+        if (r <= 3) btn.classList.add("zone-b");
+        else if (r >= 7 && nrows === 9) btn.classList.add("zone-w");
+        if (hoshi.has(k)) btn.classList.add("hoshi");
+        if (selectedSq === k) btn.classList.add("sel");
+        if (lastSq === k) btn.classList.add("last");
+        if (legalSet.has(k)) btn.classList.add("legal");
+
+        const cell = board[k];
+        if (cell) {
+          btn.classList.add("has-piece");
+          const koma = document.createElement("div");
+          koma.className = "koma " + cell.o + (cell.p.startsWith("+") ? " prom" : "");
+          const kj = document.createElement("span");
+          kj.className = "koma-kanji";
+          kj.textContent = KANJI[cell.p] || cell.p;
+          const en = document.createElement("span");
+          en.className = "koma-en";
+          en.textContent = cell.p.replace("K2", "K");
+          koma.append(kj, en);
+          btn.appendChild(koma);
+        }
+        btn.onclick = () => onSquareClick(k, btn);
+        grid.appendChild(btn);
+      }
+    }
+
+    renderHand("w", $("handW"), "Gote △ Hand");
+    renderHand("b", $("handB"), "Sente ▲ Hand");
+
+    $("btnUndo").disabled = history.length === 0;
+    $("kifuLog").textContent = moveLog.length ? moveLog.map((m, i) => (i + 1) + ". " + m).join("  ") : "No moves played yet.";
+    $("sfenBox").textContent = "SFEN: " + toSFEN(board, hands, turn, ply);
+  }
+
+  function renderHand(owner, container, label) {
+    const show = cfg.showHands !== false;
+    container.style.display = show ? "flex" : "none";
+    if (!show) return;
+    container.innerHTML = `<span class="komadai-lbl">${label}</span>`;
+    const counts = {};
+    (hands[owner] || []).forEach(p => { counts[p] = (counts[p] || 0) + 1; });
+    const pcs = HAND_ORDER.filter(p => counts[p] > 0);
+    if (!pcs.length) {
+      const sp = document.createElement("span");
+      sp.className = "hand-empty";
+      sp.textContent = "None";
+      container.appendChild(sp);
+      return;
+    }
+    pcs.forEach(p => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "hand-btn" + (selectedHand && selectedHand.owner === owner && selectedHand.piece === p ? " sel" : "");
+      b.title = "Drop " + NAMES[p];
+      b.innerHTML = `<div class="koma ${owner}" style="width:32px;height:36px;--kfs:16px;--efs:7.5px"><span class="koma-kanji">${KANJI[p]}</span><span class="koma-en">${p}</span></div>`
+        + (counts[p] > 1 ? `<span class="hand-cnt">${counts[p]}</span>` : "");
+      b.onclick = () => {
+        if (cfg.mode === "square" || cfg.mode === "place") return;
+        if (owner !== turn && cfg.mode !== "sandbox") {
+          setStatus("It is " + (turn === "b" ? "Sente ▲" : "Gote △") + "'s turn.", "info");
+          return;
+        }
+        selectedSq = null;
+        selectedHand = (selectedHand && selectedHand.owner === owner && selectedHand.piece === p) ? null : { owner, piece: p };
+        setStatus(selectedHand ? "Selected " + NAMES[p] + " from hand — click an empty square to drop it." : "Selection cleared.", "info");
+        renderAll();
+      };
+      container.appendChild(b);
+    });
+  }
+
+  function pushHistory() {
+    history.push({ board: cloneBoard(board), hands: cloneHands(hands), turn, ply, moveLog: moveLog.slice(), lastSq, stepIdx, puzzleNode });
+  }
+
+  function onSquareClick(k, btnEl) {
+    // 1. Coordinate target click mode
+    if (cfg.mode === "square") {
+      const targets = cfg.targets || [];
+      if (stepIdx >= targets.length) return;
+      const cur = targets[stepIdx];
+      const ok = Array.isArray(cur.sq) ? cur.sq.includes(k) : cur.sq === k;
+      if (ok) {
+        btnEl.classList.add("target");
+        stepIdx++;
+        setTimeout(() => { renderAll(); updateSquarePrompt(); }, 220);
+      } else {
+        btnEl.classList.add("wrong");
+        setStatus("That square is " + k + " (" + k[0] + RANK_JP[RANK_EN.indexOf(k[1])] + "). Try again: " + cur.label, "err");
+        setTimeout(() => btnEl.classList.remove("wrong"), 420);
+      }
+      return;
+    }
+
+    // 2. Placement / Handicap removal mode
+    if (cfg.mode === "place") {
+      pushHistory();
+      if (cfg.removeMode) {
+        if (board[k]) {
+          delete board[k];
+          setStatus("Removed piece from " + k + ". Click Check Board when ready.", "info");
+        } else {
+          const std = standardBoard();
+          if (std[k]) { board[k] = std[k]; setStatus("Restored piece on " + k + ".", "info"); }
+        }
+      } else {
+        if (board[k] && (!selectedTray || (board[k].o === selectedTray.o && board[k].p === selectedTray.p))) {
+          delete board[k];
+          setStatus("Cleared " + k + ".", "info");
+        } else if (selectedTray) {
+          board[k] = { o: selectedTray.o, p: selectedTray.p };
+          setStatus("Placed " + NAMES[selectedTray.p] + " on " + k + ".", "info");
+        }
+      }
+      renderAll();
+      return;
+    }
+
+    // 3. Playable Shogi Board (move / puzzle / sandbox / check)
+    // 3a. Handling a drop from komadai
+    if (selectedHand) {
+      const [f, r] = parseSq(k);
+      const leg = checkDropLegality(board, hands, selectedHand.owner, selectedHand.piece, f, r, false);
+      if (!leg.ok) {
+        setStatus(leg.reason, "err");
+        // Check if exercise intentionally tests spotting an illegal drop!
+        if (cfg.mode === "move" && cfg.steps && cfg.steps[stepIdx] && cfg.steps[stepIdx].expectIllegal === selectedHand.piece + "*" + k) {
+          stepIdx++;
+          setTimeout(() => { setStatus(leg.reason + " ✓ You triggered & verified the official rule!", "ok"); setTimeout(updateStepPrompt, 1100); }, 50);
+        }
+        return;
+      }
+      const moveStr = selectedHand.piece + "*" + k;
+      executeDrop(selectedHand.owner, selectedHand.piece, k, moveStr);
+      return;
+    }
+
+    // 3b. Selecting a piece on the board
+    const cell = board[k];
+    if (!selectedSq) {
+      if (!cell) return;
+      if (cell.o !== turn) {
+        setStatus("It is " + (turn === "b" ? "Sente ▲ (pointing up)" : "Gote △ (pointing down)") + "'s turn to move.", "info");
+        return;
+      }
+      selectedSq = k;
+      renderAll();
+      return;
+    }
+
+    if (selectedSq === k) { selectedSq = null; renderAll(); return; }
+    if (cell && cell.o === turn) { selectedSq = k; renderAll(); return; }
+
+    // 3c. Attempting a board move from selectedSq -> k
+    const fromCell = board[selectedSq];
+    const [f1, r1] = parseSq(selectedSq);
+    const [f2, r2] = parseSq(k);
+    const attacks = rawAttacks(fromCell.p, turn, f1, r1, board).some(([af, ar]) => af === f2 && ar === r2);
+    if (!attacks) {
+      setStatus(NAMES[fromCell.p] + " on " + selectedSq + " cannot move to " + k + ".", "err");
+      return;
+    }
+    const nb = cloneBoard(board);
+    delete nb[selectedSq];
+    nb[k] = { o: turn, p: mustPromote(fromCell.p, turn, r2) ? "+" + fromCell.p : fromCell.p };
+    if (inCheck(nb, turn)) {
+      const reason = "Illegal move (FESA Art. 1.2 / JSA §2.4.4): leaves your own King in check!";
+      setStatus(reason, "err");
+      if (cfg.mode === "move" && cfg.steps && cfg.steps[stepIdx] && cfg.steps[stepIdx].expectIllegalPin) {
+        stepIdx++;
+        setTimeout(() => { setStatus(reason + " ✓ Pinned-piece rule verified!", "ok"); setTimeout(updateStepPrompt, 1000); }, 50);
+      }
+      return;
+    }
+
+    const canP = canPromote(fromCell.p, turn, r1, r2);
+    const mustP = mustPromote(fromCell.p, turn, r2);
+    if (mustP) {
+      executeBoardMove(selectedSq, k, true, true);
+    } else if (canP) {
+      openPromModal(selectedSq, k, fromCell.p);
+    } else {
+      executeBoardMove(selectedSq, k, false, false);
+    }
+  }
+
+  function openPromModal(fromK, toK, piece) {
+    pendingProm = { fromK, toK, piece };
+    $("promTitle").textContent = "Promote " + NAMES[piece] + " (" + KANJI[piece] + " → " + KANJI["+" + piece] + ")?";
+    $("promDesc").textContent = "Move " + fromK + " → " + toK + " involves the promotion zone.";
+    $("promModal").classList.add("open");
+  }
+
+  $("btnPromYes").onclick = () => {
+    $("promModal").classList.remove("open");
+    if (pendingProm) { const p = pendingProm; pendingProm = null; executeBoardMove(p.fromK, p.toK, true, true); }
+  };
+  $("btnPromNo").onclick = () => {
+    $("promModal").classList.remove("open");
+    if (pendingProm) { const p = pendingProm; pendingProm = null; executeBoardMove(p.fromK, p.toK, false, true); }
+  };
+
+  function executeDrop(owner, pc, toK, moveStr) {
+    pushHistory();
+    board[toK] = { o: owner, p: pc };
+    const idx = hands[owner].indexOf(pc);
+    if (idx >= 0) hands[owner].splice(idx, 1);
+    selectedHand = null;
+    lastSq = toK;
+    moveLog.push(moveStr);
+    turn = owner === "b" ? "w" : "b";
+    ply++;
+    renderAll();
+    afterMove(moveStr, owner);
+  }
+
+  function executeBoardMove(fromK, toK, prom, wasOptional) {
+    pushHistory();
+    const owner = board[fromK].o;
+    const origP = board[fromK].p;
+    const cap = board[toK];
+    delete board[fromK];
+    if (cap) {
+      const baseP = cap.p.replace("+", "").replace("K2", "K");
+      if (baseP !== "K") hands[owner].push(baseP);
+    }
+    const newP = prom ? ("+" + origP) : origP;
+    board[toK] = { o: owner, p: newP };
+    const sfx = prom ? "+" : (wasOptional ? "=" : "");
+    const moveStr = origP.replace("K2", "K") + fromK + (cap ? "x" : "-") + toK + sfx;
+    selectedSq = null;
+    lastSq = toK;
+    moveLog.push(moveStr);
+    turn = owner === "b" ? "w" : "b";
+    ply++;
+    renderAll();
+    afterMove(moveStr, owner);
+  }
+
+  function normMove(m) { return m.replace("x", "-"); }
+
+  function afterMove(moveStr, mover) {
+    // Mode: Puzzle (against auto-defending Gote!)
+    if (cfg.mode === "puzzle" && mover === "b") {
+      if (!inCheck(board, "w")) {
+        setStatus("Not check! In Tsumeshogi, every Sente move must place Gote's King in check. Click Undo to try again.", "err");
+        return;
+      }
+      const key = normMove(moveStr);
+      const next = puzzleNode && (puzzleNode[key] || puzzleNode[moveStr]);
+      if (!next) {
+        if (!hasAnyLegalMove(board, hands, "w")) {
+          markVerified("✓ CHECKMATE (" + moveStr + ")! Puzzle solved!");
+        } else if (cfg.wrongNotes && cfg.wrongNotes[key]) {
+          setStatus(cfg.wrongNotes[key] + " Click Undo to try again.", "err");
+        } else {
+          setStatus("Gote escapes after " + moveStr + "! That check does not force mate — click Undo and look for a sharper move.", "err");
+        }
+        return;
+      }
+      if (next === "MATE") {
+        markVerified("✓ CHECKMATE (" + moveStr + ")! Solved cleanly in " + moveLog.length + " plies!");
+        return;
+      }
+      // Gote auto-plays optimal reply!
+      setStatus("Good move (" + moveStr + ")! Gote defends with " + next.reply + "…", "info");
+      setTimeout(() => {
+        applyScriptedReply(next.reply);
+        puzzleNode = next.next;
+        setStatus("Gote played " + next.reply + ". Now find Sente's next forcing check!", "info");
+      }, 360);
+      return;
+    }
+
+    // Mode: Guided Move steps
+    if (cfg.mode === "move" && cfg.steps) {
+      const cur = cfg.steps[stepIdx];
+      if (!cur) return;
+      const accepted = (cur.expect || []).map(normMove);
+      if (accepted.includes(normMove(moveStr)) || (cur.expectAnyLegal && true) || (cur.expectMate && inCheck(board, "w") && !hasAnyLegalMove(board, hands, "w"))) {
+        stepIdx++;
+        if (cur.autoReply) {
+          setTimeout(() => { applyScriptedReply(cur.autoReply); updateStepPrompt(); }, 280);
+        } else if (cur.keepTurn) {
+          turn = mover;
+          renderAll();
+          updateStepPrompt();
+        } else {
+          updateStepPrompt();
+        }
+      } else {
+        setStatus("Played " + moveStr + ", but for this step: " + cur.prompt + " (Click Undo to retry.)", "err");
+      }
+      return;
+    }
+
+    // Sandbox / free check board
+    if (inCheck(board, turn)) {
+      if (!hasAnyLegalMove(board, hands, turn)) {
+        setStatus("Checkmate (Tsumi)! " + (mover === "b" ? "Sente ▲" : "Gote △") + " wins by " + moveStr + ".", "ok");
+      } else {
+        setStatus("Check (Ōte) by " + moveStr + "! " + (turn === "b" ? "Sente ▲" : "Gote △") + " must respond.", "info");
+      }
+    } else {
+      setStatus("Played " + moveStr + ". " + (turn === "b" ? "Sente ▲" : "Gote △") + " to move.", "info");
+    }
+  }
+
+  function applyScriptedReply(rep) {
+    // Formats: "S6a-5b", "K1b-2b", "G2b-1b", "B8h-2b+", "S*5b"
+    const mDrop = rep.match(/^([A-Z])\*(\d[a-i])$/);
+    if (mDrop) {
+      const pc = mDrop[1], toK = mDrop[2];
+      board[toK] = { o: turn, p: pc };
+      const idx = hands[turn].indexOf(pc);
+      if (idx >= 0) hands[turn].splice(idx, 1);
+      lastSq = toK;
+      moveLog.push(rep);
+      turn = turn === "b" ? "w" : "b";
+      ply++;
+      renderAll();
+      return;
+    }
+    const m = rep.match(/^(\+?[A-Z])(\d[a-i])[-x](\d[a-i])([+=])?$/);
+    if (!m) return;
+    const [, , fromK, toK, sfx] = m;
+    const cell = board[fromK];
+    if (!cell) return;
+    const cap = board[toK];
+    delete board[fromK];
+    if (cap) {
+      const baseP = cap.p.replace("+", "").replace("K2", "K");
+      if (baseP !== "K") hands[cell.o].push(baseP);
+    }
+    board[toK] = { o: cell.o, p: sfx === "+" ? ("+" + cell.p.replace("+", "")) : cell.p };
+    lastSq = toK;
+    moveLog.push(rep);
+    turn = cell.o === "b" ? "w" : "b";
+    ply++;
+    renderAll();
+  }
+
+  // Toolbar controls
+  $("btnLegal").onclick = () => {
+    showLegal = !showLegal;
+    $("btnLegal").textContent = "Move Hints: " + (showLegal ? "On" : "Off");
+    $("btnLegal").classList.toggle("on", showLegal);
+    renderAll();
+  };
+  $("btnEn").onclick = () => {
+    showEn = !showEn;
+    $("btnEn").textContent = "Letters: " + (showEn ? "On" : "Off");
+    $("btnEn").classList.toggle("on", showEn);
+    renderAll();
+  };
+  $("btnUndo").onclick = () => {
+    if (!history.length) return;
+    const st = history.pop();
+    board = st.board; hands = st.hands; turn = st.turn; ply = st.ply;
+    moveLog = st.moveLog; lastSq = st.lastSq; stepIdx = st.stepIdx; puzzleNode = st.puzzleNode;
+    selectedSq = null; selectedHand = null;
+    setStatus("Undid last move.", "info");
+    renderAll();
+  };
+  $("btnReset").onclick = () => loadVariant(subIdx);
+  $("btnCopySfen").onclick = () => {
+    const s = toSFEN(board, hands, turn, ply);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(s).then(() => setStatus("Copied SFEN to clipboard!", "ok"), () => setStatus("SFEN: " + s, "info"));
+    } else {
+      setStatus("SFEN: " + s, "info");
+    }
+  };
+
+  if (exDef) loadVariant(0);
+  else setStatus("Exercise '" + exId + "' not found.", "err");
+})();
+</script>
+</body>
+</html>

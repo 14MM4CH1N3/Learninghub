@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 390" width="800" height="390" role="img" aria-label="Capstone Performance Etudes and Audit Scorecard">
+  <title>Capstone Performance Etudes and Audit Scorecard</title>
+  <rect x="0.5" y="0.5" width="799" height="389" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="798" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="798" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="798" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Capstone Performance Etudes: Dual-Tradition Roadmaps &amp; Recording Audit</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Perform Etude A (Diatonic Folk Waltz) and/or Etude B (Chromatic Café Montmartre) cleanly from memory or chart</text>
+<rect x="20" y="70" width="372" height="226" rx="8" fill="#e1f3ea" stroke="#23704d" stroke-width="1.6"/>
+<text x="206" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#23704d">Etude A: "Village Fair Waltz" (Diatonic 3/4)</text>
+<text x="206" y="110" text-anchor="middle" font-size="9.2" fill="#594e56">16 Bars • 96–108 BPM • Key of G (D/G) or C (G/C) • 8/12-Bass</text>
+<rect x="34" y="124" width="344" height="33" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="44" y="138" font-size="9.2" font-weight="700" fill="#23704d">Bars 1–4 (A1)</text>
+<text x="44" y="151" font-size="8.6" fill="#1c161e">Home-row waltz theme (4′P–5′P–6′P–7′P) over I–V</text>
+<rect x="34" y="164" width="344" height="33" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="44" y="178" font-size="9.2" font-weight="700" fill="#23704d">Bars 5–8 (A2)</text>
+<text x="44" y="191" font-size="8.6" fill="#1c161e">Cross-row Pull phrase (5T–4′T–6T) over Em → C → D</text>
+<rect x="34" y="204" width="344" height="33" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="44" y="218" font-size="9.2" font-weight="700" fill="#23704d">Bars 9–12 (B1)</text>
+<text x="44" y="231" font-size="8.6" fill="#1c161e">Higher octave lift with folk cut ornaments on Beat 1</text>
+<rect x="34" y="244" width="344" height="33" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="44" y="258" font-size="9.2" font-weight="700" fill="#23704d">Bars 13–16 (B2)</text>
+<text x="44" y="271" font-size="8.6" fill="#1c161e">Stealth air reset at Bar 12, strong cadence to I (Push)</text>
+<rect x="408" y="70" width="372" height="226" rx="8" fill="#fae8eb" stroke="#a8263b" stroke-width="1.6"/>
+<text x="594" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#a8263b">Etude B: "Café Montmartre" (Chromatic)</text>
+<text x="594" y="110" text-anchor="middle" font-size="9.2" fill="#594e56">16 Bars • A-Section Valse Musette (MM) → B-Section Tango (LM)</text>
+<rect x="422" y="124" width="344" height="33" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="432" y="138" font-size="9.2" font-weight="700" fill="#a8263b">Bars 1–4 (A1 • MM)</text>
+<text x="432" y="151" font-size="8.6" fill="#1c161e">3/4 Valse in C: legato melody over C–G alternating bass</text>
+<rect x="422" y="164" width="344" height="33" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="432" y="178" font-size="9.2" font-weight="700" fill="#a8263b">Bars 5–8 (A2 • MM)</text>
+<text x="432" y="191" font-size="8.6" fill="#1c161e">Counterbass walk (C→E→F→F#→G) + Cmaj7 compound chord</text>
+<rect x="422" y="204" width="344" height="33" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="432" y="218" font-size="9.2" font-weight="700" fill="#a8263b">Bars 9–12 (B1 • LM)</text>
+<text x="432" y="231" font-size="8.6" fill="#1c161e">Switch to Bandoneon (LM)! 4/4 Tango habanera in A minor</text>
+<rect x="422" y="244" width="344" height="33" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="432" y="258" font-size="9.2" font-weight="700" fill="#a8263b">Bars 13–16 (B2 • LMM)</text>
+<text x="432" y="271" font-size="8.6" fill="#1c161e">Bellows crescendo swell + crisp staccato cadence on Am/C</text>
+<rect x="20" y="310" width="760" height="64" rx="8" fill="#e4eef9" stroke="#2d5284" stroke-width="1.4"/>
+<text x="36" y="330" font-size="10.8" font-weight="700" fill="#2d5284">Part 4 Self-Audit Scorecard (Listen Back to Your Phone Recording):</text>
+<text x="36" y="348" font-size="9.3" fill="#1c161e">[ ] Zero jerky bellows hiccups on reversals   [ ] Left-hand bass stays crisp &amp; balanced under melody   [ ] Steady tempo across register/row switches</text>
+<text x="36" y="365" font-size="9.3" fill="#1c161e">[ ] Clean ending release (no air gasp)   [ ] Logged baseline air-leak drop test &amp; stored upright on bass feet</text>
+  </g>
+</svg>

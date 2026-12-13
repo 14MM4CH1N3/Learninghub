@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 450" width="780" height="450" role="img" aria-label="Anatomy of a Resonator Guitar">
+  <title>Anatomy of a Resonator Guitar</title>
+  <defs>
+    <linearGradient id="alumGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="48%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#9ca6b2"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8be78"/>
+      <stop offset="50%" stop-color="#c47a2c"/>
+      <stop offset="100%" stop-color="#874c14"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="779" height="449" rx="10" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c1f24">
+    <rect x="1" y="1" width="778" height="52" rx="9" fill="#22252a"/>
+<rect x="1" y="42" width="778" height="11" fill="#22252a"/>
+<rect x="1" y="51" width="778" height="3" fill="#b86f24"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#f7f4ee">Anatomy of a Resonator Guitar</text>
+<text x="20" y="43" font-size="11.5" fill="#c7ccd4">External hardware, body chambers, and acoustic path (single-cone layout shown)</text>
+
+    <rect x="44" y="182" width="78" height="46" rx="5" fill="#4a2a14" stroke="#1c1f24" stroke-width="1.8"/>
+    <!-- Tuning pegs -->
+    <g fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1">
+      <circle cx="62" cy="176" r="6"/><circle cx="83" cy="176" r="6"/><circle cx="104" cy="176" r="6"/>
+      <circle cx="62" cy="234" r="6"/><circle cx="83" cy="234" r="6"/><circle cx="104" cy="234" r="6"/>
+    </g>
+    <!-- Nut -->
+    <rect x="122" y="187" width="8" height="36" fill="#fffdf8" stroke="#1c1f24" stroke-width="1.3"/>
+    <!-- Neck / Fretboard -->
+    <rect x="130" y="187" width="235" height="36" fill="#2c2623" stroke="#1c1f24" stroke-width="1.5"/>
+    <line x1="146.2" y1="187" x2="146.2" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><line x1="162.4" y1="187" x2="162.4" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><line x1="178.6" y1="187" x2="178.6" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><circle cx="170.5" cy="205" r="2.6" fill="#f5efe2"/><line x1="194.8" y1="187" x2="194.8" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><line x1="211.0" y1="187" x2="211.0" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><circle cx="202.9" cy="205" r="2.6" fill="#f5efe2"/><line x1="227.2" y1="187" x2="227.2" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><line x1="243.4" y1="187" x2="243.4" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><circle cx="235.3" cy="205" r="2.6" fill="#f5efe2"/><line x1="259.6" y1="187" x2="259.6" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><line x1="275.8" y1="187" x2="275.8" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><circle cx="267.7" cy="205" r="2.6" fill="#f5efe2"/><line x1="292.0" y1="187" x2="292.0" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><line x1="308.2" y1="187" x2="308.2" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><line x1="324.4" y1="187" x2="324.4" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><circle cx="316.3" cy="197" r="2.4" fill="#f5efe2"/><circle cx="316.3" cy="213" r="2.4" fill="#f5efe2"/><line x1="340.6" y1="187" x2="340.6" y2="223" stroke="#cfd5dc" stroke-width="1.3"/><line x1="356.8" y1="187" x2="356.8" y2="223" stroke="#cfd5dc" stroke-width="1.3"/>
+    <path d="M352,140 C395,112 440,120 462,142 C486,120 562,90 622,124 C670,152 674,258 622,286 C562,320 486,290 462,268 C440,290 395,298 352,270 C328,254 328,156 352,140 Z"
+          fill="url(#woodGrad)" stroke="#4a2a14" stroke-width="2.5"/>
+    <!-- Upper bout sound screens -->
+    <circle cx="408" cy="154" r="19" fill="#241c17" stroke="#cfd5dc" stroke-width="2.5"/>
+    <circle cx="408" cy="154" r="14" fill="none" stroke="#858f9b" stroke-width="1" stroke-dasharray="2 2"/>
+    <circle cx="408" cy="256" r="19" fill="#241c17" stroke="#cfd5dc" stroke-width="2.5"/>
+    <circle cx="408" cy="256" r="14" fill="none" stroke="#858f9b" stroke-width="1" stroke-dasharray="2 2"/>
+    <!-- Circular Metallic Coverplate -->
+    <circle cx="538" cy="205" r="76" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="2.2"/>
+    <circle cx="538" cy="205" r="66" fill="none" stroke="#4b6278" stroke-width="1" stroke-dasharray="4 3"/>
+    <!-- Cone vents on coverplate -->
+    <circle cx="538" cy="205" r="46" fill="#2e333a" stroke="#b86f24" stroke-width="1.5"/>
+    <circle cx="538" cy="205" r="36" fill="url(#alumGrad)" opacity="0.85"/>
+    <circle cx="538" cy="205" r="24" fill="none" stroke="#4b6278" stroke-width="1.2"/>
+    <!-- Handrest / Palm rest -->
+    <rect x="526" y="176" width="24" height="58" rx="6" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.6"/>
+    <!-- Bridge saddle -->
+    <rect x="535" y="182" width="6" height="46" rx="1.5" fill="url(#brassGrad)" stroke="#4a2a14" stroke-width="1"/>
+    <!-- Tailpiece -->
+    <polygon points="622,190 660,196 660,214 622,220" fill="url(#alumGrad)" stroke="#1c1f24" stroke-width="1.6"/>
+    <line x1="126" y1="191.0" x2="632" y2="191.0" stroke="#fdf8ef" stroke-width="1.40" opacity="0.88"/><line x1="126" y1="196.6" x2="632" y2="196.6" stroke="#fdf8ef" stroke-width="1.28" opacity="0.88"/><line x1="126" y1="202.2" x2="632" y2="202.2" stroke="#fdf8ef" stroke-width="1.16" opacity="0.88"/><line x1="126" y1="207.8" x2="632" y2="207.8" stroke="#fdf8ef" stroke-width="1.04" opacity="0.88"/><line x1="126" y1="213.4" x2="632" y2="213.4" stroke="#fdf8ef" stroke-width="0.92" opacity="0.88"/><line x1="126" y1="219.0" x2="632" y2="219.0" stroke="#fdf8ef" stroke-width="0.80" opacity="0.88"/><line x1="83" y1="170" x2="83" y2="102" stroke="#b86f24" stroke-width="1.4"/><circle cx="83" cy="170" r="3" fill="#b86f24"/><text x="20" y="82" text-anchor="start" font-size="11.5" font-weight="700" fill="#1c1f24">Headstock &amp; Tuners</text><text x="20" y="96" text-anchor="start" font-size="9.8" fill="#545b66">Keep gears snug to avoid buzzes</text><line x1="126" y1="187" x2="142" y2="150" stroke="#b86f24" stroke-width="1.4"/><circle cx="126" cy="187" r="3" fill="#b86f24"/><text x="140" y="130" text-anchor="start" font-size="11.5" font-weight="700" fill="#1c1f24">Nut (or Nut Extender)</text><text x="140" y="144" text-anchor="start" font-size="9.8" fill="#545b66">Tall nut on squareneck (~3/8&quot;+)</text><line x1="312" y1="187" x2="312" y2="102" stroke="#b86f24" stroke-width="1.4"/><circle cx="312" cy="187" r="3" fill="#b86f24"/><text x="305" y="82" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1f24">Fretboard &amp; 12th-Fret Joint</text><text x="305" y="96" text-anchor="middle" font-size="9.8" fill="#545b66">Squarenecks join at 12; roundnecks 12/14</text><line x1="408" y1="135" x2="424" y2="102" stroke="#b86f24" stroke-width="1.4"/><circle cx="408" cy="135" r="3" fill="#b86f24"/><text x="418" y="82" text-anchor="start" font-size="11.5" font-weight="700" fill="#1c1f24">Sound Screens / f-Holes</text><text x="418" y="96" text-anchor="start" font-size="9.8" fill="#545b66">Vent internal soundwell air</text><line x1="538" y1="129" x2="608" y2="102" stroke="#b86f24" stroke-width="1.4"/><circle cx="538" cy="129" r="3" fill="#b86f24"/><text x="602" y="82" text-anchor="start" font-size="11.5" font-weight="700" fill="#1c1f24">Coverplate &amp; Cone</text><text x="602" y="96" text-anchor="start" font-size="9.8" fill="#545b66">Protects fragile aluminum cone</text><line x1="548" y1="234" x2="562" y2="354" stroke="#b86f24" stroke-width="1.4"/><circle cx="548" cy="234" r="3" fill="#b86f24"/><text x="554" y="368" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1f24">Handrest &amp; Bridge Saddle</text><text x="554" y="382" text-anchor="middle" font-size="9.8" fill="#545b66">Protects bridge from palm pressure</text><line x1="648" y1="218" x2="696" y2="304" stroke="#b86f24" stroke-width="1.4"/><circle cx="648" cy="218" r="3" fill="#b86f24"/><text x="756" y="318" text-anchor="end" font-size="11.5" font-weight="700" fill="#1c1f24">Tailpiece</text><text x="756" y="332" text-anchor="end" font-size="9.8" fill="#545b66">Sets downward string break angle</text><line x1="408" y1="275" x2="360" y2="354" stroke="#b86f24" stroke-width="1.4"/><circle cx="408" cy="275" r="3" fill="#b86f24"/><text x="336" y="368" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1f24">Soundwell (Inside)</text><text x="336" y="382" text-anchor="middle" font-size="9.8" fill="#545b66">Circular wooden ring supporting cone</text><line x1="205" y1="223" x2="155" y2="354" stroke="#b86f24" stroke-width="1.4"/><circle cx="205" cy="223" r="3" fill="#b86f24"/><text x="140" y="368" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1f24">Fret Wire Markers</text><text x="140" y="382" text-anchor="middle" font-size="9.8" fill="#545b66">Place slide/bar DIRECTLY over wire</text>
+  </g>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 396" width="760" height="396" role="img" aria-label="Ergonomic Ocarina Posture and 12-Hole Finger Map">
+  <title>Ergonomic Ocarina Posture and 12-Hole Finger Map</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="395" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Ergonomic Playing Posture &amp; 12-Hole Finger Assignment</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Keep torso tall, elbows relaxed away from ribs, and fingers curved naturally over tone holes</text>
+    <rect x="20" y="68" width="320" height="312" rx="8" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.4"/>
+    <text x="180" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#11445c">1. Tall, Open-Lung Posture</text>
+    <rect x="34" y="102" width="292" height="176" rx="6" fill="#ffffff" stroke="#d3c6b2"/>
+    <!-- Side profile silhouette -->
+    <circle cx="144" cy="136" r="17" fill="#efe2d0" stroke="#11445c" stroke-width="1.6"/>
+    <!-- Vertical spine alignment guide -->
+    <line x1="144" y1="112" x2="144" y2="266" stroke="#2e856e" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <path d="M126,162 Q144,154 162,162 L170,264 L118,264 Z" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.6"/>
+    <!-- Raised arm holding ocarina at ~35-45 deg -->
+    <path d="M150,174 L178,204 L214,164" fill="none" stroke="#873b18" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M150,174 L178,204 L214,164" fill="none" stroke="#efe2d0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Ocarina angled down ~40 deg from mouth -->
+    <g transform="translate(198,154) rotate(32)">
+      <ellipse cx="22" cy="0" rx="22" ry="11" fill="url(#cobaltGrad)"/>
+      <rect x="-24" y="-3.5" width="26" height="7" rx="2" fill="#11445c"/>
+    </g>
+    <!-- Callouts -->
+    <rect x="44" y="114" width="84" height="28" rx="5" fill="#ddf2ec" stroke="#2e856e"/>
+    <text x="86" y="126" text-anchor="middle" font-size="8.6" font-weight="700" fill="#2e856e">Straight Spine</text>
+    <text x="86" y="137" text-anchor="middle" font-size="8" fill="#4d5d6b">Open diaphragm</text>
+
+    <rect x="228" y="112" width="88" height="30" rx="5" fill="#f9e6db" stroke="#c45d2c"/>
+    <text x="272" y="124" text-anchor="middle" font-size="8.6" font-weight="700" fill="#873b18">35°–45° Angle</text>
+    <text x="272" y="136" text-anchor="middle" font-size="8" fill="#4d5d6b">Neutral chin level</text>
+
+    <rect x="206" y="218" width="110" height="44" rx="5" fill="#fbf0d9" stroke="#c78524"/>
+    <text x="261" y="233" text-anchor="middle" font-size="8.6" font-weight="700" fill="#87540f">Elbows Free</text>
+    <text x="261" y="245" text-anchor="middle" font-size="8" fill="#4d5d6b">Hover slightly out</text>
+    <text x="261" y="256" text-anchor="middle" font-size="8" fill="#4d5d6b">from ribcage</text>
+
+    <text x="34" y="298" font-size="9.5" fill="#1a2229">• Sit near front edge of chair or stand tall.</text>
+    <text x="34" y="315" font-size="9.5" fill="#1a2229">• Bring the ocarina <tspan font-weight="700">to your lips</tspan> — do not duck head.</text>
+    <text x="34" y="332" font-size="9.5" fill="#1a2229">• Keep wrists straight so finger pads lay flat.</text>
+    <text x="34" y="352" font-size="9.5" font-weight="700" fill="#11445c">Breathing test: Belly expands outward on inhale.</text>
+
+    <!-- Right panel: Top-down 12-hole hand assignment -->
+    <rect x="356" y="68" width="384" height="312" rx="8" fill="#f2eadb" stroke="#d3c6b2" stroke-width="1.4"/>
+    <text x="548" y="91" text-anchor="middle" font-size="13" font-weight="700" fill="#1a2229">2. Top-Down 12-Hole Finger Map (Player View)</text>
+    <rect x="370" y="102" width="356" height="196" rx="6" fill="#ffffff" stroke="#d3c6b2"/>
+    <!-- Large ocarina silhouette -->
+    <path d="M402,196 C402,146 492,138 552,140 C622,142 696,158 702,192 C704,220 632,232 548,230 C490,228 456,226 440,242 L422,226 C408,220 402,210 402,196 Z" fill="url(#cobaltGrad)" fill-opacity="0.16" stroke="#1e6b8c" stroke-width="2"/>
+    <path d="M424,228 L408,266 L432,272 L446,238 Z" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.6"/>
+    <text x="415" y="286" text-anchor="middle" font-size="9" font-weight="700" fill="#11445c">Mouthpiece</text>
+    <!-- Left vs Right hand divider -->
+    <line x1="548" y1="112" x2="548" y2="254" stroke="#d3c6b2" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="472" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#11445c">LEFT HAND (Upper / High)</text>
+    <text x="632" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#873b18">RIGHT HAND (Lower / Tail)</text>
+    <circle cx="422" cy="186" r="8" fill="#1e6b8c" stroke="#ffffff" stroke-width="1.5"/><text x="422" y="189.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">L4</text><text x="422" y="164" text-anchor="middle" font-size="8.3" font-weight="600" fill="#4d5d6b">L Pinky</text><circle cx="456" cy="172" r="10" fill="#1e6b8c" stroke="#ffffff" stroke-width="1.5"/><text x="456" y="175.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">L3</text><text x="456" y="150" text-anchor="middle" font-size="8.3" font-weight="600" fill="#4d5d6b">L Ring</text><circle cx="492" cy="170" r="10.5" fill="#1e6b8c" stroke="#ffffff" stroke-width="1.5"/><text x="492" y="173.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">L2</text><text x="492" y="148" text-anchor="middle" font-size="8.3" font-weight="600" fill="#4d5d6b">L Mid</text><circle cx="528" cy="176" r="10" fill="#1e6b8c" stroke="#ffffff" stroke-width="1.5"/><text x="528" y="179.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">L1</text><text x="528" y="154" text-anchor="middle" font-size="8.3" font-weight="600" fill="#4d5d6b">L Index</text><circle cx="572" cy="176" r="10" fill="#c45d2c" stroke="#ffffff" stroke-width="1.5"/><text x="572" y="179.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">R1</text><text x="572" y="154" text-anchor="middle" font-size="8.3" font-weight="600" fill="#4d5d6b">R Index</text><circle cx="608" cy="170" r="10.5" fill="#c45d2c" stroke="#ffffff" stroke-width="1.5"/><text x="608" y="173.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">R2</text><text x="608" y="148" text-anchor="middle" font-size="8.3" font-weight="600" fill="#4d5d6b">R Mid</text><circle cx="644" cy="174" r="9.5" fill="#c45d2c" stroke="#ffffff" stroke-width="1.5"/><text x="644" y="177.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">R3</text><text x="644" y="152" text-anchor="middle" font-size="8.3" font-weight="600" fill="#4d5d6b">R Ring</text><circle cx="676" cy="188" r="8.2" fill="#c45d2c" stroke="#ffffff" stroke-width="1.5"/><text x="676" y="191.2" text-anchor="middle" font-size="8.2" font-weight="700" fill="#ffffff">R4</text><text x="676" y="166" text-anchor="middle" font-size="8.3" font-weight="600" fill="#4d5d6b">R Pinky</text><circle cx="506" cy="196" r="5.2" fill="#c78524" stroke="#ffffff" stroke-width="1.2"/><text x="506" y="213" text-anchor="middle" font-size="8" font-weight="700" fill="#87540f">Ls (Bb4)</text><circle cx="594" cy="196" r="4.6" fill="#c78524" stroke="#ffffff" stroke-width="1.2"/><text x="594" y="213" text-anchor="middle" font-size="8" font-weight="700" fill="#87540f">Rs (B4)</text><circle cx="484" cy="252" r="10.5" fill="#ddf2ec" stroke="#2e856e" stroke-width="1.8" stroke-dasharray="3 2"/><text x="484" y="255" text-anchor="middle" font-size="8.5" font-weight="700" fill="#2e856e">LT</text><circle cx="614" cy="252" r="10.5" fill="#ddf2ec" stroke="#2e856e" stroke-width="1.8" stroke-dasharray="3 2"/><text x="614" y="255" text-anchor="middle" font-size="8.5" font-weight="700" fill="#2e856e">RT</text><text x="548" y="276" text-anchor="middle" font-size="8.8" font-weight="700" fill="#2e856e">Dashed = Underside Thumb Holes (LT = Left Thumb, RT = Right Thumb)</text>
+    <rect x="370" y="308" width="356" height="60" rx="6" fill="#f9e6db" stroke="#c45d2c"/>
+    <text x="548" y="326" text-anchor="middle" font-size="9.8" font-weight="700" fill="#873b18">Crucial Stability Secret: Left Pinky (L4) Stays Down!</text>
+    <text x="548" y="342" text-anchor="middle" font-size="9" fill="#1a2229">Unlike right pinky (lifts first for D5), Left Pinky (L4) stays closed</text>
+    <text x="548" y="356" text-anchor="middle" font-size="9" fill="#1a2229">from A4 all the way through High E6 — lifting ONLY for High F6.</text>
+    
+  </g>
+</svg>

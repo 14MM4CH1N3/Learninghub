@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" role="img">
+  <title>Cash Flow Statement and Personal Balance Sheet Relationship</title>
+  
+  <rect x="0" y="0" width="760" height="360" rx="8" fill="#faf6ec"/>
+  <rect x="6" y="6" width="748" height="348" rx="5" fill="none" stroke="#c5b592" stroke-width="1.2"/>
+  <line x1="24" y1="62" x2="736" y2="62" stroke="#9c7624" stroke-width="1.5"/>
+  <line x1="24" y1="66" x2="736" y2="66" stroke="#c5b592" stroke-width="0.8"/>
+  <text x="28" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#17241e">How Monthly Cash Flow Builds Net Worth</text>
+  <text x="28" y="53" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#475a50">Flow (monthly income minus expenses) feeds Stock (assets minus liabilities)</text>
+
+  <rect x="28" y="84" width="320" height="248" rx="6" fill="#f0e9d8" stroke="#c5b592" stroke-width="1.2"/>
+  <text x="44" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#124233">MONTHLY CASH FLOW (FLOW)</text>
+  <rect x="44" y="122" width="288" height="48" rx="4" fill="#d9ede5" stroke="#1f6a52" stroke-width="1.2"/>
+  <text x="56" y="142" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#124233">Net Take-Home Income (+)</text>
+  <text x="56" y="159" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">Wages, business profit, dividends, side income</text>
+
+  <text x="188" y="187" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#475a50">minus</text>
+
+  <rect x="44" y="196" width="288" height="48" rx="4" fill="#f4dedb" stroke="#9c4338" stroke-width="1.2"/>
+  <text x="56" y="216" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#9c4338">Total Expenses (-)</text>
+  <text x="56" y="233" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">Fixed housing/bills, variable spending, debt interest</text>
+
+  <line x1="44" y1="258" x2="332" y2="258" stroke="#9c7624" stroke-width="1.5"/>
+  <rect x="44" y="268" width="288" height="48" rx="4" fill="#1f6a52" stroke="#124233" stroke-width="1"/>
+  <text x="56" y="289" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#ffffff">= Monthly Surplus / Savings Rate</text>
+  <text x="56" y="306" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#e2f2ec">Buys Assets or Pays Down Liabilities</text>
+
+  <path d="M 352 292 L 398 292 L 398 188 L 414 188" fill="none" stroke="#9c7624" stroke-width="2.5"/>
+  <polygon points="418,188 408,182 408,194" fill="#9c7624"/>
+
+  <rect x="420" y="84" width="312" height="248" rx="6" fill="#f0e9d8" stroke="#c5b592" stroke-width="1.2"/>
+  <text x="436" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#2a5d7c">BALANCE SHEET (SNAPSHOT)</text>
+  <rect x="436" y="122" width="280" height="58" rx="4" fill="#dcebf4" stroke="#2a5d7c" stroke-width="1.2"/>
+  <text x="448" y="142" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#2a5d7c">Assets (What You Own)</text>
+  <text x="448" y="158" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">Cash, HYSA, 401(k)/IRA, brokerage,</text>
+  <text x="448" y="172" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">home market value, vehicles</text>
+
+  <rect x="436" y="192" width="280" height="58" rx="4" fill="#f4dedb" stroke="#9c4338" stroke-width="1.2"/>
+  <text x="448" y="212" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#9c4338">Liabilities (What You Owe)</text>
+  <text x="448" y="228" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">Mortgage, student loans, auto loans,</text>
+  <text x="448" y="242" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#475a50">credit card balances, personal loans</text>
+
+  <line x1="436" y1="262" x2="716" y2="262" stroke="#9c7624" stroke-width="1.5"/>
+  <rect x="436" y="270" width="280" height="46" rx="4" fill="#23372f" stroke="#9c7624" stroke-width="1.2"/>
+  <text x="576" y="290" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#f2d687">NET WORTH = ASSETS - LIABILITIES</text>
+  <text x="576" y="307" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#dbe6df">Track quarterly or monthly on the same date</text>
+</svg>

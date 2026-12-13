@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 390" width="740" height="390" role="img">
+  <title>Nyugyoku and Jishogi Scoring Systems</title>
+  <defs>
+    <linearGradient id="kaya" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebd09a"/>
+      <stop offset="50%" stop-color="#e2bd76"/>
+      <stop offset="100%" stop-color="#d7ab5e"/>
+    </linearGradient>
+    <linearGradient id="koma" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf3dc"/>
+      <stop offset="100%" stop-color="#eed7a8"/>
+    </linearGradient>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#b33b28"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#256d57"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1a130d"/>
+    </marker>
+  </defs>
+  <rect width="740" height="390" rx="10" fill="#faf4e8" stroke="#cbb48b" stroke-width="1.5"/>
+  <text x="370.0" y="28" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="18" font-weight="700" fill="#231a12">King Entering (Nyūgyoku / Jishōgi): Point Values &amp; Declaration Systems</text>
+  <rect x="24" y="46" width="692" height="96" rx="8" fill="#f2e6d0" stroke="#cbb48b"/>
+  <text x="370" y="67" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="13" font-weight="700" fill="#231a12">Official Piece Point Values (Promoted = Unpromoted; Total on Board = 54 pts)</text>
+  <g transform="translate(68.0,100.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">飛</text>
+    
+  </g>
+
+  <text x="68" y="131" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#b33b28">5 pts</text>
+  <g transform="translate(154.0,100.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">角</text>
+    
+  </g>
+
+  <text x="154" y="131" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#b33b28">5 pts</text>
+  <g transform="translate(240.0,100.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">金</text>
+    
+  </g>
+
+  <text x="240" y="131" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#256d57">1 pt</text>
+  <g transform="translate(326.0,100.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">銀</text>
+    
+  </g>
+
+  <text x="326" y="131" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#256d57">1 pt</text>
+  <g transform="translate(412.0,100.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">桂</text>
+    
+  </g>
+
+  <text x="412" y="131" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#256d57">1 pt</text>
+  <g transform="translate(498.0,100.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">香</text>
+    
+  </g>
+
+  <text x="498" y="131" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#256d57">1 pt</text>
+  <g transform="translate(584.0,100.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">歩</text>
+    
+  </g>
+
+  <text x="584" y="131" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#256d57">1 pt</text>
+  <g transform="translate(670.0,100.0) rotate(0)">
+    <polygon points="0.0,-19.3 14.1,-10.0 18.1,19.3 -18.1,19.3 -14.1,-10.0" fill="url(#koma)" stroke="#7c5426" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="0" y="2.0" text-anchor="middle" dominant-baseline="central" font-family='"Noto Serif CJK JP", "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", "DejaVu Serif", serif' font-size="20.2" font-weight="700" fill="#1a130d">玉</text>
+    
+  </g>
+
+  <text x="670" y="131" text-anchor="middle" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11" font-weight="700" fill="#5e4b38">0 pts</text>
+  <rect x="24" y="156" width="336" height="216" rx="8" fill="#f2e6d0" stroke="#cbb48b"/>
+  <text x="40" y="180" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="14" font-weight="700" fill="#2c5a7a">Traditional JSA 24-Point Rule (Agreement)</text>
+  <text x="40" y="204" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">• Used in JSA professional title &amp; league games.</text>
+  <text x="40" y="220.5" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">• Trigger: Both Kings enter enemy camp (Ai-nyūgyoku)</text>
+  <text x="40" y="237.0" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">  and both players agree no checkmate is possible.</text>
+  <text x="40" y="253.5" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">• Pieces counted: ALL pieces owned by each player</text>
+  <text x="40" y="270.0" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">  (on the board + in hand).</text>
+  <text x="40" y="286.5" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">• Result:</text>
+  <text x="40" y="303.0" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">   – Both players ≥ 24 pts → Draw (Jishōgi), replayed</text>
+  <text x="40" y="319.5" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">     with Sente/Gote reversed (30 min break).</text>
+  <text x="40" y="336.0" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">   – Either player &lt; 24 pts → That player LOSES.</text>
+  <text x="40" y="352.5" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" fill="#231a12">• In handicaps: removed pieces add to Uwate's total.</text>
+  <rect x="380" y="156" width="336" height="216" rx="8" fill="#f2e6d0" stroke="#b33b28" stroke-width="1.5"/>
+  <text x="396" y="180" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="14" font-weight="700" fill="#b33b28">FESA &amp; Amateur 27-Point Declare (Art. 5.3)</text>
+  <text x="396" y="204" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="400" fill="#231a12">Declarer stops clock on their turn before moving.</text>
+  <text x="396" y="222" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="700" fill="#231a12">ALL 6 conditions must hold (if ANY fails → LOSS):</text>
+  <text x="396" y="240" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="700" fill="#231a12">  1. Declarer's King is inside opponent's 3-rank camp.</text>
+  <text x="396" y="258" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="700" fill="#231a12">  2. Score ≥ 28 pts (if Sente) or ≥ 27 pts (if Gote).</text>
+  <text x="396" y="276" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="700" fill="#231a12">  3. Only pieces in opponent's camp + hand are counted.</text>
+  <text x="396" y="294" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="700" fill="#231a12">  4. At least 10 non-King pieces in opponent's camp.</text>
+  <text x="396" y="312" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="700" fill="#231a12">  5. Declarer has thinking time or Byo-yomi remaining.</text>
+  <text x="396" y="330" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="700" fill="#231a12">  6. Declarer's King is NOT in check.</text>
+  <text x="396" y="348" font-family='system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans CJK JP", sans-serif' font-size="11.2" font-weight="400" fill="#231a12">Eliminates impasse draws: produces a decisive winner.</text>
+</svg>

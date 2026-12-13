@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" role="img" aria-label="Classical Phrase and Large-Scale Forms">
+  <rect width="760" height="320" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="308" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="300" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">Phrase Architecture &amp; Large-Scale Classical Forms</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Comparing 8-bar Period vs. Sentence, Binary/Ternary, and Sonata-Allegro tonal drama</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <text x="26" y="88" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#246b6e">Parallel Period (4 + 4 bars)</text>
+  <rect x="26" y="96" width="165" height="32" rx="3" fill="#d9eded" stroke="#246b6e"/>
+  <text x="108" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#1a1d28">Antecedent (a) → HC</text>
+  <rect x="195" y="96" width="165" height="32" rx="3" fill="#246b6e" stroke="#246b6e"/>
+  <text x="277" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Consequent (a&apos;) → PAC</text>
+  <text x="396" y="88" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#2e548a">Classical Sentence (2 + 2 + 4 bars)</text>
+  <rect x="396" y="96" width="80" height="32" rx="3" fill="#dce6f5" stroke="#2e548a"/>
+  <text x="436" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#1a1d28">Basic Idea</text>
+  <rect x="480" y="96" width="80" height="32" rx="3" fill="#dce6f5" stroke="#2e548a"/>
+  <text x="520" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10" fill="#1a1d28">Repetition</text>
+  <rect x="564" y="96" width="168" height="32" rx="3" fill="#2e548a" stroke="#2e548a"/>
+  <text x="648" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Continuation + Cadence</text>
+  <text x="26" y="158" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#6e3d73">Rounded Binary  ||: A :||: B  A&apos; :||</text>
+  <rect x="26" y="166" width="145" height="32" rx="3" fill="#ebdcee" stroke="#6e3d73"/>
+  <text x="98" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#1a1d28">A  (I → V / III)</text>
+  <rect x="175" y="166" width="90" height="32" rx="3" fill="#f2ecdc" stroke="#6e3d73"/>
+  <text x="220" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#1a1d28">B (digr.)</text>
+  <rect x="269" y="166" width="91" height="32" rx="3" fill="#6e3d73" stroke="#6e3d73"/>
+  <text x="314" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">A&apos; (I PAC)</text>
+  <text x="396" y="158" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#b07d24">Ternary Form  (A — B — A)</text>
+  <rect x="396" y="166" width="108" height="32" rx="3" fill="#f4e5c3" stroke="#b07d24"/>
+  <text x="450" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#1a1d28">A (Closed I)</text>
+  <rect x="508" y="166" width="112" height="32" rx="3" fill="#f2ecdc" stroke="#b07d24"/>
+  <text x="564" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#1a1d28">B (Contrast key)</text>
+  <rect x="624" y="166" width="108" height="32" rx="3" fill="#b07d24" stroke="#b07d24"/>
+  <text x="678" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">A (Return I)</text>
+  <text x="26" y="228" font-family="Georgia, 'Palatino Linotype', serif" font-size="13" font-weight="700" fill="#9e3640">Sonata-Allegro Form (Tonal Conflict &amp; Resolution)</text>
+  <rect x="26" y="238" width="224" height="56" rx="4" fill="#f5dcdf" stroke="#9e3640" stroke-width="1.6"/>
+  <text x="138.0" y="260" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="11.5" font-weight="700" fill="#1a1d28">EXPOSITION</text>
+  <text x="138.0" y="278" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#1a1d28">Primary (I) → Trans. → Secondary (V or III)</text>
+  <rect x="256" y="238" width="200" height="56" rx="4" fill="#f2ecdc" stroke="#b07d24" stroke-width="1.6"/>
+  <text x="356.0" y="260" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="11.5" font-weight="700" fill="#1a1d28">DEVELOPMENT</text>
+  <text x="356.0" y="278" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#1a1d28">Fragmentation, modulation, retransition (V)</text>
+  <rect x="462" y="238" width="224" height="56" rx="4" fill="#9e3640" stroke="#9e3640" stroke-width="1.6"/>
+  <text x="574.0" y="260" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="11.5" font-weight="700" fill="#ffffff">RECAPITULATION</text>
+  <text x="574.0" y="278" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#ffffff">Primary (I) → Trans. → Secondary (resolved to I!)</text>
+  <rect x="692" y="238" width="42" height="56" rx="4" fill="#f4e5c3" stroke="#b07d24" stroke-width="1.6"/>
+  <text x="713.0" y="260" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="11.5" font-weight="700" fill="#1a1d28">Coda</text>
+  <text x="713.0" y="278" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9" fill="#1a1d28">(I)</text>
+
+</svg>

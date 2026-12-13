@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" aria-label="Exercises 3.3 to 3.5 Bellows Drills and Air Reset">
+  <title>Exercises 3.3 to 3.5 Bellows Drills and Air Reset</title>
+  <rect x="0.5" y="0.5" width="759" height="349" rx="10" fill="#fbf8f3" stroke="#d7cab8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c161e">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#1c161e"/>
+    <rect x="1" y="42" width="758" height="11" fill="#1c161e"/>
+    <rect x="1" y="51" width="758" height="3" fill="#a8263b"/>
+    <text x="20" y="25" font-size="15.5" font-weight="700" fill="#fdf6ec">Exercises 3.3–3.5 Visual: Fan Arc, Metronome Reversals &amp; Air-Button Reset</text>
+    <text x="20" y="42" font-size="11" fill="#d8c8be">Practice smooth 4-beat pulls and pushes at 60 BPM with zero pitch sag and zero gap on direction change</text>
+<rect x="20" y="70" width="460" height="260" rx="8" fill="#e0f2f2" stroke="#1d7373" stroke-width="1.5"/>
+<text x="250" y="94" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d7373">Metronome 60 BPM: Seamless 4-Beat Pull ↔ Push Cycle</text>
+<rect x="34" y="106" width="432" height="144" rx="6" fill="#fbf8f3" stroke="#d7cab8"/>
+<rect x="54" y="142" width="186" height="32" rx="4" fill="#2d5284"/>
+<text x="147" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">PULL (Open Top Fan) — 1 2 3 4</text>
+<rect x="256" y="142" width="186" height="32" rx="4" fill="#23704d"/>
+<text x="349" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">PUSH (Close Smoothly) — 1 2 3 4</text>
+<line x1="248" y1="120" x2="248" y2="232" stroke="#a8263b" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="190" y="188" width="116" height="44" rx="5" fill="#fae8eb" stroke="#a8263b"/>
+<text x="248" y="206" text-anchor="middle" font-size="9" font-weight="700" fill="#a8263b">REVERSAL POINT</text>
+<text x="248" y="221" text-anchor="middle" font-size="8.4" fill="#1c161e">Release key 1/8 beat, reverse!</text>
+<text x="36" y="274" font-size="9.6" font-weight="700" fill="#1c161e">Drill Checkpoints:</text>
+<text x="36" y="292" font-size="9.2" fill="#1c161e">• Keep tone level rock-steady from Beat 1 to Beat 4 (no dying tail).</text>
+<text x="36" y="310" font-size="9.2" fill="#1c161e">• Open top corner 15–20 cm while bottom corner stays nearly closed.</text>
+<rect x="496" y="70" width="244" height="260" rx="8" fill="#fbf0d9" stroke="#b87918" stroke-width="1.5"/>
+<text x="618" y="94" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b87918">Exercise 3.5: Air-Button Reset</text>
+<rect x="510" y="110" width="216" height="44" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="520" y="126" font-size="9.6" font-weight="700" fill="#a8263b">1. Notice 75% Open</text>
+<text x="520" y="142" font-size="8.4" fill="#594e56">Never wait until bellows hit the mechanical stop.</text>
+<rect x="510" y="162" width="216" height="44" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="520" y="178" font-size="9.6" font-weight="700" fill="#a8263b">2. Release All Notes</text>
+<text x="520" y="194" font-size="8.4" fill="#594e56">Wait for a musical rest or barline breath.</text>
+<rect x="510" y="214" width="216" height="44" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="520" y="230" font-size="9.6" font-weight="700" fill="#a8263b">3. Depress Air Button</text>
+<text x="520" y="246" font-size="8.4" fill="#594e56">Left thumb presses valve flush; glide bellows closed silently.</text>
+<rect x="510" y="266" width="216" height="44" rx="5" fill="#fffdf8" stroke="#d7cab8"/>
+<text x="520" y="282" font-size="9.6" font-weight="700" fill="#a8263b">4. Release Before Note</text>
+<text x="520" y="298" font-size="8.4" fill="#594e56">Lift thumb BEFORE pressing next melody key!</text>
+  </g>
+</svg>

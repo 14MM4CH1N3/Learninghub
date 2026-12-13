@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 396" width="760" height="396" role="img" aria-label="Lesson 1 First Pure Tone and Pitch Sensitivity Drill">
+  <title>Lesson 1 First Pure Tone and Pitch Sensitivity Drill</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="395" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Lesson 1 Step-by-Step Visual: First Pure C5 Tone &amp; Air Pitch Test</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">Seal all 10 main holes lightly, leave both tiny subholes open, and whisper warm air onto C5</text><rect x="20" y="68" width="350" height="312" rx="8" fill="#dceef6" stroke="#1e6b8c" stroke-width="1.5"/><text x="195" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#11445c">Step 1–2: Seal Home C5 (Subholes Open)</text><g transform="translate(136,100) scale(1.0)">
+<rect x="0" y="0" width="118" height="108" rx="8" fill="#ffffff" stroke="#d3c6b2" stroke-width="1.1"/>
+<rect x="6" y="5" width="106" height="19" rx="5" fill="#dceef6"/>
+<text x="59" y="18" text-anchor="middle" font-size="11.5" font-weight="700" fill="#11445c">Home C (C5)</text>
+<path d="M10,41 C10,27 26,23 48,25 C70,27 98,34 111,42 C112,44 108,49 95,52 C78,55 56,55 40,54 C35,54 31,56 26,64 L18,62 C22,55 21,52 17,50 C12,48 10,45 10,41 Z" fill="#efe6d6" stroke="#1e6b8c" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="31" y="72" text-anchor="end" font-size="7.4" font-weight="700" fill="#4d5d6b">LT</text>
+<text x="87" y="72" text-anchor="start" font-size="7.4" font-weight="700" fill="#4d5d6b">RT</text>
+<text x="59" y="72" text-anchor="middle" font-size="6.8" fill="#4d5d6b">under</text>
+<circle cx="18" cy="43" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="27" cy="36" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="38" cy="34" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="49" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="42" cy="43" r="2.3" fill="#ffffff" stroke="#c45d2c" stroke-width="1.1"/>
+<circle cx="65" cy="37" r="4.7" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="76" cy="35" r="5.0" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="86" cy="38" r="4.5" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="95" cy="43" r="3.6" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="72" cy="43" r="2.1" fill="#ffffff" stroke="#c45d2c" stroke-width="1.1"/>
+<circle cx="43" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<circle cx="75" cy="69" r="4.9" fill="#152330" stroke="#152330" stroke-width="1.4"/>
+<text x="59" y="96" text-anchor="middle" font-size="8.6" font-weight="600" fill="#4d5d6b">10 main ● | Subholes ○</text>
+</g>
+    <rect x="34" y="218" width="322" height="148" rx="6" fill="#ffffff" stroke="#1e6b8c"/>
+    <text x="48" y="238" font-size="10.2" font-weight="700" fill="#11445c">Step-by-Step First Sound Checklist:</text>
+    <text x="48" y="258" font-size="9.4" fill="#1a2229">1. Warm mouthpiece 30 seconds in cupped hands.</text>
+    <text x="48" y="276" font-size="9.4" fill="#1a2229">2. Lay flat fleshy pads over all 10 main holes</text>
+    <text x="48" y="290" font-size="9.4" fill="#1a2229">   (leave tiny orange subholes uncovered!).</text>
+    <text x="48" y="308" font-size="9.4" fill="#1a2229">3. Rest lips gently on tip; breathe slowly as if</text>
+    <text x="48" y="322" font-size="9.4" fill="#1a2229">   fogging a cool mirror (say soft "Tu").</text>
+    <text x="48" y="344" font-size="9.4" font-weight="700" fill="#2e856e">✓ Target: Steady, pure C5 (523 Hz) — no hiss!</text>
+    <rect x="390" y="68" width="350" height="312" rx="8" fill="#f9e6db" stroke="#c45d2c" stroke-width="1.5"/><text x="565" y="90" text-anchor="middle" font-size="12.5" font-weight="700" fill="#873b18">Exercise 1.3: Hear Helmholtz Pitch Bend</text><rect x="404" y="104" width="322" height="162" rx="6" fill="#ffffff" stroke="#c45d2c"/><text x="418" y="134" font-size="9.5" font-weight="700" fill="#1a2229">1. Whisper Air</text><rect x="418" y="140" width="56" height="14" rx="7" fill="#c78524"/><text x="482" y="151" font-size="9.2" font-weight="700" fill="#c78524">Flat (~B4 / -40¢)</text><text x="418" y="180" font-size="9.5" font-weight="700" fill="#1a2229">2. Steady Sweet Spot</text><rect x="418" y="186" width="108" height="14" rx="7" fill="#2e856e"/><text x="534" y="197" font-size="9.2" font-weight="700" fill="#2e856e">Dead-Center C5 (0¢)</text><text x="418" y="226" font-size="9.5" font-weight="700" fill="#1a2229">3. Hard Blow</text><rect x="418" y="232" width="152" height="14" rx="7" fill="#b83b3b"/><text x="578" y="243" font-size="9.2" font-weight="700" fill="#b83b3b">Sharp (~C♯5 / +45¢)</text>
+    <rect x="404" y="278" width="322" height="88" rx="6" fill="#ffffff" stroke="#d3c6b2"/>
+    <text x="418" y="298" font-size="10" font-weight="700" fill="#873b18">Why This Matters From Day 1:</text>
+    <text x="418" y="316" font-size="9.2" fill="#1a2229">With zero fingers moving, breath pressure alone</text>
+    <text x="418" y="331" font-size="9.2" fill="#1a2229">bends pitch nearly a full semitone! Steady air</text>
+    <text x="418" y="346" font-size="9.2" fill="#1a2229">support is half the secret of in-tune ocarina play.</text>
+    
+  </g>
+</svg>

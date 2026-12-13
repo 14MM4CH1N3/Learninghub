@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" role="img" aria-label="BLAKE2 tree hashing diagram showing Depth, Offset, Fanout, Leaves, and Last nodes">
+  <defs>
+    <pattern id="hatch-orange" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#f3c58e" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="hatch-blue" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#8bbbf0" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arr-k" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="7.5" orient="auto">
+      <path d="M0 1L11 5L0 9Z" fill="#000"/>
+    </marker>
+    <marker id="arr-k-start" viewBox="0 0 12 10" refX="2" refY="5" markerWidth="8" markerHeight="6.5" orient="auto">
+      <path d="M12 1L1 5L12 9Z" fill="#000"/>
+    </marker>
+    <marker id="arr-k-end" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="8" markerHeight="6.5" orient="auto">
+      <path d="M0 1L11 5L0 9Z" fill="#000"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="11" markerHeight="9" orient="auto">
+      <path d="M0 0.5L11 5L0 9.5Z" fill="#6f1d59"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="11" markerHeight="9" orient="auto">
+      <path d="M0 0.5L11 5L0 9.5Z" fill="#2d4c08"/>
+    </marker>
+  </defs>
+  <rect width="500" height="320" fill="#fff"/>
+  <!-- Shaded regions -->
+  <polygon points="37,178 360,178 360,285 37,285" fill="url(#hatch-orange)"/>
+  <polygon points="200,0 500,0 500,285 372,285 347,210 296,130" fill="url(#hatch-blue)"/>
+
+  <!-- Axes -->
+  <line x1="37" y1="285" x2="37" y2="14" stroke="#6f1d59" stroke-width="1.3" marker-end="url(#arr-purple)"/>
+  <line x1="37" y1="285" x2="486" y2="285" stroke="#2d4c08" stroke-width="1.3" marker-end="url(#arr-green)"/>
+  <text x="24" y="156" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#6f1d59" transform="rotate(-90 24 156)">Depth</text>
+  <text x="265" y="311" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#2d4c08">Offset</text>
+
+  <!-- Region Labels -->
+  <text x="428" y="34" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-style="italic" fill="#808080">Last nodes</text>
+  <text x="450" y="224" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-style="italic" fill="#808080">Leaves</text>
+
+  <!-- Leaf nodes (octagons) -->
+  <g fill="#729fcf" stroke="#3464af" stroke-width="1.5">
+    <polygon points="81,194 111,194 119,202 119,232 111,240 81,240 73,232 73,202"/>
+    <polygon points="134,194 164,194 172,202 172,232 164,240 134,240 126,232 126,202"/>
+    <polygon points="187,194 217,194 225,202 225,232 217,240 187,240 179,232 179,202"/>
+  </g>
+  <polygon points="336,194 366,194 374,202 374,232 366,240 336,240 328,232 328,202" fill="#729fcf" stroke="#3464af" stroke-width="5"/>
+
+  <!-- Depth 1 nodes -->
+  <circle cx="149" cy="121" r="22" fill="#729fcf" stroke="#3464af" stroke-width="1.5"/>
+  <circle cx="332" cy="113" r="22" fill="#729fcf" stroke="#3464af" stroke-width="5"/>
+
+  <!-- Root node (Depth 2) -->
+  <circle cx="239" cy="46" r="22" fill="#729fcf" stroke="#3464af" stroke-width="5"/>
+
+  <!-- Arrows -->
+  <g stroke="#000" stroke-width="1.4" marker-end="url(#arr-k)">
+    <line x1="93" y1="194" x2="132" y2="140"/>
+    <line x1="146" y1="194" x2="149" y2="146"/>
+    <line x1="199" y1="194" x2="166" y2="140"/>
+    <line x1="348" y1="194" x2="334" y2="139"/>
+    <line x1="166" y1="104" x2="218" y2="63"/>
+    <line x1="315" y1="98" x2="260" y2="63"/>
+  </g>
+
+  <!-- Node labels (depth:offset) -->
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="21" text-anchor="middle" dominant-baseline="central">
+    <text x="96" y="218"><tspan fill="#6f1d59">0</tspan><tspan fill="#000">:</tspan><tspan fill="#2d4c08">0</tspan></text>
+    <text x="149" y="218"><tspan fill="#6f1d59">0</tspan><tspan fill="#000">:</tspan><tspan fill="#2d4c08">1</tspan></text>
+    <text x="202" y="218"><tspan fill="#6f1d59">0</tspan><tspan fill="#000">:</tspan><tspan fill="#2d4c08">2</tspan></text>
+    <text x="351" y="218"><tspan fill="#6f1d59">0</tspan><tspan fill="#000">:</tspan><tspan fill="#2d4c08">3</tspan></text>
+    <text x="149" y="122"><tspan fill="#6f1d59">1</tspan><tspan fill="#000">:</tspan><tspan fill="#2d4c08">0</tspan></text>
+    <text x="332" y="114"><tspan fill="#6f1d59">1</tspan><tspan fill="#000">:</tspan><tspan fill="#2d4c08">1</tspan></text>
+    <text x="239" y="47"><tspan fill="#6f1d59">2</tspan><tspan fill="#000">:</tspan><tspan fill="#2d4c08">0</tspan></text>
+  </g>
+
+  <!-- Fanout bracket -->
+  <g stroke="#000" stroke-width="1.2">
+    <line x1="69" y1="242" x2="69" y2="281"/>
+    <line x1="228" y1="242" x2="228" y2="281"/>
+    <line x1="72" y1="272" x2="225" y2="272" marker-start="url(#arr-k-start)" marker-end="url(#arr-k-end)"/>
+  </g>
+  <text x="149" y="264" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#000">Fanout</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 406" width="760" height="406" role="img" aria-label="Ocarina Anatomy and Sound Production Cutaway">
+  <title>Ocarina Anatomy and Sound Production Cutaway</title>
+  <defs>
+    <linearGradient id="cobaltGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3595bd"/>
+      <stop offset="55%" stop-color="#1e6b8c"/>
+      <stop offset="100%" stop-color="#103f57"/>
+    </linearGradient>
+    <linearGradient id="terraGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#df8252"/>
+      <stop offset="55%" stop-color="#c45d2c"/>
+      <stop offset="100%" stop-color="#873a17"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#48a88d"/>
+      <stop offset="100%" stop-color="#226654"/>
+    </linearGradient>
+    <linearGradient id="airGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3595bd" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#3595bd" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#1e6b8c"/>
+    </marker>
+    <marker id="arrTerra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#c45d2c"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 z" fill="#2e856e"/>
+    </marker>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="405" rx="10" fill="#faf6ee" stroke="#d3c6b2" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1a2229">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#152330"/>
+    <rect x="1" y="42" width="758" height="11" fill="#152330"/>
+    <rect x="1" y="51" width="758" height="3" fill="#1e6b8c"/>
+    <text x="20" y="25" font-size="16" font-weight="700" fill="#faf6ee">Ocarina Anatomy &amp; Fipple Sound Production Cutaway</text>
+    <text x="20" y="43" font-size="11.5" fill="#b8d0e0">How a focused ribbon of breath splits against the labium edge to excite the resonance chamber</text><rect x="20" y="68" width="720" height="236" rx="8" fill="#ffffff" stroke="#d3c6b2" stroke-width="1.3"/><path d="M90,235 L186,188 C218,142 325,112 458,116 C596,120 692,158 692,202 C692,248 594,278 446,278 C316,278 242,256 212,232 L106,262 Z" fill="#d9a075" stroke="#873b18" stroke-width="2.2"/><path d="M222,196 C248,154 336,130 456,134 C578,138 666,168 666,202 C666,236 576,260 446,260 C330,260 256,238 228,214 Z" fill="#eef6fa" stroke="#1e6b8c" stroke-width="1.5"/><polygon points="94,242 222,188 227,199 101,252" fill="#ffffff" stroke="#1e6b8c" stroke-width="1.4"/><line x1="60" y1="262" x2="216" y2="196" stroke="#1e6b8c" stroke-width="2.6" marker-end="url(#arrBlue)"/><polygon points="222,202 262,216 254,248 214,234" fill="#faf6ee" stroke="#873b18" stroke-width="1.6"/><polygon points="262,216 286,214 272,242" fill="#c45d2c" stroke="#873b18" stroke-width="1.4"/><circle cx="262" cy="216" r="5" fill="#c78524" stroke="#873b18" stroke-width="1.5"/><path d="M228,195 Q250,196 266,204 Q305,190 360,202" fill="none" stroke="#1e6b8c" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrBlue)"/><path d="M236,201 Q250,224 242,256" fill="none" stroke="#c45d2c" stroke-width="1.8" stroke-dasharray="3 3" marker-end="url(#arrTerra)"/><ellipse cx="458" cy="197" rx="52" ry="24" fill="none" stroke="#1e6b8c" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 4"/><ellipse cx="458" cy="197" rx="92" ry="40" fill="none" stroke="#1e6b8c" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 4"/><ellipse cx="458" cy="197" rx="136" ry="52" fill="none" stroke="#1e6b8c" stroke-opacity="0.32" stroke-width="1.4" stroke-dasharray="5 4"/><rect x="366" y="114" width="16" height="22" fill="#faf6ee" stroke="#873b18" stroke-width="1.3"/><rect x="412" y="114" width="16" height="22" fill="#faf6ee" stroke="#873b18" stroke-width="1.3"/><rect x="460" y="114" width="16" height="22" fill="#faf6ee" stroke="#873b18" stroke-width="1.3"/><rect x="508" y="114" width="16" height="22" fill="#faf6ee" stroke="#873b18" stroke-width="1.3"/><rect x="556" y="114" width="16" height="22" fill="#faf6ee" stroke="#873b18" stroke-width="1.3"/><rect x="438" y="116" width="8" height="20" fill="#fbf0d9" stroke="#c78524" stroke-width="1.2"/><rect x="424" y="258" width="18" height="21" fill="#faf6ee" stroke="#873b18" stroke-width="1.3"/>
+    <!-- Clean callout labels -->
+    <line x1="108" y1="184" x2="112" y2="235" stroke="#1e6b8c" stroke-width="1.2"/>
+    <rect x="34" y="142" width="148" height="42" rx="6" fill="#dceef6" stroke="#1e6b8c"/>
+    <text x="108" y="159" text-anchor="middle" font-size="10" font-weight="700" fill="#11445c">1. Mouthpiece (Beak)</text>
+    <text x="108" y="174" text-anchor="middle" font-size="8.6" fill="#4d5d6b">Shallow, gentle lip seal</text>
+
+    <line x1="212" y1="116" x2="178" y2="206" stroke="#1e6b8c" stroke-width="1.2"/>
+    <rect x="148" y="76" width="146" height="40" rx="6" fill="#dceef6" stroke="#1e6b8c"/>
+    <text x="221" y="93" text-anchor="middle" font-size="10" font-weight="700" fill="#11445c">2. Windway (Flue)</text>
+    <text x="221" y="107" text-anchor="middle" font-size="8.6" fill="#4d5d6b">Directs ribbon to labium</text>
+
+    <line x1="454" y1="108" x2="454" y2="115" stroke="#2e856e" stroke-width="1.3"/>
+    <rect x="352" y="76" width="196" height="32" rx="6" fill="#ddf2ec" stroke="#2e856e"/>
+    <text x="450" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="#2e856e">3. Top Tone Holes &amp; Subholes</text>
+
+    <line x1="654" y1="116" x2="662" y2="162" stroke="#6e5ba8" stroke-width="1.2"/>
+    <rect x="568" y="76" width="156" height="40" rx="6" fill="#ebe7f7" stroke="#6e5ba8"/>
+    <text x="646" y="93" text-anchor="middle" font-size="10" font-weight="700" fill="#6e5ba8">4. Resonance Chamber</text>
+    <text x="646" y="107" text-anchor="middle" font-size="8.6" fill="#4d5d6b">Enclosed Helmholtz cavity</text>
+    
+    <rect x="20" y="314" width="720" height="78" rx="8" fill="#f2eadb" stroke="#d3c6b2" stroke-width="1.2"/>
+    <rect x="34" y="326" width="218" height="54" rx="6" fill="#f9e6db" stroke="#c45d2c"/>
+    <text x="143" y="344" text-anchor="middle" font-size="10.2" font-weight="700" fill="#873b18">5. Voicing Window &amp; Labium</text>
+    <text x="143" y="360" text-anchor="middle" font-size="8.8" fill="#1a2229">Sharp wedge splits air jet;</text>
+    <text x="143" y="372" text-anchor="middle" font-size="8.8" fill="#1a2229">keep free of lint &amp; water drops!</text>
+
+    <rect x="268" y="326" width="224" height="54" rx="6" fill="#fbf0d9" stroke="#c78524"/>
+    <text x="380" y="344" text-anchor="middle" font-size="10.2" font-weight="700" fill="#87540f">6. Underside Thumb Holes</text>
+    <text x="380" y="360" text-anchor="middle" font-size="8.8" fill="#1a2229">Covered A4–C6 for stability;</text>
+    <text x="380" y="372" text-anchor="middle" font-size="8.8" fill="#1a2229">LT lifts for D6, RT lifts for E6.</text>
+
+    <rect x="508" y="326" width="218" height="54" rx="6" fill="#dceef6" stroke="#1e6b8c"/>
+    <text x="617" y="344" text-anchor="middle" font-size="10.2" font-weight="700" fill="#11445c">7. Cappello &amp; Split-Air Physics</text>
+    <text x="617" y="360" text-anchor="middle" font-size="8.8" fill="#1a2229">Alternating inside/outside vortex</text>
+    <text x="617" y="372" text-anchor="middle" font-size="8.8" fill="#1a2229">creates the pure ocarina tone.</text>
+    
+  </g>
+</svg>

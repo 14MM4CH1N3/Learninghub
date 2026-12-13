@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="780" height="420" role="img" aria-label="Four-Phase Cognitive Cycle of Meditation: Mind Wandering, Awareness, Shifting, and Sustained Attention">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f5ef"/>
+      <stop offset="100%" stop-color="#ece8dd"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#46584f"/>
+    </marker>
+    <marker id="arrSage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#4a735c"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="778" height="418" rx="14" fill="url(#bgGrad)" stroke="#c8c2b3" stroke-width="1.5"/>
+  
+  <text x="390" y="36" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#1e2723">The Four-Phase Cognitive Cycle of Focused Meditation</text>
+  <text x="390" y="57" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5" fill="#4c5c54">Repeating neural loop identified via fMRI by Hasenkamp et al. (2012, NeuroImage)</text>
+
+  <!-- Center callout -->
+  <circle cx="390" cy="236" r="75" fill="#ffffff" stroke="#c2bcb0" stroke-width="1.5"/>
+  <text x="390" y="224" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#2c4a39">Every Return</text>
+  <text x="390" y="242" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#2c4a39">Is One Rep</text>
+  <text x="390" y="262" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="10.5" fill="#53635a">Wandering is not failure</text>
+
+  <!-- Top: 1. Mind Wandering -->
+  <rect x="265" y="78" width="250" height="72" rx="11" fill="#f4e8e4" stroke="#9a5d52" stroke-width="2"/>
+  <text x="390" y="102" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#6b3b33">1. Mind Wandering</text>
+  <text x="390" y="121" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3a2824">Attention drifts to memories or plans</text>
+  <text x="390" y="138" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#9a5d52">Default Mode Network (DMN)</text>
+
+  <!-- Right: 2. Awareness of Wandering -->
+  <rect x="526" y="198" width="228" height="76" rx="11" fill="#f3eee0" stroke="#8a6d3b" stroke-width="2"/>
+  <text x="640" y="223" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#5e4822">2. Awareness ("Aha!")</text>
+  <text x="640" y="242" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#3b3120">Noticing you are off the anchor</text>
+  <text x="640" y="260" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#8a6d3b">Salience Network (Insula, dACC)</text>
+
+  <!-- Bottom: 3. Shifting Attention -->
+  <rect x="265" y="324" width="250" height="72" rx="11" fill="#e6eef3" stroke="#3d6b7a" stroke-width="2"/>
+  <text x="390" y="348" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#254854">3. Shifting Attention</text>
+  <text x="390" y="367" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#223238">Disengaging &amp; returning gently</text>
+  <text x="390" y="384" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#3d6b7a">Central Executive Network (dlPFC)</text>
+
+  <!-- Left: 4. Sustained Attention -->
+  <rect x="26" y="198" width="228" height="76" rx="11" fill="#e5efe9" stroke="#4a735c" stroke-width="2"/>
+  <text x="140" y="223" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#294736">4. Sustained Attention</text>
+  <text x="140" y="242" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" fill="#213329">Resting steadily on the breath</text>
+  <text x="140" y="260" text-anchor="middle" font-family="Optima, Candara, Segoe UI, system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#4a735c">Central Executive Network (CEN)</text>
+
+  <!-- Curved clockwise arrows -->
+  <path d="M 518 114 Q 628 124 636 192" fill="none" stroke="#46584f" stroke-width="2.4" marker-end="url(#arr)"/>
+  <path d="M 636 278 Q 624 352 522 360" fill="none" stroke="#46584f" stroke-width="2.4" marker-end="url(#arr)"/>
+  <path d="M 262 360 Q 152 350 144 280" fill="none" stroke="#46584f" stroke-width="2.4" marker-end="url(#arr)"/>
+  <path d="M 144 194 Q 156 120 258 114" fill="none" stroke="#46584f" stroke-width="2.4" marker-end="url(#arr)"/>
+
+</svg>

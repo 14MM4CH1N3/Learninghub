@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="Palm Blocking and Pick Blocking">
+  <title>Palm Blocking and Pick Blocking</title>
+  <defs>
+    <linearGradient id="alumGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="48%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#9ca6b2"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8be78"/>
+      <stop offset="50%" stop-color="#c47a2c"/>
+      <stop offset="100%" stop-color="#874c14"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="379" rx="10" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c1f24">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#22252a"/>
+<rect x="1" y="42" width="758" height="11" fill="#22252a"/>
+<rect x="1" y="51" width="758" height="3" fill="#b86f24"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#f7f4ee">Right-Hand Blocking: Palm Blocking vs. Pick Blocking</text>
+<text x="20" y="43" font-size="11.5" fill="#c7ccd4">Stopping unwanted sustain so every bluegrass run and melody note speaks cleanly</text>
+
+    <rect x="20" y="68" width="350" height="292" rx="8" fill="#f7ebd6" stroke="#b86f24" stroke-width="1.4"/>
+    <text x="195" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a2a14">1. Palm Blocking (Karate-Chop Mute)</text>
+    <!-- Strings & bridge -->
+    <rect x="40" y="114" width="310" height="114" rx="6" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+    <rect x="292" y="122" width="12" height="98" rx="2" fill="url(#brassGrad)" stroke="#4a2a14" stroke-width="1.2"/>
+    <text x="298" y="238" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4a2a14">Bridge</text>
+    <line x1="48" y1="132" x2="340" y2="132" stroke="#4b6278" stroke-width="1.00"/><line x1="48" y1="148" x2="340" y2="148" stroke="#4b6278" stroke-width="1.25"/><line x1="48" y1="164" x2="340" y2="164" stroke="#4b6278" stroke-width="1.50"/><line x1="48" y1="180" x2="340" y2="180" stroke="#4b6278" stroke-width="1.75"/><line x1="48" y1="196" x2="340" y2="196" stroke="#4b6278" stroke-width="2.00"/><line x1="48" y1="212" x2="340" y2="212" stroke="#4b6278" stroke-width="2.25"/>
+    <path d="M230,126 C264,126 286,144 286,174 C286,204 266,220 236,220 C216,220 206,204 206,174 C206,144 212,126 230,126 Z"
+          fill="#f2d9b8" fill-opacity="0.90" stroke="#b86f24" stroke-width="2.2"/>
+    <text x="246" y="168" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4a2a14">Heel of</text>
+    <text x="246" y="182" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4a2a14">Right Palm</text>
+    <!-- Curved arrow showing roll down/lift -->
+    <path d="M188,142 Q200,170 188,198" fill="none" stroke="#b83b2a" stroke-width="2" stroke-dasharray="3 2"/>
+    <rect x="64" y="148" width="114" height="54" rx="6" fill="#faf7f2" stroke="#b83b2a" stroke-width="1.1"/>
+    <text x="121" y="164" text-anchor="middle" font-size="10" font-weight="700" fill="#b83b2a">Roll palm down</text>
+    <text x="121" y="178" text-anchor="middle" font-size="9.8" fill="#545b66">after picking to</text>
+    <text x="121" y="192" text-anchor="middle" font-size="9.8" fill="#545b66">cut ringing note</text>
+    <!-- Steps -->
+    <text x="36" y="264" font-size="10.5" font-weight="700" fill="#1c1f24">How it works:</text>
+    <text x="36" y="282" font-size="10" fill="#1c1f24">1. Pick a note cleanly with thumb or fingerpick.</text>
+    <text x="36" y="298" font-size="10" fill="#1c1f24">2. Gently drop the fleshy outer palm edge onto the strings</text>
+    <text x="46" y="312" font-size="10" fill="#1c1f24">just in front of the bridge saddle to silence it cleanly.</text>
+    <text x="36" y="330" font-size="10" fill="#1c1f24">3. Lift palm slightly for long singing notes; lower for dry punch.</text>
+    <text x="36" y="349" font-size="10" font-weight="700" fill="#4a2a14">Best for: Single-note melodies, bass runs, crisp chord stops.</text>
+    
+    <rect x="390" y="68" width="350" height="292" rx="8" fill="#e4edf5" stroke="#4b6278" stroke-width="1.4"/>
+    <text x="565" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b6278">2. Pick Blocking (Finger-Mute Control)</text>
+    <rect x="410" y="114" width="310" height="114" rx="6" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+    <line x1="418" y1="132" x2="710" y2="132" stroke="#2c7a4b" stroke-width="2.2"/><text x="424" y="129" font-size="8.5" font-weight="700" fill="#2c7a4b">Str 1</text><line x1="418" y1="148" x2="710" y2="148" stroke="#b83b2a" stroke-width="1.3"/><text x="424" y="145" font-size="8.5" font-weight="700" fill="#b83b2a">Str 2</text><line x1="418" y1="164" x2="710" y2="164" stroke="#b83b2a" stroke-width="1.3"/><text x="424" y="161" font-size="8.5" font-weight="700" fill="#b83b2a">Str 3</text><line x1="418" y1="180" x2="710" y2="180" stroke="#4b6278" stroke-width="1.3"/><text x="424" y="177" font-size="8.5" font-weight="700" fill="#4b6278">Str 4</text><line x1="418" y1="196" x2="710" y2="196" stroke="#4b6278" stroke-width="1.3"/><text x="424" y="193" font-size="8.5" font-weight="700" fill="#4b6278">Str 5</text><line x1="418" y1="212" x2="710" y2="212" stroke="#4b6278" stroke-width="1.3"/><text x="424" y="209" font-size="8.5" font-weight="700" fill="#4b6278">Str 6</text>
+    <circle cx="565" cy="132" r="11.5" fill="#2c7a4b" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="565" y="136" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">M</text>
+    <rect x="586" y="124" width="118" height="15" rx="4" fill="#edf7f0" stroke="#2c7a4b" stroke-width="0.9"/>
+    <text x="645" y="135" text-anchor="middle" font-size="9.2" font-weight="700" fill="#2c7a4b">Plucks Str 1</text>
+
+    <circle cx="545" cy="148" r="10.5" fill="#b83b2a" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="545" y="152" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">I</text>
+    <rect x="586" y="141" width="118" height="15" rx="4" fill="#fdf0ee" stroke="#b83b2a" stroke-width="0.9"/>
+    <text x="645" y="152" text-anchor="middle" font-size="9.2" font-weight="700" fill="#b83b2a">Rests / blocks Str 2</text>
+
+    <circle cx="525" cy="164" r="10.5" fill="#b83b2a" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="525" y="168" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">T</text>
+    <rect x="586" y="158" width="118" height="15" rx="4" fill="#fdf0ee" stroke="#b83b2a" stroke-width="0.9"/>
+    <text x="645" y="169" text-anchor="middle" font-size="9.2" font-weight="700" fill="#b83b2a">Rests / blocks Str 3</text>
+
+    <text x="406" y="264" font-size="10.5" font-weight="700" fill="#1c1f24">How it works:</text>
+    <text x="406" y="282" font-size="10" fill="#1c1f24">1. Immediately touch a ringing string with the next pick before</text>
+    <text x="416" y="296" font-size="10" fill="#1c1f24">plucking it, or return the same pick to stop its sustain.</text>
+    <text x="406" y="314" font-size="10" fill="#1c1f24">2. Keep inactive picks parked lightly on adjacent strings to</text>
+    <text x="416" y="328" font-size="10" fill="#1c1f24">prevent sympathetic cross-talk between rolls.</text>
+    <text x="406" y="349" font-size="10" font-weight="700" fill="#4b6278">Best for: Fast bluegrass rolls, staccato notes &amp; clean separation.</text>
+    
+  </g>
+</svg>

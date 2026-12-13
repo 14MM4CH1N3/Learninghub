@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="Left Hand Wearing Bottleneck Slide and Gripping Steel Tone Bar">
+  <title>Left Hand Wearing Bottleneck Slide and Gripping Steel Tone Bar</title>
+  <defs>
+    <linearGradient id="hAlum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7fa"/>
+      <stop offset="50%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#96a0ac"/>
+    </linearGradient>
+    <linearGradient id="hBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c478"/>
+      <stop offset="50%" stop-color="#c95e1a"/>
+      <stop offset="100%" stop-color="#873c0d"/>
+    </linearGradient>
+    <linearGradient id="hWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="399" rx="10" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1d1619">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#221a1e"/>
+<rect x="1" y="42" width="758" height="11" fill="#221a1e"/>
+<rect x="1" y="51" width="758" height="3" fill="#c95e1a"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#fdf6ec">Exercises 3.1 &amp; 3.2 Visual: Putting the Slide or Tone Bar in Your Left Hand</text>
+<text x="20" y="43" font-size="11.5" fill="#d4c3b6">Exact finger joints, knuckle alignment, and relaxed trailing-finger placement for both styles</text>
+
+    <rect x="20" y="68" width="350" height="312" rx="8" fill="#fbead8" stroke="#c95e1a" stroke-width="1.5"/>
+    <text x="195" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a2a18">1. Ex 3.1: Bottleneck Fit (Left Hand)</text>
+    <rect x="36" y="106" width="318" height="168" rx="6" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+
+    <!-- Stylized 4-finger top-down left hand hovering over 6 strings -->
+    <!-- Strings vertical or horizontal? Horizontal neck across lower half! -->
+    <line x1="48" y1="160" x2="342" y2="160" stroke="#858f9b" stroke-width="1.00"/><line x1="48" y1="175" x2="342" y2="175" stroke="#858f9b" stroke-width="1.20"/><line x1="48" y1="190" x2="342" y2="190" stroke="#858f9b" stroke-width="1.40"/><line x1="48" y1="205" x2="342" y2="205" stroke="#858f9b" stroke-width="1.60"/><line x1="48" y1="220" x2="342" y2="220" stroke="#858f9b" stroke-width="1.80"/><line x1="48" y1="235" x2="342" y2="235" stroke="#858f9b" stroke-width="2.00"/><line x1="256" y1="152" x2="256" y2="244" stroke="#c95e1a" stroke-width="2.2"/><text x="256" y="260" text-anchor="middle" font-size="9" font-weight="700" fill="#c95e1a">Fret 5 Wire</text>
+    <!-- Index & Middle trailing fingers behind slide -->
+    <rect x="132" y="128" width="22" height="82" rx="10" fill="#efc8a4" stroke="#9c6b43" stroke-width="1.5"/>
+    <text x="143" y="152" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4a2a18">1</text>
+    <rect x="166" y="122" width="22" height="90" rx="10" fill="#efc8a4" stroke="#9c6b43" stroke-width="1.5"/>
+    <text x="177" y="148" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4a2a18">2</text>
+
+    <!-- Ring finger wearing glass/brass bottleneck straight across all 6 strings -->
+    <rect x="245" y="126" width="22" height="114" rx="10" fill="#efc8a4" stroke="#9c6b43" stroke-width="1.5"/>
+    <!-- Bottleneck tube past 2nd knuckle -->
+    <rect x="240" y="146" width="32" height="96" rx="10" fill="#7fd0e8" fill-opacity="0.72" stroke="#3b6594" stroke-width="2.2"/>
+    <line x1="248" y1="154" x2="248" y2="234" stroke="#ffffff" stroke-width="2.5" opacity="0.75"/>
+    <text x="256" y="196" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d1619">SLIDE</text>
+
+    <!-- 2nd knuckle callout -->
+    <line x1="274" y1="150" x2="294" y2="132" stroke="#3b6594" stroke-width="1.4"/>
+    <rect x="282" y="114" width="66" height="24" rx="4" fill="#e2edf7" stroke="#3b6594" stroke-width="0.9"/>
+    <text x="315" y="125" text-anchor="middle" font-size="8.2" font-weight="700" fill="#3b6594">Past 2nd</text>
+    <text x="315" y="135" text-anchor="middle" font-size="8.2" fill="#57484f">knuckle</text>
+
+    <!-- Trailing mute bracket -->
+    <rect x="46" y="118" width="78" height="36" rx="5" fill="#dcf2ef" stroke="#177c72" stroke-width="1"/>
+    <text x="85" y="133" text-anchor="middle" font-size="8.5" font-weight="700" fill="#177c72">Free Fingers</text>
+    <text x="85" y="146" text-anchor="middle" font-size="8.2" fill="#57484f">Rest behind</text>
+    <line x1="124" y1="138" x2="134" y2="152" stroke="#177c72" stroke-width="1.3"/>
+
+    <!-- Clear bullets below -->
+    <text x="36" y="294" font-size="10" font-weight="700" fill="#1d1619">Check Your Fit:</text>
+    <text x="36" y="312" font-size="9.6" fill="#1d1619">• Wear on <tspan font-weight="700">Ring</tspan> or <tspan font-weight="700">Pinky</tspan> finger, pushed past the 2nd knuckle.</text>
+    <text x="36" y="328" font-size="9.6" fill="#1d1619">• Shake hand gently: snug with zero wobble, never pinches skin.</text>
+    <text x="36" y="344" font-size="9.6" fill="#1d1619">• Tube spans all 6 strings cleanly parallel to Fret 5 wire.</text>
+    <text x="36" y="364" font-size="9.6" font-weight="700" fill="#177c72">Bonus: 2 free fingers behind the slide stay ready to mute or fret!</text>
+    
+    <rect x="390" y="68" width="350" height="312" rx="8" fill="#e2edf7" stroke="#3b6594" stroke-width="1.5"/>
+    <text x="565" y="92" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3b6594">2. Ex 3.2: Steel Bar Hold &amp; Lift Drill</text>
+    <rect x="406" y="106" width="318" height="168" rx="6" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+
+    <!-- Side view of squareneck fretboard & raised string -->
+    <rect x="422" y="238" width="286" height="18" rx="2" fill="#4a2a18"/>
+    <rect x="576" y="232" width="6" height="6" rx="1" fill="#cfd5dc"/>
+    <text x="579" y="268" text-anchor="middle" font-size="9" font-weight="700" fill="#57484f">Fret 5 Wire</text>
+    <line x1="422" y1="214" x2="708" y2="214" stroke="#3b6594" stroke-width="2.2"/>
+
+    <!-- Steel bar hovering / resting cleanly over Fret 5 -->
+    <path d="M554,212 L554,186 Q554,178 564,178 L596,178 Q606,178 606,186 L606,212 Z" fill="url(#hAlum)" stroke="#1d1619" stroke-width="1.8"/>
+    <!-- Index finger resting comfortably on top groove -->
+    <rect x="556" y="162" width="48" height="16" rx="8" fill="#efc8a4" stroke="#9c6b43" stroke-width="1.5"/>
+    <text x="580" y="173" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4a2a18">Index</text>
+
+    <!-- Trailing Ring & Pinky flat on string behind bar -->
+    <rect x="466" y="198" width="76" height="16" rx="8" fill="#dcf2ef" stroke="#177c72" stroke-width="1.6"/>
+    <text x="504" y="209" text-anchor="middle" font-size="8.5" font-weight="700" fill="#177c72">Ring &amp; Pinky</text>
+
+    <!-- Up/Down 1-inch Lift Drill Arrows -->
+    <line x1="636" y1="142" x2="636" y2="196" stroke="#c95e1a" stroke-width="2.4"/>
+    <polygon points="630,148 636,136 642,148" fill="#c95e1a"/>
+    <polygon points="630,190 636,202 642,190" fill="#c95e1a"/>
+    <rect x="646" y="150" width="70" height="40" rx="5" fill="#fbead8" stroke="#c95e1a" stroke-width="1"/>
+    <text x="681" y="164" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4a2a18">Lift 1 inch</text>
+    <text x="681" y="176" text-anchor="middle" font-size="8.2" fill="#57484f">&amp; set down</text>
+    <text x="681" y="187" text-anchor="middle" font-size="8.2" fill="#c95e1a">10× silently!</text>
+
+    <!-- Side grip pill -->
+    <rect x="420" y="118" width="136" height="34" rx="5" fill="#e2edf7" stroke="#3b6594" stroke-width="1"/>
+    <text x="488" y="132" text-anchor="middle" font-size="8.6" font-weight="700" fill="#3b6594">Thumb &amp; Middle</text>
+    <text x="488" y="144" text-anchor="middle" font-size="8.2" fill="#57484f">Light side pinch — no squeeze</text>
+
+    <!-- Clear bullets below -->
+    <text x="406" y="294" font-size="10" font-weight="700" fill="#1d1619">Check Your Grip:</text>
+    <text x="406" y="312" font-size="9.6" fill="#1d1619">• <tspan font-weight="700">Index</tspan> lies along top groove; <tspan font-weight="700">Thumb &amp; Middle</tspan> hold sides.</text>
+    <text x="406" y="328" font-size="9.6" fill="#1d1619">• <tspan font-weight="700">Ring &amp; Pinky</tspan> brush lightly behind bar to stop squeaks.</text>
+    <text x="406" y="344" font-size="9.6" fill="#1d1619">• Lift 1 inch up and land gently on Fret 5 ten times (no clank!).</text>
+    <text x="406" y="364" font-size="9.6" font-weight="700" fill="#3b6594">Zero white-knuckle grip: let bar weight do the work!</text>
+    
+  </g>
+</svg>

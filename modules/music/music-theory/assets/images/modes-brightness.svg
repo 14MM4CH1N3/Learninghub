@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-label="Seven Diatonic Modes Ordered Brightest to Darkest">
+  <rect width="760" height="310" fill="#fbf8f0" rx="4"/>
+  <rect x="6" y="6" width="748" height="298" fill="none" stroke="#1a1d28" stroke-width="1.5" rx="2"/>
+  <rect x="10" y="10" width="740" height="290" fill="none" stroke="#c7bea8" stroke-width="0.9" rx="1"/>
+  <text x="380.0" y="36" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', serif" font-size="18" font-weight="700" fill="#1a1d28">The Seven Diatonic Modes Ordered Brightest to Darkest (Parallel on C)</text>
+  <text x="380.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#4c5163">Each downward step lowers exactly one scale degree by a half step (following the Circle of Fifths)</text>
+  <line x1="28" y1="64" x2="732" y2="64" stroke="#b07d24" stroke-width="1.2"/>
+  <rect x="26" y="82" width="708" height="25" rx="3" fill="#b58620" opacity="0.13" stroke="#b58620" stroke-width="1.1"/>
+  <rect x="26" y="82" width="10" height="25" rx="2" fill="#b58620"/>
+  <text x="46" y="99" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#b58620">Lydian</text>
+  <text x="235" y="99" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1a1d28">1  2  3  ♯4  5  6  7</text>
+  <text x="465" y="99" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#4c5163">♯4 (Brightest)</text>
+  <text x="722" y="99" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">Parent: F major</text>
+  <rect x="26" y="113" width="708" height="25" rx="3" fill="#8c7a24" opacity="0.13" stroke="#8c7a24" stroke-width="1.1"/>
+  <rect x="26" y="113" width="10" height="25" rx="2" fill="#8c7a24"/>
+  <text x="46" y="130" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#8c7a24">Ionian (Major)</text>
+  <text x="235" y="130" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1a1d28">1  2  3   4  5  6  7</text>
+  <text x="465" y="130" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#4c5163">Natural Major</text>
+  <text x="722" y="130" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">Parent: C major</text>
+  <rect x="26" y="144" width="708" height="25" rx="3" fill="#4f7a3e" opacity="0.13" stroke="#4f7a3e" stroke-width="1.1"/>
+  <rect x="26" y="144" width="10" height="25" rx="2" fill="#4f7a3e"/>
+  <text x="46" y="161" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#4f7a3e">Mixolydian</text>
+  <text x="235" y="161" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1a1d28">1  2  3   4  5  6  ♭7</text>
+  <text x="465" y="161" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#4c5163">♭7 (Dominant feel)</text>
+  <text x="722" y="161" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">Parent: G major</text>
+  <rect x="26" y="175" width="708" height="25" rx="3" fill="#246b6e" opacity="0.13" stroke="#246b6e" stroke-width="1.1"/>
+  <rect x="26" y="175" width="10" height="25" rx="2" fill="#246b6e"/>
+  <text x="46" y="192" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#246b6e">Dorian</text>
+  <text x="235" y="192" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1a1d28">1  2  ♭3  4  5  6  ♭7</text>
+  <text x="465" y="192" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#4c5163">♮6 in minor</text>
+  <text x="722" y="192" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">Parent: D major</text>
+  <rect x="26" y="206" width="708" height="25" rx="3" fill="#2e548a" opacity="0.13" stroke="#2e548a" stroke-width="1.1"/>
+  <rect x="26" y="206" width="10" height="25" rx="2" fill="#2e548a"/>
+  <text x="46" y="223" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#2e548a">Aeolian (Nat. Minor)</text>
+  <text x="235" y="223" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1a1d28">1  2  ♭3  4  5  ♭6 ♭7</text>
+  <text x="465" y="223" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#4c5163">Natural Minor</text>
+  <text x="722" y="223" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">Parent: E♭ major</text>
+  <rect x="26" y="237" width="708" height="25" rx="3" fill="#61427d" opacity="0.13" stroke="#61427d" stroke-width="1.1"/>
+  <rect x="26" y="237" width="10" height="25" rx="2" fill="#61427d"/>
+  <text x="46" y="254" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#61427d">Phrygian</text>
+  <text x="235" y="254" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1a1d28">1  ♭2 ♭3  4  5  ♭6 ♭7</text>
+  <text x="465" y="254" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#4c5163">♭2 (Spanish/dark)</text>
+  <text x="722" y="254" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">Parent: A♭ major</text>
+  <rect x="26" y="268" width="708" height="25" rx="3" fill="#7d2e3d" opacity="0.13" stroke="#7d2e3d" stroke-width="1.1"/>
+  <rect x="26" y="268" width="10" height="25" rx="2" fill="#7d2e3d"/>
+  <text x="46" y="285" font-family="Georgia, 'Palatino Linotype', serif" font-size="12.5" font-weight="700" fill="#7d2e3d">Locrian</text>
+  <text x="235" y="285" font-family="'DejaVu Sans Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#1a1d28">1  ♭2 ♭3  4  ♭5 ♭6 ♭7</text>
+  <text x="465" y="285" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#4c5163">♭2 &amp; ♭5 (Diminished i°)</text>
+  <text x="722" y="285" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" fill="#4c5163">Parent: D♭ major</text>
+
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 396" width="760" height="396" role="img" aria-label="Open-Position G Major Scale and Natural Harmonics">
+  <title>Open-Position G Major Scale and Natural Harmonics</title>
+  <defs>
+    <linearGradient id="alumGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f5f8"/>
+      <stop offset="48%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#9ca6b2"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8be78"/>
+      <stop offset="50%" stop-color="#c47a2c"/>
+      <stop offset="100%" stop-color="#874c14"/>
+    </linearGradient>
+    <linearGradient id="woodGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="395" rx="10" fill="#faf7f2" stroke="#cfc5b4" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1c1f24">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#22252a"/>
+<rect x="1" y="42" width="758" height="11" fill="#22252a"/>
+<rect x="1" y="51" width="758" height="3" fill="#b86f24"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#f7f4ee">Open-Position G Major Scale &amp; Natural Chime Harmonics (GBDGBD)</text>
+<text x="20" y="43" font-size="11.5" fill="#c7ccd4">Combining open strings with bar notes for fluid bluegrass runs, plus 12th/7th/5th fret harmonics</text>
+
+    <rect x="20" y="68" width="720" height="148" rx="8" fill="#f1ebe0" stroke="#25756b" stroke-width="1.3"/>
+    <text x="36" y="90" font-size="13" font-weight="700" fill="#25756b">1. Open-Position G Major Scale (Strings 3, 2, 1 — Open + Frets 2, 4, 5)</text>
+    <rect x="106" y="106" width="6" height="72" fill="#1c1f24"/><line x1="214" y1="106" x2="214" y2="178" stroke="#858f9b" stroke-width="2"/><text x="214" y="195" text-anchor="middle" font-size="10.5" font-weight="700" fill="#545b66">Fret 1</text><line x1="318" y1="106" x2="318" y2="178" stroke="#858f9b" stroke-width="2"/><text x="318" y="195" text-anchor="middle" font-size="10.5" font-weight="700" fill="#545b66">Fret 2</text><line x1="422" y1="106" x2="422" y2="178" stroke="#858f9b" stroke-width="2"/><text x="422" y="195" text-anchor="middle" font-size="10.5" font-weight="700" fill="#545b66">Fret 3</text><line x1="526" y1="106" x2="526" y2="178" stroke="#858f9b" stroke-width="2"/><text x="526" y="195" text-anchor="middle" font-size="10.5" font-weight="700" fill="#545b66">Fret 4</text><line x1="630" y1="106" x2="630" y2="178" stroke="#858f9b" stroke-width="2"/><text x="630" y="195" text-anchor="middle" font-size="10.5" font-weight="700" fill="#545b66">Fret 5</text><text x="98" y="195" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1f24">Open</text><line x1="110" y1="114" x2="644" y2="114" stroke="#4b6278" stroke-width="1.20"/><text x="36" y="118" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1c1f24">1: D4</text><line x1="110" y1="142" x2="644" y2="142" stroke="#4b6278" stroke-width="1.50"/><text x="36" y="146" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1c1f24">2: B3</text><line x1="110" y1="170" x2="644" y2="170" stroke="#4b6278" stroke-width="1.80"/><text x="36" y="174" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#1c1f24">3: G3</text><rect x="76" y="159" width="44" height="22" rx="11" fill="#b86f24" stroke="#ffffff" stroke-width="1.4"/><text x="98" y="173.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">G (1)</text><rect x="296" y="159" width="44" height="22" rx="11" fill="#25756b" stroke="#ffffff" stroke-width="1.4"/><text x="318" y="173.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">A (2)</text><rect x="76" y="131" width="44" height="22" rx="11" fill="#4b6278" stroke="#ffffff" stroke-width="1.4"/><text x="98" y="145.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">B (3)</text><rect x="192" y="131" width="44" height="22" rx="11" fill="#25756b" stroke="#ffffff" stroke-width="1.4"/><text x="214" y="145.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">C (4)</text><rect x="76" y="103" width="44" height="22" rx="11" fill="#4b6278" stroke="#ffffff" stroke-width="1.4"/><text x="98" y="117.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">D (5)</text><rect x="296" y="103" width="44" height="22" rx="11" fill="#25756b" stroke="#ffffff" stroke-width="1.4"/><text x="318" y="117.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">E (6)</text><rect x="504" y="103" width="44" height="22" rx="11" fill="#25756b" stroke="#ffffff" stroke-width="1.4"/><text x="526" y="117.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">F# (7)</text><rect x="608" y="103" width="44" height="22" rx="11" fill="#b86f24" stroke="#ffffff" stroke-width="1.4"/><text x="630" y="117.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">G (8)</text>
+    <rect x="20" y="230" width="720" height="148" rx="8" fill="#e4edf5" stroke="#4b6278" stroke-width="1.3"/>
+    <text x="36" y="250" font-size="13" font-weight="700" fill="#4b6278">2. Natural Chime Harmonics (Touch Lightly Over Fret Wire, Pick &amp; Lift)</text>
+    <!-- String full scale -->
+    <line x1="60" y1="306" x2="700" y2="306" stroke="#1c1f24" stroke-width="2"/>
+    <rect x="56" y="296" width="6" height="20" fill="#1c1f24"/>
+    <rect x="698" y="296" width="6" height="20" fill="#b86f24"/>
+    <text x="59" y="330" text-anchor="middle" font-size="9.5" font-weight="700" fill="#545b66">Nut (0)</text>
+    <text x="701" y="330" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b86f24">Bridge</text>
+    <!-- 2nd harmonic standing wave (12th fret = 1/2) -->
+    <path d="M60,306 Q220,274 380,306 Q540,338 700,306" fill="none" stroke="#b86f24" stroke-width="2" opacity="0.8"/>
+    <!-- Nodes at Fret 5 (1/4), Fret 7 (1/3), Fret 12 (1/2) -->
+    <circle cx="220" cy="306" r="7" fill="#25756b" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="220" y="284" text-anchor="middle" font-size="10" font-weight="700" fill="#25756b">Fret 5 (1/4)</text>
+    <text x="196" y="332" text-anchor="middle" font-size="9.5" fill="#1c1f24">+2 Octaves (G/B/D)</text>
+
+    <line x1="273" y1="274" x2="273" y2="298" stroke="#4b6278" stroke-width="1.2" stroke-dasharray="2 2"/>
+    <circle cx="273" cy="306" r="7" fill="#4b6278" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="273" y="270" text-anchor="middle" font-size="10" font-weight="700" fill="#4b6278">Fret 7 (1/3)</text>
+    <line x1="273" y1="314" x2="273" y2="338" stroke="#4b6278" stroke-width="1.2" stroke-dasharray="2 2"/>
+    <text x="282" y="349" text-anchor="middle" font-size="9.5" fill="#1c1f24">+Octave &amp; 5th (D/F#/A)</text>
+
+    <circle cx="380" cy="306" r="8" fill="#b86f24" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="380" y="284" text-anchor="middle" font-size="10" font-weight="700" fill="#b86f24">Fret 12 (1/2)</text>
+    <text x="396" y="332" text-anchor="middle" font-size="9.5" fill="#1c1f24">+1 Octave (Loudest Chime!)</text>
+
+    <text x="36" y="368" font-size="10" fill="#545b66">Tip: Touch with the fleshy edge of your left hand (or the tip of the steel bar) directly over the fret wire, pluck strongly, and lift immediately.</text>
+    
+  </g>
+</svg>

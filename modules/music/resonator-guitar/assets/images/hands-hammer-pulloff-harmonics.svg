@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="Bar-Tip Hammer-On, Pull-Off, and Natural Chime Harmonics Hand Motions">
+  <title>Bar-Tip Hammer-On, Pull-Off, and Natural Chime Harmonics Hand Motions</title>
+  <defs>
+    <linearGradient id="hAlum" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f7fa"/>
+      <stop offset="50%" stop-color="#cfd6de"/>
+      <stop offset="100%" stop-color="#96a0ac"/>
+    </linearGradient>
+    <linearGradient id="hBrass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c478"/>
+      <stop offset="50%" stop-color="#c95e1a"/>
+      <stop offset="100%" stop-color="#873c0d"/>
+    </linearGradient>
+    <linearGradient id="hWood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6b3b1b"/>
+      <stop offset="50%" stop-color="#9a5c2c"/>
+      <stop offset="100%" stop-color="#5a3014"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="379" rx="10" fill="#faf7f2" stroke="#d4c8b8" stroke-width="1"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1d1619">
+    <rect x="1" y="1" width="758" height="52" rx="9" fill="#221a1e"/>
+<rect x="1" y="42" width="758" height="11" fill="#221a1e"/>
+<rect x="1" y="51" width="758" height="3" fill="#c95e1a"/>
+<text x="20" y="25" font-size="16" font-weight="700" fill="#fdf6ec">Exercises 8.5 &amp; 8.6 Visual: Bar-Tip Hammer-On, Pull-Off &amp; Chime Harmonics</text>
+<text x="20" y="43" font-size="11.5" fill="#d4c3b6">Three-step side-view hand motions for crisp bluegrass articulation and shimmering bell chimes</text>
+
+    <rect x="20" y="68" width="350" height="292" rx="8" fill="#fbead8" stroke="#c95e1a" stroke-width="1.5"/>
+    <text x="195" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#4a2a18">1. Ex 8.5: Bar-Tip Hammer-On &amp; Pull-Off</text>
+
+    <!-- Hammer-On 0H2 box -->
+    <rect x="36" y="106" width="318" height="112" rx="6" fill="#faf7f2" stroke="#c95e1a" stroke-width="1.2"/>
+    <text x="50" y="123" font-size="10.2" font-weight="700" fill="#c95e1a">A. Hammer-On (0H2 on String 3: G → A)</text>
+    <rect x="52" y="192" width="286" height="12" rx="2" fill="#4a2a18"/>
+    <rect x="192" y="186" width="5" height="6" fill="#cfd5dc"/>
+    <text x="194" y="213" text-anchor="middle" font-size="8.5" font-weight="700" fill="#57484f">Fret 2 Wire</text>
+    <line x1="52" y1="168" x2="338" y2="168" stroke="#3b6594" stroke-width="2.2"/>
+    <!-- Bar hovering then dropping firmly straight down -->
+    <rect x="176" y="130" width="36" height="14" rx="5" fill="url(#hAlum)" stroke="#c95e1a" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <line x1="194" y1="145" x2="194" y2="164" stroke="#c95e1a" stroke-width="2.6"/>
+    <polygon points="189,158 194,167 199,158" fill="#c95e1a"/>
+    <text x="108" y="147" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1d1619">1. Pluck open G</text>
+    <text x="108" y="159" text-anchor="middle" font-size="8.4" fill="#57484f">(bar hovers 1/2" up)</text>
+    <text x="278" y="147" text-anchor="middle" font-size="8.8" font-weight="700" fill="#c95e1a">2. Drop bar nose</text>
+    <text x="278" y="159" text-anchor="middle" font-size="8.4" fill="#57484f">onto Fret 2 on beat!</text>
+
+    <!-- Pull-Off 2P0 box -->
+    <rect x="36" y="226" width="318" height="114" rx="6" fill="#faf7f2" stroke="#177c72" stroke-width="1.2"/>
+    <text x="50" y="243" font-size="10.2" font-weight="700" fill="#177c72">B. Pull-Off (2P0 on String 1: E → D)</text>
+    <rect x="52" y="314" width="286" height="12" rx="2" fill="#4a2a18"/>
+    <rect x="192" y="308" width="5" height="6" fill="#cfd5dc"/>
+    <text x="194" y="335" text-anchor="middle" font-size="8.5" font-weight="700" fill="#57484f">Fret 2 Wire</text>
+    <line x1="52" y1="290" x2="338" y2="290" stroke="#3b6594" stroke-width="2.2"/>
+    <!-- Bar on Fret 2 snapping up-and-away -->
+    <rect x="176" y="274" width="36" height="14" rx="5" fill="url(#hAlum)" stroke="#1d1619" stroke-width="1.6"/>
+    <path d="M214,278 Q232,262 248,256" fill="none" stroke="#177c72" stroke-width="2.6"/>
+    <polygon points="242,253 254,255 245,262" fill="#177c72"/>
+    <text x="108" y="268" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1d1619">1. Pluck tipped Fret 2</text>
+    <text x="108" y="280" text-anchor="middle" font-size="8.4" fill="#57484f">(solid bar contact)</text>
+    <text x="292" y="268" text-anchor="middle" font-size="8.8" font-weight="700" fill="#177c72">2. Snap bar UP</text>
+    <text x="292" y="280" text-anchor="middle" font-size="8.4" fill="#57484f">open D rings loud!</text>
+    
+    <rect x="390" y="68" width="350" height="292" rx="8" fill="#e2edf7" stroke="#3b6594" stroke-width="1.5"/>
+    <text x="565" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#3b6594">2. Ex 8.6: Chime Harmonics (3 Steps)</text>
+    <rect x="406" y="106" width="318" height="66" rx="6" fill="#faf7f2" stroke="#177c72" stroke-width="1.3"/><rect x="406" y="106" width="318" height="20" rx="5" fill="#dcf2ef"/><text x="418" y="120" font-size="10" font-weight="700" fill="#177c72">Step 1: Feather-Touch Directly Over Wire</text><text x="418" y="144" font-size="9.4" fill="#1d1619">Touch side of left pinky (or bar tip) lightly on Fret 12, 7, or 5.</text><text x="418" y="160" font-size="9.2" font-weight="600" fill="#57484f">DO NOT press down — string stays straight!</text><rect x="406" y="182" width="318" height="66" rx="6" fill="#faf7f2" stroke="#c95e1a" stroke-width="1.3"/><rect x="406" y="182" width="318" height="20" rx="5" fill="#fbead8"/><text x="418" y="196" font-size="10" font-weight="700" fill="#c95e1a">Step 2: Pick Strongly Near Bridge</text><text x="418" y="220" font-size="9.4" fill="#1d1619">Roll T–I–M firmly across Str 3–2–1 near the bridge handrest.</text><text x="418" y="236" font-size="9.2" font-weight="600" fill="#57484f">Stronger attack wakes up bright octave bell overtones!</text><rect x="406" y="258" width="318" height="66" rx="6" fill="#faf7f2" stroke="#3b6594" stroke-width="1.3"/><rect x="406" y="258" width="318" height="20" rx="5" fill="#e2edf7"/><text x="418" y="272" font-size="10" font-weight="700" fill="#3b6594">Step 3: Lift Left Hand Straight Up!</text><text x="418" y="296" font-size="9.4" fill="#1d1619">Lift left hand cleanly off the instant the strings sound.</text><text x="418" y="312" font-size="9.2" font-weight="600" fill="#57484f">Tag ending: Fret 7 chime (D) → Fret 12 chime (G) rings 4 beats!</text><text x="565" y="346" text-anchor="middle" font-size="9.6" font-weight="700" fill="#3b6594">Remember: Touch → Pick → Instant Lift = Pure Bell Chime!</text>
+  </g>
+</svg>
