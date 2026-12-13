@@ -17,7 +17,7 @@ d.setAttribute('data-anim',p.anim==='on'||(p.anim!=='off'&&!rm)?'on':'off');
 d.setAttribute('data-skin',/^#\/[a-z0-9]/.test(location.hash)?'pending':'hub');
 setTimeout(function(){if(d.getAttribute('data-skin')==='pending')d.setAttribute('data-skin','hub')},2500);})();
 </script>
-<link rel="stylesheet" href="hub/hub.css">
+<link rel="stylesheet" href="hub/hub.css?v=2">
 </head>
 <body>
 <a class="skip" href="#ui-main" data-skip>Skip to content</a>
@@ -67,8 +67,8 @@ setTimeout(function(){if(d.getAttribute('data-skin')==='pending')d.setAttribute(
 </div>
 <div class="toasts" id="ui-toasts" role="status" aria-live="polite"></div>
 
-<script src="hub/modules.js"></script>
-<script src="hub/hub.js"></script>
-<script src="hub/zoom.js"></script>
+<script src="hub/modules.js?v=2"></script>
+<script src="hub/hub.js?v=2"></script>
+<script src="hub/zoom.js?v=2"></script>
 </body>
 </html>

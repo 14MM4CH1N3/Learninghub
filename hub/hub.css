@@ -1530,3 +1530,5 @@ html[data-skin="hub"][data-anim="off"] .hub-hero .hero-title.hub-title, html[dat
   :where(html[data-skin="hub"]) .hub-hero .hero-title.hub-title, :where(html[data-skin="hub"]) .hub-hero .hero-sub.neon { color: #000; text-shadow: none; animation: none; }
   :where(html[data-skin="hub"]) mark { background: #ddd; color: #000; }
 }
+
+[hidden] { display: none !important; }

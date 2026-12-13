@@ -22,7 +22,6 @@ var FOUND = null;            // the module paths Module control found in modules
 HUB.manifests = HUB.manifests || {};
 HUB.manifest = function (m) { HUB.manifests[m.id] = m; };
 var KEY = 'learnhub.v1';
-var IS_WEB = location.protocol === 'http:' || location.protocol === 'https:';
 var root = document.documentElement;
 
 function $(s, r) { return (r || document).querySelector(s); }
@@ -637,265 +636,6 @@ function nextPage(P) {
   return null;
 }
 
-/* ==========================================================================================
-   Learning hub, part 1b: the progress files (progress/<module>-progress.js, in a folder next to index.html).
-   The page always READS them: each file is loaded with a <script> tag when the page opens, which works from a folder in every browser
-   (the Store in 10-core.js merges them in). WRITING a file from a web page is only possible in browsers that have the File System
-   Access API (Chrome, Edge and other Chromium browsers), and only after the person has picked a folder once. This part does that:
-   it remembers the folder, asks the browser for permission again when a new session needs it, and rewrites the file of every module
-   whose progress changed. Without it the hub works exactly as before; nothing here is required.
-
-   Which folder: the person normally picks the hub folder (the one with index.html); the files then go into the progress folder inside
-   it, which is created if it is missing. Picking any other folder ("a different folder") makes the files go straight into that folder.
-
-   mode   unsupported  the browser cannot write files from a page
-          off          it can, but no folder has been chosen
-          on           the folder is chosen and the browser allows writing: every change is written (250 ms after a tick)
-          allow        the folder is remembered, but this session has to be allowed again; the next tick asks
-          denied       the browser says no to writing there
-          lost         the folder (or the hub inside it) cannot be found any more
-   ========================================================================================== */
-var FileLink = (function () {
-  var DIRNAME = 'progress';
-  var mode = 'unsupported', root = null, dir = null, kind = 'hub', folder = '', wrote = 0, err = '', remembered = true;
-  var writing = false, dirty = false, timer = null, asking = false, refused = false, lastSig = {}, tries = 0;
-  var listeners = [], adoptListeners = [];
-
-  function supported() { return typeof window.showDirectoryPicker === 'function' && window.isSecureContext !== false; }
-  function emit() { listeners.forEach(function (fn) { try { fn(); } catch (e) { /* a listener must not stop the others */ } }); }
-  function emitAdopt(ids) { adoptListeners.forEach(function (fn) { try { fn(ids); } catch (e) { /* same */ } }); }
-  function fileName(id) { return id + '-progress.js'; }
-  function label() { return kind === 'hub' ? ((root && root.name) || 'hub') + '/' + DIRNAME : ((root && root.name) || 'folder'); }
-
-  /* the chosen folder is kept in IndexedDB (a folder handle can be stored there), in a database of its own: { kind, handle } */
-  function dbOpen(cb) {
-    var done = false;
-    function fin(db) { if (!done) { done = true; cb(db); } }
-    try {
-      var rq = indexedDB.open('learnhub-file', 1);
-      rq.onupgradeneeded = function () { rq.result.createObjectStore('h'); };
-      rq.onsuccess = function () { fin(rq.result); };
-      rq.onerror = rq.onblocked = function () { fin(null); };
-    } catch (e) { fin(null); }
-  }
-  function dbGet(cb) {
-    dbOpen(function (db) {
-      if (!db) { cb(null); return; }
-      try {
-        var g = db.transaction('h', 'readonly').objectStore('h').get('dir');
-        g.onsuccess = function () { db.close(); cb(g.result || null); };
-        g.onerror = function () { db.close(); cb(null); };
-      } catch (e) { cb(null); }
-    });
-  }
-  function dbPut(rec, cb) {
-    dbOpen(function (db) {
-      if (!db) { cb(false); return; }
-      try {
-        var tx = db.transaction('h', 'readwrite');
-        tx.objectStore('h').put(rec, 'dir');
-        tx.oncomplete = function () { db.close(); cb(true); };
-        tx.onerror = tx.onabort = function () { db.close(); cb(false); };
-      } catch (e) { cb(false); }          // a handle that cannot be stored: the folder is kept for this visit only
-    });
-  }
-  function dbDel(cb) {
-    dbOpen(function (db) {
-      if (!db) { cb(); return; }
-      try {
-        var tx = db.transaction('h', 'readwrite');
-        tx.objectStore('h').delete('dir');
-        tx.oncomplete = tx.onerror = tx.onabort = function () { db.close(); cb(); };
-      } catch (e) { cb(); }
-    });
-  }
-
-  /* asking the browser: queryPermission never shows anything; requestPermission shows the browser's own question and needs a
-     click or a key press that has just happened */
-  function perm(h, ask) {
-    var o = { mode: 'readwrite' };
-    if (typeof h.queryPermission !== 'function') return Promise.resolve('granted');
-    return h.queryPermission(o).then(function (p) {
-      if (p === 'granted' || !ask || typeof h.requestPermission !== 'function') return p;
-      return h.requestPermission(o);
-    });
-  }
-  function userActive() { return !navigator.userActivation || navigator.userActivation.isActive; }
-
-  /* the folder the files are in: the progress folder inside the hub folder, or the folder that was picked */
-  function resolveDir(r, k) { return k === 'hub' ? r.getDirectoryHandle(DIRNAME, { create: true }) : Promise.resolve(r); }
-  function looksLikeHub(h) {
-    return h.getFileHandle('index.html').then(function () { return h.getDirectoryHandle('hub'); }).then(function () { return true; }, function () { return false; });
-  }
-  /* the progress files that are in a folder, as one object for Store.adoptFile (or null) */
-  function readFolder(d) {
-    var found = [];
-    return Store.fileIds().reduce(function (p, id) {
-      return p.then(function () {
-        return d.getFileHandle(fileName(id)).then(function (fh) { return fh.getFile(); }).then(function (f) { return f.text(); }).then(function (t) {
-          var o = Store.parseBackup(t);
-          if (o) found.push(o);
-        }, function () { /* not there, or not readable: the module simply has no file yet */ });
-      });
-    }, Promise.resolve()).then(function () { return found.length ? Store.mergeBackups(found) : null; });
-  }
-  function took(ids) { ids.forEach(function (id) { lastSig[id] = Store.fileSig(id); }); }          // the files of these modules now say what the browser says
-
-  function goOn(readFirst) {            // the folder may be written to now
-    return resolveDir(root, kind).then(function (d) {
-      dir = d;
-      return readFirst ? readFolder(d) : null;
-    }).then(function (obj) {
-      var ids = obj ? Store.adoptFile(obj) : [];
-      took(ids);
-      mode = 'on'; err = ''; refused = false; tries = 0;
-      emit();
-      if (ids.length) emitAdopt(ids);
-      schedule(0);                       // anything that changed while the folder was not allowed goes in now
-    });
-  }
-  function applyPerm(p, fromAsk) {
-    if (p === 'granted') { goOn(kind === 'custom').catch(fail); return; }       // files in the hub's own progress folder were read when the page opened; any other folder is read now
-    mode = p === 'denied' ? 'denied' : 'allow';
-    if (fromAsk) refused = true;         // asked and not allowed: do not ask again on every tick
-    emit();
-  }
-  function ask() {
-    if (!root || asking) return Promise.resolve();
-    asking = true;
-    return perm(root, true).then(function (p) { asking = false; applyPerm(p, true); }, function (e) { asking = false; fail(e); });
-  }
-  function fail(e) {
-    var n = e && e.name;
-    if (n === 'NotAllowedError' || n === 'SecurityError') mode = 'allow';        // the permission went away (a new session, or it was taken back)
-    else if (n === 'NotFoundError' || n === 'TypeMismatchError') mode = 'lost';
-    else err = (e && e.message) || String(e);
-    emit();
-  }
-
-  /* writing: one write at a time, always the newest text; while one runs, a change only marks the files as out of date */
-  function schedule(ms) {
-    clearTimeout(timer);
-    timer = setTimeout(function () { flush(false); }, ms);
-  }
-  function stale(id) { return Store.fileSig(id) !== (lastSig[id] || ''); }
-  function writeOne(id, text) {
-    return dir.getFileHandle(fileName(id), { create: true }).then(function (fh) {
-      return fh.createWritable().then(function (w) {
-        return w.write(text).then(function () { return w.close(); }, function (e) {
-          try { w.abort(); } catch (x) { /* already closed */ }
-          throw e;
-        });
-      });
-    });
-  }
-  function flush(force) {
-    clearTimeout(timer);
-    timer = null;
-    if (!dir || mode !== 'on') return Promise.resolve();
-    if (writing) { dirty = true; return Promise.resolve(); }
-    var ids = Store.fileIds().filter(function (id) { return force || stale(id); });
-    if (!ids.length) return Promise.resolve();
-    writing = true;
-    dirty = false;
-    var failed = null;
-    return ids.reduce(function (p, id) {
-      return p.then(function () {
-        if (failed || !dir) return;
-        var sig = Store.fileSig(id), text = Store.fileText(id);
-        return writeOne(id, text).then(function () { lastSig[id] = sig; }, function (e) { failed = e; });
-      });
-    }, Promise.resolve()).then(function () {
-      if (!failed) { wrote = Date.now(); err = ''; tries = 0; return; }
-      var n = failed.name;
-      if (n === 'NotAllowedError' || n === 'SecurityError' || n === 'NotFoundError' || n === 'TypeMismatchError') fail(failed);
-      else { err = failed.message || String(failed); if (++tries < 3) dirty = true; }          // a file another program holds for a moment: try again
-    }).then(function () {
-      writing = false;
-      if (dirty && mode === 'on') schedule(tries ? 3000 * tries : 0);
-      emit();
-    });
-  }
-  /* Store tells us after every save which kind of change it was: a tick ('done'), the place ('last') or a setting ('pref') */
-  function changed(what) {
-    if (what === 'pref' || (mode !== 'on' && mode !== 'allow')) return;
-    if (!Store.fileIds().some(stale)) return;
-    if (mode === 'allow') {
-      if (what === 'done' && !refused && !asking && userActive()) ask();      // the tick that has just happened is the click the browser wants
-      return;
-    }
-    schedule(what === 'done' ? 250 : 2000);
-  }
-
-  function init() {
-    // what each module's file said when the page opened is current if it is at least as new as the browser's copy; a file that is older
-    // than the browser's copy has to be rewritten, and a module with no file has nothing to rewrite until it has ticks
-    Store.fileIds().forEach(function (id) {
-      var fr = Store.fileRev(id), tr = Store.trev(id);
-      lastSig[id] = fr > 0 ? (fr >= tr ? Store.fileSig(id) : 'stale') : '';
-    });
-    Store.onSave(changed);
-    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden' && timer) flush(false); });
-    window.addEventListener('pagehide', function () { if (timer) flush(false); });
-    if (!supported()) { mode = 'unsupported'; emit(); return; }
-    mode = 'off';
-    dbGet(function (rec) {
-      if (!rec || !rec.handle || rec.handle.kind !== 'directory') { emit(); return; }
-      root = rec.handle;
-      kind = rec.kind === 'custom' ? 'custom' : 'hub';
-      folder = label();
-      perm(root, false).then(function (p) { applyPerm(p, false); }, fail);
-    });
-  }
-
-  /* the person chooses a local folder (must be called straight from a click) to auto-sync progress files */
-  function connect() {
-    if (!supported()) return Promise.resolve({ ok: false, error: 'This browser cannot write files by itself.' });
-    var picked = null, k = 'custom', d = null, adopted = [];
-    return window.showDirectoryPicker({ id: 'learning-hub-progress', mode: 'readwrite' }).then(function (h) {
-      picked = h;
-      return resolveDir(picked, k);
-    }).then(function (dd) {
-      d = dd;
-      return readFolder(d);              // progress files in that folder with newer ticks than this browser has
-    }).then(function (obj) {
-      adopted = obj ? Store.adoptFile(obj) : [];
-      root = picked; dir = d; kind = k; folder = label(); mode = 'on'; err = ''; refused = false; tries = 0; remembered = true;
-      lastSig = {}; took(adopted);
-      dbPut({ kind: k, handle: picked }, function (ok) { remembered = ok; emit(); });
-      return flush(true).then(function () { return { ok: mode === 'on' && !err, adopted: adopted, error: err, kind: k }; });
-    }).catch(function (e) {
-      if (e && e.name === 'AbortError') return { ok: false, cancelled: true };
-      err = (e && e.message) || String(e);
-      emit();
-      return { ok: false, error: err };
-    });
-  }
-  /* the person allows writing again (must be called straight from a click) */
-  function allow() {
-    refused = false;
-    return ask();
-  }
-  function stop() {
-    clearTimeout(timer);
-    root = null; dir = null; folder = ''; err = ''; refused = false; kind = 'custom'; lastSig = {};
-    mode = supported() ? 'off' : 'unsupported';
-    dbDel(function () { emit(); });
-    emit();
-  }
-
-  return {
-    init: init,
-    connect: connect,
-    allow: allow,
-    stop: stop,
-    flushNow: function () { return flush(true); },
-    onChange: function (fn) { listeners.push(fn); },
-    onAdopt: function (fn) { adoptListeners.push(fn); },          // told when files in a folder had newer progress than the browser: fn(module ids)
-    isOn: function () { return mode === 'on'; },
-    info: function () { return { mode: mode, kind: kind, folder: folder, wrote: wrote, err: err, remembered: remembered, dir: DIRNAME }; }
-  };
-})();
 
 /* ==========================================================================================
    Learning hub, part 2: what each page looks like. Every function returns an HTML string;
@@ -992,9 +732,7 @@ function homeBodyHtml(activeSlug) {
   var active = activeSlug ? findSection(activeSlug) : null;
   var notices = (BROKEN.length ? '<p class="notice">These module folders were found in <code>modules</code> but did not load: <strong>' + BROKEN.map(esc).join(', ') +
       '</strong>. Copy each of these folders again (a module needs its <code>manifest.js</code>, <code>pack.js</code> and <code>content</code> folder).</p>' : '') +
-    (MODULES.length ? '' : (IS_WEB
-      ? '<p class="notice"><strong>No modules loaded.</strong> Try refreshing the page.</p>'
-      : '<p class="notice"><strong>No modules found.</strong> Put module folders in the <code>modules</code> folder next to <code>index.html</code>, then open <strong>Module control</strong> in the left menu and press <strong>Reload modules</strong> (or run <code>python3 build_hub.py --scan</code>).</p>'));
+    (MODULES.length ? '' : '<p class="notice"><strong>No modules loaded.</strong> Try refreshing the page.</p>');
   if (sections.length < 2) {
     return '<div class="module-grid">' + MODULES.map(moduleCardHtml).join('') + addCardHtml() + '</div>' + notices;
   }
@@ -1015,7 +753,7 @@ function homeBodyHtml(activeSlug) {
 }
 function viewHome(activeSlug) {
   return '<section class="hero hub-hero"><h1 class="hero-title hub-title">Learning Hub</h1>' +
-    '<p class="hero-sub neon">' + (IS_WEB ? 'Documentation and hands-on guides, all in one place.' : 'Documentation and guides, all local, all offline.') + '</p></section>' +
+    '<p class="hero-sub neon">Documentation and hands-on guides, all in one place.</p></section>' +
     '<div class="hub-home-body">' + homeBodyHtml(activeSlug) + '</div>';
 }
 
@@ -1037,9 +775,8 @@ function guideMap(P) {
 }
 function backupNudge(P) {
   var last = Store.pref('lastBackup');
-  if (FileLink.isOn() || counts(P.id).done < 15 || (last && Date.now() - last < 14 * 864e5)) return '';      // the progress files are the backup while they are kept up to date
-  if (IS_WEB) return '<p class="backup-nudge">Your progress is saved in this browser. <button type="button" class="link-btn" data-act="backup">Download a progress file</button> to back it up or continue on another browser or device.</p>';
-  return '<p class="backup-nudge">Your progress is kept in this browser. <button type="button" class="link-btn" data-act="backup">Save a backup file</button> so you can bring it back if the browser ever clears its data.</p>';
+  if (counts(P.id).done < 15 || (last && Date.now() - last < 14 * 864e5)) return '';
+  return '<p class="backup-nudge">Your progress is saved in this browser. <button type="button" class="link-btn" data-act="backup">Download a progress file</button> to back it up or continue on another browser or device.</p>';
 }
 function viewModule(P) {
   var T = manifest(P.id), last = Store.module(P.id).last, buttons = '', started;
@@ -1542,9 +1279,7 @@ function route() {
   }
   if (!manifest(r.module)) {
     enterHome();
-    if (IS_WEB) showMessage('No module called "' + r.module + '"', 'There is no module called ' + esc(r.module) + ' in this hub. Go back to the <a href="#/">list of modules</a>.');
-    else if (BROKEN.indexOf(r.module) !== -1) showMessage('The files for "' + r.module + '" did not load', 'Its folder is in <code>modules</code>, but it is incomplete (it needs <code>manifest.js</code>, <code>pack.js</code> and <code>content</code>). Go back to the <a href="#/">list of modules</a>.');
-    else showMessage('No module called "' + r.module + '"', 'The list in <code>hub/modules.js</code> has no module called ' + esc(r.module) + '. If you just added its folder to <code>modules</code>, open <strong>Module control</strong> on the <a href="#/">front page</a> and press <strong>Reload modules</strong>.');
+    showMessage('No module called "' + r.module + '"', 'There is no module called ' + esc(r.module) + ' in this hub. Go back to the <a href="#/">list of modules</a>.');
     return after({ title: 'Not found' });
   }
   loadPack(r.module).then(function (P) {
@@ -1556,9 +1291,7 @@ function route() {
   }).then(function (out) { if (out) after(out); }).catch(function (e) {
     if (my !== tok) return;
     enterHome();
-    showMessage('Could not open ' + r.module, IS_WEB
-      ? 'The files for this module could not be loaded (' + esc(e.message) + '). Check your connection and try refreshing, or go back to the <a href="#/">list of modules</a>.'
-      : 'The files for this module did not load (' + esc(e.message) + '). Check that the <code>' + esc(r.module) + '</code> folder is inside the <code>modules</code> folder next to <code>index.html</code>.');
+    showMessage('Could not open ' + r.module, 'The files for this module could not be loaded (' + esc(e.message) + '). Check your connection and try refreshing, or go back to the <a href="#/">list of modules</a>.');
   });
 }
 /* late content (a font, a picture) can push the target down a little after it was scrolled to; follow it for a moment unless the reader has scrolled */
@@ -2016,14 +1749,8 @@ function renderDlg() {
       }).join('') + '</div><div class="dlg-actions"><button type="button" class="btn danger" data-dlg="reset-ask">Reset\u2026</button></div>';
       void P;
     }
-    if (IS_WEB) {
-      h += '<p class="fine">Progress is stored locally in this browser' + (FileLink.isOn() ? ' and synced to your chosen folder' : '') + ' — nothing is sent to a server. If you switch browsers, use another device, or clear site data, download a progress file first and upload it afterwards.' +
-        (Store.unsaved() ? ' <strong>This browser is blocking site storage right now (for example in a private window), so download a progress file before closing this tab.</strong>' : '') + '</p>';
-    } else {
-      h += '<p class="fine">Progress is saved in this browser, for this copy of the site' + (FileLink.isOn() ? ', and in the progress files' : '') + '. If you move the folder, switch browsers or clear site data, ' +
-        (FileLink.isOn() ? 'keep the progress files with the folder, or ' : '') + 'save a backup file first and load it afterwards.' +
-        (Store.unsaved() ? ' <strong>This browser is not storing data for local files right now, so your ticks last only until this tab closes.</strong>' : '') + '</p>';
-    }
+    h += '<p class="fine">Progress is stored in this browser — nothing is sent to a server. If you switch browsers, use another device, or clear site data, download a progress file first and upload it afterwards.' +
+      (Store.unsaved() ? ' <strong>This browser is blocking site storage right now (for example in a private window), so download a progress file before closing this tab.</strong>' : '') + '</p>';
   }
   dlgBody.innerHTML = h;
   paint();
@@ -2033,47 +1760,11 @@ function moduleNames(ids) {
   return ids.map(function (id) { var m = manifest(id); return m ? m.title : id; }).join(', ');
 }
 function webFileSection() {
-  var f = FileLink.info(), T = curModule ? manifest(curModule) : null, h = '';
-  if (T) {
-    h += '<p class="fine">Just ' + esc(T.title) + ': download or upload this module’s individual progress file.</p>' +
-      '<div class="dlg-actions"><button type="button" class="btn" data-dlg="files-save">Download ' + esc(T.title) + '’s file</button>' +
-      '<button type="button" class="btn" data-dlg="files-load">Upload ' + esc(T.title) + '’s file\u2026</button></div>';
-  }
-  if (f.mode === 'unsupported') return h;
-  var when = f.wrote ? ' <span class="meta">Last written ' + esc(fmtTime(f.wrote)) + '.</span>' : '';
-  var where = f.folder ? '“' + esc(f.folder) + '”' : 'your folder';
-  var pickBtn = '<button type="button" class="btn" data-dlg="file-other">Choose a local folder</button>';
-  var stopBtn = '<button type="button" class="btn" data-dlg="file-stop">Stop syncing</button>';
-  h += '<h3>Auto-sync to a local folder <span class="meta">(optional)</span></h3>';
-  if (f.mode === 'on') {
-    h += '<p><strong>On.</strong> Progress files (<code>&lt;module&gt;-progress.js</code>) are automatically updated in ' + where + ' whenever you tick something.' + when + '</p>' +
-      (f.err ? '<p class="warn">The last write failed: ' + esc(f.err) + ' It will try again.</p>' : '') +
-      '<div class="dlg-actions"><button type="button" class="btn" data-dlg="file-now">Sync now</button>' + pickBtn + stopBtn + '</div>';
-  } else if (f.mode === 'allow' || f.mode === 'denied') {
-    h += '<p><strong>Waiting for your OK.</strong> Allow this site to read and write ' + where + ' again to resume automatic folder sync.</p>' +
-      '<div class="dlg-actions">' + (f.mode === 'denied' ? pickBtn : '<button type="button" class="btn primary" data-dlg="file-allow">Allow</button>' + pickBtn) + stopBtn + '</div>';
-  } else if (f.mode === 'lost') {
-    h += '<p><strong>Folder not found.</strong> ' + where + ' was moved or removed. Pick a folder again to resume syncing.</p>' +
-      '<div class="dlg-actions">' + pickBtn + stopBtn + '</div>';
-  } else {
-    h += '<p>In Chrome and Edge, you can optionally link a local folder (such as a Dropbox, OneDrive, iCloud, or Syncthing folder) so your progress files stay synced on disk automatically.</p>' +
-      (f.err ? '<p class="warn">' + esc(f.err) + '</p>' : '') +
-      '<div class="dlg-actions">' + pickBtn + '</div>';
-  }
-  return h;
-}
-function updateFileBits() {
-  var f = FileLink.info(), sub = $('#ui-prog-btn .find-sub');
-  if (sub) sub.textContent = f.mode === 'on' ? 'syncing to folder' : f.mode === 'allow' || f.mode === 'denied' ? 'folder needs OK' : f.mode === 'lost' ? 'folder missing' : 'Download / Upload';
-  root.setAttribute('data-file', f.mode);
-}
-function connectFile() {
-  return FileLink.connect().then(function (r) {
-    if (r.adopted && r.adopted.length) { afterChange(); toast('Loaded newer progress for ' + moduleNames(r.adopted) + ' from the files in that folder.', { label: 'Undo', fn: undoNow }, 9000); }
-    else if (r.ok) toast('Progress files in that folder are now updated every time you tick something.');
-    else if (r.error) toast(r.error, null, 9000);
-    if (!dlg.hidden) renderDlg();
-  });
+  var T = curModule ? manifest(curModule) : null;
+  if (!T) return '';
+  return '<p class="fine">Just ' + esc(T.title) + ': download or upload this module’s individual progress file.</p>' +
+    '<div class="dlg-actions"><button type="button" class="btn" data-dlg="files-save">Download ' + esc(T.title) + '’s file</button>' +
+    '<button type="button" class="btn" data-dlg="files-load">Upload ' + esc(T.title) + '’s file\u2026</button></div>';
 }
 function openProgress() {
   lastFocus = document.activeElement;
@@ -2149,12 +1840,8 @@ function saveFiles(only) {             // by hand: a module's progress file, or 
   if (!list.length) { toast(T ? 'Nothing is ticked in ' + T.title + ' yet.' : 'Nothing is ticked yet.'); return; }
   list.forEach(function (t, i) { setTimeout(function () { download(t.id + '-progress.js', Store.fileText(t.id), 'text/javascript'); }, i * 350); });
   Store.filesSaved(list.map(function (t) { return t.id; }));
-  updateFileBits();
   if (!dlg.hidden) renderDlg();
-  toast(IS_WEB
-    ? (list.length === 1 ? 'Downloaded ' + list[0].id + '-progress.js. Upload it anytime in Progress to continue.' : 'Downloaded ' + list.length + ' progress files.')
-    : (list.length === 1 ? 'Saved ' + list[0].id + '-progress.js to your downloads. Put it in the progress folder next to index.html, replacing the old one.'
-      : 'Saved ' + list.length + ' progress files to your downloads. Put them in the progress folder next to index.html, replacing the old ones.'), null, 9000);
+  toast(list.length === 1 ? 'Downloaded ' + list[0].id + '-progress.js. Upload it anytime in Progress to continue.' : 'Downloaded ' + list.length + ' progress files.', null, 9000);
 }
 function afterChange() { paint(); renderDlg(); if (curP) setRail(curP, curTab), setCurrent(parse(location.hash)), paint(); }
 function undoNow() {
@@ -2165,15 +1852,11 @@ function doExport() {
   download('learning-hub-progress-' + d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + '.json', JSON.stringify(Store.exportAll(), null, 1));
   Store.setPref('lastBackup', Date.now());
   $$('.backup-nudge', main).forEach(function (n) { n.remove(); });
-  toast(IS_WEB ? 'Progress file downloaded. Upload it anytime in Progress to continue.' : 'Backup file saved to your downloads.');
+  toast('Progress file downloaded. Upload it anytime in Progress to continue.');
 }
 function dlgAct(a) {
   var s = dlgState;
   if (a === 'export') { doExport(); renderDlg(); }
-  else if (a === 'file-other') connectFile();
-  else if (a === 'file-allow') FileLink.allow().then(function () { if (!dlg.hidden) renderDlg(); });
-  else if (a === 'file-now') FileLink.flushNow().then(function () { toast('Progress files synced.'); });
-  else if (a === 'file-stop') { FileLink.stop(); toast('Stopped syncing to your local folder. Your progress is still saved in this browser.'); }
   else if (a === 'files-save') saveFiles();
   else if (a === 'files-load') pickFiles({ multiple: !curModule, only: curModule });
   else if (a === 'import') pickFiles({ multiple: true, only: '' });
@@ -2361,17 +2044,8 @@ function refreshAll() {
   else paint();
 }
 Store.onLate(function () { applyPrefs(); if (ready) route(); });
-FileLink.onChange(function () { updateFileBits(); if (!dlg.hidden) renderDlg(); });
-Store.onSave(function (what) { if (ready && what !== 'pref') updateFileBits(); });
-FileLink.onAdopt(function (ids) {          // the browser let the page open a folder whose files had newer ticks than the browser's copy
-  if (!ready) return;
-  afterChange();
-  toast('Loaded newer progress for ' + moduleNames(ids) + ' from your progress folder.', { label: 'Undo', fn: undoNow }, 9000);
-});
 Store.init(function () {
   applyPrefs();
-  FileLink.init();
-  updateFileBits();
   loadManifests().then(function () {
     ready = true;
     if (!MODULES.length) {
@@ -2505,8 +2179,7 @@ function tipIa(a) {
 }
 function tipFile(href) {
   var name = safeDecode(href.split('#')[0].split('?')[0].split('/').pop() || href);
-  if (IS_WEB) return { kicker: 'Downloadable file', title: name, text: 'Opens or downloads this file from the hub.' };
-  return { kicker: 'File on this computer', title: name, text: 'Opens the file that is saved in the hub’s folder.' };
+  return { kicker: 'Downloadable file', title: name, text: 'Opens or downloads this file from the hub.' };
 }
 function tipDescribe(a) {
   var href = a.getAttribute('href') || '';
