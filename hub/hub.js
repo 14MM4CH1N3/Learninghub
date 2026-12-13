@@ -1179,7 +1179,7 @@ var skinOk = {}, skinWait = {}, skinHref = {};
 function loadSkin(id) {
   var T = manifest(id);
   if (!T || !T.skin) return Promise.resolve(false);
-  var href = moduleBase(id) + '/theme.css';
+  var href = moduleBase(id) + '/theme.css?v=3';
   if (skinWait[id] && skinHref[id] === href) return skinWait[id];
   var old = $('link[data-skin-for="' + id + '"]', document.head);
   if (old && old.parentNode) old.parentNode.removeChild(old);
