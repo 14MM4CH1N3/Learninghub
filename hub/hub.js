@@ -1723,8 +1723,22 @@ function renderDlg() {
       '<p><strong>Replace</strong> swaps what is saved here for the file. <strong>Add</strong> keeps what you have and adds the ticks from the file.</p>' +
       '<div class="dlg-actions"><button type="button" class="btn primary" data-dlg="import-replace">Replace my progress</button><button type="button" class="btn" data-dlg="import-merge">Add to my progress</button><button type="button" class="btn" data-dlg="back">Cancel</button></div>';
   } else {
-    if (T) h += '<h3>' + esc(T.title) + '</h3>' + statBlock(T.id);
-    else {
+    var lb = Store.pref('lastBackup');
+    h += '<h3>Save &amp; load progress file</h3><p>Your progress saves automatically in this browser. Download a progress file to back it up or take it to another browser or device, then upload it whenever you come back to pick up where you left off. One file holds every module (and you can also upload individual <code>&lt;module&gt;-progress.js</code> files). <span class="meta">Last downloaded: ' + (lb ? fmtTime(lb) : 'never') + '.</span></p>' +
+      '<div class="dlg-actions"><button type="button" class="btn primary" data-dlg="export">Download progress file</button><button type="button" class="btn" data-dlg="import">Upload progress file\u2026</button></div>';
+    h += webFileSection();
+    if (u) h += '<p><strong>Last change:</strong> ' + esc(u.label) + ' (' + esc(fmtTime(u.at)) + '). <button type="button" class="link-btn" data-dlg="undo">Undo it</button></p>';
+    h += '<p class="fine">Progress is stored in this browser — nothing is sent to a server. If you switch browsers, use another device, or clear site data, download a progress file first and upload it afterwards.' +
+      (Store.unsaved() ? ' <strong>This browser is blocking site storage right now (for example in a private window), so download a progress file before closing this tab.</strong>' : '') + '</p>';
+    if (T) {
+      h += '<h3>' + esc(T.title) + '</h3>' + statBlock(T.id);
+      var P = HUB.packs[T.id], opts = [['all', 'Everything in ' + T.title + (T.docs.length ? ': guide, documentation and checkpoints' : ': exercises and checkpoints')]];
+      if (T.guide.length && T.docs.length) { opts.push(['guide', 'Only the guide: exercises and checkpoints']); opts.push(['docs', 'Only the documentation: pages marked as read']); }
+      h += '<h3>Start again</h3><div class="choice" role="radiogroup" aria-label="What to reset">' + opts.map(function (o2, i) {
+        return '<label><input type="radio" name="reset-scope" value="' + o2[0] + '"' + (i === 0 ? ' checked' : '') + '> ' + esc(o2[1]) + '</label>';
+      }).join('') + '</div><div class="dlg-actions"><button type="button" class="btn danger" data-dlg="reset-ask">Reset\u2026</button></div>';
+      void P;
+    } else {
       var pSecs = groupedSections();
       if (pSecs.length > 1) {
         h += '<h3>Your modules</h3>' + pSecs.map(function (sec) {
@@ -1736,21 +1750,6 @@ function renderDlg() {
         h += '<h3>Your modules</h3>' + MODULES.map(function (t) { return '<h4 style="margin:.8em 0 .3em">' + esc(t.title) + '</h4>' + statBlock(t.id); }).join('');
       }
     }
-    var lb = Store.pref('lastBackup');
-    h += '<h3>Save &amp; load progress file</h3><p>Your progress saves automatically in this browser. Download a progress file to back it up or take it to another browser or device, then upload it whenever you come back to pick up where you left off. One file holds every module (and you can also upload individual <code>&lt;module&gt;-progress.js</code> files). <span class="meta">Last downloaded: ' + (lb ? fmtTime(lb) : 'never') + '.</span></p>' +
-      '<div class="dlg-actions"><button type="button" class="btn primary" data-dlg="export">Download progress file</button><button type="button" class="btn" data-dlg="import">Upload progress file\u2026</button></div>';
-    h += webFileSection();
-    if (u) h += '<p><strong>Last change:</strong> ' + esc(u.label) + ' (' + esc(fmtTime(u.at)) + '). <button type="button" class="link-btn" data-dlg="undo">Undo it</button></p>';
-    if (T) {
-      var P = HUB.packs[T.id], opts = [['all', 'Everything in ' + T.title + (T.docs.length ? ': guide, documentation and checkpoints' : ': exercises and checkpoints')]];
-      if (T.guide.length && T.docs.length) { opts.push(['guide', 'Only the guide: exercises and checkpoints']); opts.push(['docs', 'Only the documentation: pages marked as read']); }
-      h += '<h3>Start again</h3><div class="choice" role="radiogroup" aria-label="What to reset">' + opts.map(function (o2, i) {
-        return '<label><input type="radio" name="reset-scope" value="' + o2[0] + '"' + (i === 0 ? ' checked' : '') + '> ' + esc(o2[1]) + '</label>';
-      }).join('') + '</div><div class="dlg-actions"><button type="button" class="btn danger" data-dlg="reset-ask">Reset\u2026</button></div>';
-      void P;
-    }
-    h += '<p class="fine">Progress is stored in this browser — nothing is sent to a server. If you switch browsers, use another device, or clear site data, download a progress file first and upload it afterwards.' +
-      (Store.unsaved() ? ' <strong>This browser is blocking site storage right now (for example in a private window), so download a progress file before closing this tab.</strong>' : '') + '</p>';
   }
   dlgBody.innerHTML = h;
   paint();
