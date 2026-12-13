@@ -1,12 +1,7 @@
-# Build tooling and local-only files (not deployed to GitHub Pages)
-builder/
-progress/
-*.zip
-__pycache__/
-*.pyc
-
-# OS / editor noise
+# Root archive / OS / editor noise
+/*.zip
 .DS_Store
 Thumbs.db
 *.swp
 *~
+

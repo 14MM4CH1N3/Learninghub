@@ -362,14 +362,7 @@ var Store = (function () {
       return now !== onDisk && !(id in savedHere && savedHere[id] === now);
     });
   }
-  function loadProgressFiles() {         // every listed module's file, with a <script> tag; a missing file is fine (the module has no progress yet)
-    if (IS_WEB) return Promise.resolve();
-    var ids = (window.HUB_MODULE_IDS || []).map(entryId).filter(function (id, i, a) { return typeof id === 'string' && ID_RE.test(id) && a.indexOf(id) === i; });
-    var all = Promise.all(ids.map(function (id) {
-      return loadScript(PROGRESS_DIR + '/' + id + '-progress.js').then(function () {}, function () {});
-    }));
-    return Promise.race([all, new Promise(function (resolve) { setTimeout(resolve, 1500); })]);
-  }
+  function loadProgressFiles() { return Promise.resolve(); }
   function newest(list) {
     var best = null;
     list.forEach(function (o) { if (o && (!best || revOf(o) > revOf(best))) best = o; });
@@ -855,70 +848,12 @@ var FileLink = (function () {
     });
   }
 
-  /* The paths of the module folders in modules/ that hold a manifest.js (either <section>/<module> inside a section folder, or legacy <module>),
-     read from the hub folder the person opened to the page (null when not possible). Used only by Module control's Reload modules. */
-  function listModules() {
-    if (mode !== 'on' || kind !== 'hub' || !root || typeof root.getDirectoryHandle !== 'function') return Promise.resolve(null);
-    return root.getDirectoryHandle('modules').then(function (md) {
-      var entries = [], it = md.values(), checks = [];
-      function scanSection(secDir, secName) {
-        var sit = secDir.values(), schecks = [];
-        function sstep() {
-          return sit.next().then(function (sr) {
-            if (sr.done) return null;
-            var se = sr.value;
-            if (se.kind === 'directory' && /^[a-z0-9][a-z0-9-]*$/.test(se.name)) {
-              schecks.push(se.getFileHandle('manifest.js').then(function () { entries.push(secName + '/' + se.name); }, function () { /* not a module */ }));
-            }
-            return sstep();
-          });
-        }
-        return sstep().then(function () { return Promise.all(schecks); });
-      }
-      function step() {
-        return it.next().then(function (r) {
-          if (r.done) return null;
-          var e = r.value;
-          if (e.kind === 'directory' && isSectionFolderName(e.name)) {
-            checks.push(e.getFileHandle('manifest.js').then(function () {
-              if (/^[a-z0-9][a-z0-9-]*$/.test(e.name)) entries.push(e.name);
-            }, function () {
-              return scanSection(e, e.name);
-            }));
-          }
-          return step();
-        });
-      }
-      return step().then(function () { return Promise.all(checks); }).then(function () { return entries.sort(); });
-    }).then(function (n) { return n; }, function (e) {
-      return e && e.name === 'NotFoundError' ? [] : null;      // no modules folder at all: no modules; anything else: not known
-    });
-  }
-
-  /* Write hub/modules.js (the list the hub loads on every visit) from the folders found in modules/. Same text as the builder writes. */
-  function saveModuleList(names) {
-    if (mode !== 'on' || kind !== 'hub' || !root) return Promise.resolve(false);
-    var text = '/* The modules in the hub. Each entry is a module folder in the modules folder (modules/<section>/<module>/, or legacy modules/<module>/).\n' +
-      '   The front page groups them by section folder and lists them A to Z by name, whatever the order here. This file is rewritten by the builder (build_hub.py)\n' +
-      '   and by Reload modules in Module control on the front page; you never need to edit it. */\n' +
-      'window.HUB_MODULE_IDS = ' + JSON.stringify(names) + ';\n';
-    return root.getDirectoryHandle('hub').then(function (hd) { return hd.getFileHandle('modules.js', { create: true }); })
-      .then(function (fh) { return fh.createWritable(); })
-      .then(function (w) { return w.write(text).then(function () { return w.close(); }); })
-      .then(function () { return true; }, function () { return false; });
-  }
-
-  /* the person chooses the folder (must be called straight from a click). hub: they are asked for the hub folder, and it is checked;
-     otherwise any folder will do (and if it turns out to be the hub folder, that is what it is taken for) */
-  function connect(hub) {
+  /* the person chooses a local folder (must be called straight from a click) to auto-sync progress files */
+  function connect() {
     if (!supported()) return Promise.resolve({ ok: false, error: 'This browser cannot write files by itself.' });
-    var picked = null, k = hub ? 'hub' : 'custom', d = null, adopted = [];
-    return window.showDirectoryPicker({ id: hub ? 'learning-hub' : 'learning-hub-progress', mode: 'readwrite' }).then(function (h) {
+    var picked = null, k = 'custom', d = null, adopted = [];
+    return window.showDirectoryPicker({ id: 'learning-hub-progress', mode: 'readwrite' }).then(function (h) {
       picked = h;
-      return looksLikeHub(h);
-    }).then(function (isHub) {
-      if (hub && !isHub) throw new Error('That folder is not the hub folder. Pick the folder that holds index.html and the hub folder, or choose “Use a different folder”.');
-      if (isHub) k = 'hub';
       return resolveDir(picked, k);
     }).then(function (dd) {
       d = dd;
@@ -943,7 +878,7 @@ var FileLink = (function () {
   }
   function stop() {
     clearTimeout(timer);
-    root = null; dir = null; folder = ''; err = ''; refused = false; kind = 'hub'; lastSig = {};
+    root = null; dir = null; folder = ''; err = ''; refused = false; kind = 'custom'; lastSig = {};
     mode = supported() ? 'off' : 'unsupported';
     dbDel(function () { emit(); });
     emit();
@@ -955,8 +890,6 @@ var FileLink = (function () {
     allow: allow,
     stop: stop,
     flushNow: function () { return flush(true); },
-    listModules: listModules,
-    saveModuleList: saveModuleList,
     onChange: function (fn) { listeners.push(fn); },
     onAdopt: function (fn) { adoptListeners.push(fn); },          // told when files in a folder had newer progress than the browser: fn(module ids)
     isOn: function () { return mode === 'on'; },
@@ -1045,10 +978,7 @@ function moduleCardHtml(T) {
     '<div class="module-actions">' + btn('primary', href(T.id), 'Open ' + esc(T.title)) +
     (t.last ? btn('', href(T.id, t.last), 'Resume') : '') + '</div></article>';
 }
-function addCardHtml() {
-  if (IS_WEB) return '';
-  return '<div class="add-card"><h2>More modules</h2><p>Each module is a folder in the <code>modules</code> folder next to this page, organized into section folders (such as <code>modules/software/</code>, <code>modules/coding-languages/</code>, <code>modules/games/</code>, or any new section folder you drop in) and listed A to Z. To add a section or module, or to move/remove one, copy, move or delete its folder in <code>modules</code>, then press <strong>Reload modules</strong> in <strong>Module control</strong> (left menu). Chrome and Edge save the list in <code>hub/modules.js</code> once you choose the hub folder there. Firefox and Safari cannot, so choose the modules folder there instead, or run <code>python3 build_hub.py --scan</code>. Details: <code>PACK-FORMAT.md</code>.</p></div>';
-}
+function addCardHtml() { return ''; }
 function sectionNavHtml(sections, activeSlug) {
   if (sections.length < 2) return '';
   var tabs = '<a class="sec-tab" href="#/" data-sec=""' + (!activeSlug ? ' aria-current="page"' : '') + '><span>All</span><span class="sec-count">' + MODULES.length + '</span></a>';
@@ -1462,10 +1392,9 @@ function toggleMark(key) {
   if (!curModule) return;
   Store.toggle(curModule, key);
   paint();
-  offerFile();
   if (Store.unsaved() && !toggleMark.warned) {
     toggleMark.warned = true;
-    toast('This browser is not saving data for local files. Your ticks last until you close this tab. Use Progress > Save a backup file to keep them.', null, 9000);
+    toast('This browser is blocking site storage (e.g. private window). Use Progress > Download progress file before closing this tab.', null, 9000);
   }
 }
 
@@ -1649,7 +1578,6 @@ function afterRender(r, fresh, out) {
   paint();
   applyMac();
   setCurrent(r);
-  if (curP && (r.view === 'docs' || r.view === 'guide')) initLocal(curP.id);
   initChapterCards();
   initDocsLanding();
   initChecklist();
@@ -1876,455 +1804,6 @@ function setAnim(on, persist) {
   if (persist) Store.setPref('anim', on ? 'on' : 'off');
 }
 
-/* ---------------------------------------------------------------- saved copies of what lives on other websites
-   Pages show videos, playlists, pictures and animations that live on other websites. Whatever the module's offline setup
-   (<module>/offline/, run by the reader) saved in <module>/local-copies/ is used instead; where nothing is saved the page stays as it is.
-     <video id>.mp4 or .webm                 a "Watch on YouTube" card (a.video[data-yt]) becomes a player; a link to the video
-                                             (a[data-yt-link]) opens the copy
-     <playlist id>/1.mp4, 2.mp4 ...          a playlist card (a.video[data-yt-list]) becomes a player with Previous and Next;
-                                             a link to a playlist (a[data-yt-list-link]) toggles the same player inline
-     any other item (offline/items.json)     a link (a[data-off][data-off-file]) opens the saved file; a picture, video or audio
-                                             element with the same attributes shows it instead of the address it was given
-   local-copies/offline-index.js (written by the setup, loaded here as a script because a page opened from a folder cannot fetch)
-   says which ending a saved picture got. Without it the exact names are tried, so a file saved by hand works too.
-   The page "Set up offline use" (a [data-offline-setup] panel) shows what is saved and the menu for Windows, macOS and Linux. */
-function offlineIndex(module) {          // read again every time: the setup may have run since the page was opened
-  return new Promise(function (resolve) {
-    var s = document.createElement('script');
-    if (window.HUB_OFFLINE) delete window.HUB_OFFLINE[module];
-    s.charset = 'utf-8';
-    s.src = moduleBase(module) + '/local-copies/offline-index.js?r=' + Date.now();
-    function done(ok) {
-      if (s.parentNode) s.parentNode.removeChild(s);
-      var o = ok && window.HUB_OFFLINE && window.HUB_OFFLINE[module];
-      resolve(o && typeof o === 'object' ? o : null);
-    }
-    s.onload = function () { done(true); };
-    s.onerror = function () { done(false); };
-    document.head.appendChild(s);
-  });
-}
-function encPath(p) { return String(p).split('/').map(encodeURIComponent).join('/'); }
-function detectOS() {
-  var plat = String((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '').toLowerCase();
-  var ua = String(navigator.userAgent || '').toLowerCase();
-  if (/^win/.test(plat) || ua.indexOf('windows') !== -1) return 'windows';
-  if (/^mac|^iphone|^ipad/.test(plat) || ua.indexOf('mac os') !== -1 || ua.indexOf('macintosh') !== -1) return 'macos';
-  return 'linux';
-}
-/* the folder of a module as a path for the shell of one system, or '' when the page was not opened from a folder (or the folder is not
-   one that system can name). The page then shows the path relative to the hub folder. */
-function moduleDir(os, module) {
-  if (location.protocol !== 'file:') return '';
-  var p, rel = moduleRel(module);
-  try { p = decodeURIComponent(location.pathname); } catch (e) { return ''; }
-  p = p.replace(/[^\/]*$/, '');
-  var drive = /^\/[A-Za-z]:\//.test(p), unc = !!location.host;
-  if (os === 'windows') {
-    var wrel = rel.replace(/\//g, '\\');
-    if (drive) return p.slice(1).replace(/\//g, '\\') + 'modules\\' + wrel + '\\offline';
-    if (unc) return '\\\\' + location.host + p.replace(/\//g, '\\') + 'modules\\' + wrel + '\\offline';
-    return '';
-  }
-  if (drive || unc) return '';
-  return p + 'modules/' + rel + '/offline';
-}
-function shellLine(os, tpl, dir) {
-  var d = dir;
-  if (os === 'windows') {
-    if (tpl.indexOf('& ') === 0) d = dir.replace(/[`$"]/g, '`$&');            // PowerShell: ` escapes inside double quotes
-    return tpl.replace('{dir}', function () { return d; });
-  }
-  return tpl.replace('{dir}', function () { return d.replace(/'/g, "'\\''"); });
-}
-function copyText(text, done) {
-  function fallback() {
-    var ta = document.createElement('textarea'), ok = false;
-    ta.value = text;
-    ta.setAttribute('readonly', '');
-    ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0';
-    document.body.appendChild(ta);
-    ta.select();
-    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
-    document.body.removeChild(ta);
-    done(ok);
-  }
-  if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { done(true); }, fallback);
-  else fallback();
-}
-function setupOSMenu(module) {
-  var wrap = $('[data-off-os]', main);
-  if (!wrap || wrap.getAttribute('data-ready')) return;
-  wrap.setAttribute('data-ready', '1');
-  var panels = $$('.off-os-panel', wrap), names = { windows: 'Windows', macos: 'macOS', linux: 'Linux' }, tabs = [];
-  var bar = el('div', 'off-tabs');
-  bar.setAttribute('role', 'tablist');
-  bar.setAttribute('aria-label', 'Your computer');
-  function show(os, focus) {
-    panels.forEach(function (p, i) {
-      var on = p.getAttribute('data-os') === os;
-      p.hidden = !on;
-      tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
-      tabs[i].tabIndex = on ? 0 : -1;
-      if (on && focus) tabs[i].focus();
-    });
-  }
-  panels.forEach(function (p, i) {
-    var os = p.getAttribute('data-os'), b = el('button', 'off-tab', names[os] || os);
-    b.type = 'button';
-    b.id = 'off-tab-' + os;
-    b.setAttribute('role', 'tab');
-    b.setAttribute('aria-controls', p.id);
-    p.setAttribute('role', 'tabpanel');
-    p.setAttribute('aria-labelledby', b.id);
-    b.addEventListener('click', function () { show(os, false); });
-    b.addEventListener('keydown', function (e) {
-      var k = e.key, j = k === 'ArrowRight' ? i + 1 : k === 'ArrowLeft' ? i - 1 : k === 'Home' ? 0 : k === 'End' ? panels.length - 1 : -1;
-      if (j < 0) return;
-      e.preventDefault();
-      show(panels[(j + panels.length) % panels.length].getAttribute('data-os'), true);
-    });
-    tabs.push(b);
-    bar.appendChild(b);
-  });
-  wrap.insertBefore(bar, wrap.firstChild);
-  var want = detectOS(), tilde = location.hash.indexOf('~'), anchor = '';
-  try { anchor = tilde === -1 ? '' : decodeURIComponent(location.hash.slice(tilde + 1)); } catch (e) { anchor = ''; }
-  panels.forEach(function (p) { if (anchor && (p.id === anchor || p.contains(document.getElementById(anchor)))) want = p.getAttribute('data-os'); });
-  if (!panels.some(function (p) { return p.getAttribute('data-os') === want; })) want = panels.length ? panels[0].getAttribute('data-os') : '';
-  show(want, false);
-  /* the line to paste, with the real folder when it is known (or the module's current section folder path) */
-  var rel = moduleRel(module), wrel = rel.replace(/\//g, '\\');
-  $$('code[data-tpl]', wrap).forEach(function (c) {
-    var os = c.getAttribute('data-os'), dir = moduleDir(os, module);
-    if (dir) c.textContent = shellLine(os, c.getAttribute('data-tpl'), dir);
-    else c.textContent = shellLine(os, c.getAttribute('data-tpl'), os === 'windows' ? 'modules\\' + wrel + '\\offline' : 'modules/' + rel + '/offline');
-  });
-  $$('button[data-off-copy]', wrap).forEach(function (btn) {
-    var label = btn.textContent;
-    btn.addEventListener('click', function () {
-      var code = btn.parentNode.querySelector('code');
-      copyText(code.textContent, function (ok) {
-        if (!ok) {
-          var sel = window.getSelection(), r = document.createRange();
-          r.selectNodeContents(code);
-          sel.removeAllRanges();
-          sel.addRange(r);
-        }
-        btn.textContent = ok ? 'Copied' : 'Press Ctrl+C';
-        setTimeout(function () { btn.textContent = label; }, 1800);
-      });
-    });
-  });
-  var where = $('[data-off-where]', main), dirNow = moduleDir(detectOS(), module);
-  if (where) where.textContent = dirNow || ('modules/' + rel + '/offline');
-}
-function initLocal(module) {
-  /* GitHub Pages version: offline/ and local-copies/ are removed; keep all external media linked online with no 404 probing. */
-  void module;
-  return;
-  var my = tok, BASE = moduleBase(module) + '/', LC = BASE + 'local-copies/', KINDS = ['mp4', 'webm'], ix = null;
-  setupOSMenu(module);
-  function probe(url, done) {
-    var v = document.createElement('video'), fin = false;
-    function end(ok) {
-      if (fin) return;
-      fin = true;
-      v.onloadedmetadata = v.onerror = null;
-      v.removeAttribute('src');
-      try { v.load(); } catch (e) { /* ignore */ }
-      done(ok);
-    }
-    v.preload = 'metadata';
-    v.muted = true;
-    v.onloadedmetadata = function () { end(true); };
-    v.onerror = function () { end(false); };
-    v.src = url;
-  }
-  function probeAudio(url, done) {
-    var a = document.createElement('audio'), fin = false;
-    function end(ok) {
-      if (fin) return;
-      fin = true;
-      a.onloadedmetadata = a.onerror = null;
-      a.removeAttribute('src');
-      try { a.load(); } catch (e) { /* ignore */ }
-      done(ok);
-    }
-    a.preload = 'metadata';
-    a.muted = true;
-    a.onloadedmetadata = function () { end(true); };
-    a.onerror = function () { end(false); };
-    a.src = url;
-  }
-  function probeImage(url, done) {
-    var im = new Image(), fin = false;
-    function end(ok) {
-      if (fin) return;
-      fin = true;
-      im.onload = im.onerror = null;
-      im.removeAttribute('src');
-      done(ok);
-    }
-    im.onload = function () { end(true); };
-    im.onerror = function () { end(false); };
-    im.src = url;
-  }
-  function isUnprobeableMedia(url) { return /\.(?:avi|mkv|mov)$/i.test(url); }
-  function probeAny(url, done) {
-    if (/\.(?:mp4|webm|m4v|ogv)$/i.test(url)) probe(url, done);
-    else if (/\.(?:ogg|oga|opus|mp3|wav|flac|m4a)$/i.test(url)) probeAudio(url, done);
-    else probeImage(url, done);
-  }
-  var busy = 0, waiting = [];            // at most a few files are checked at the same time (there can be dozens on one page)
-  function queue(task) {
-    waiting.push(task);
-    (function pump() {
-      while (busy < 6 && waiting.length) {
-        busy++;
-        waiting.shift()(function () { busy--; pump(); });
-      }
-    })();
-  }
-  function findFile(base, done, hint) {
-    var tries = [];
-    if (hint) tries.push(LC + encPath(hint));
-    KINDS.forEach(function (k) { var u = base + '.' + k; if (tries.indexOf(u) === -1) tries.push(u); });
-    var i = 0;
-    (function next() {
-      if (i >= tries.length) { done(null); return; }
-      var u = tries[i++];
-      probe(u, function (ok) { if (ok) done(u); else next(); });
-    })();
-  }
-  function padn(n, w) { var s = String(n); while (s.length < w) s = '0' + s; return s; }
-  function findList(folder, onFound, onDone) {
-    var n = 1, width = 0, found = 0;
-    (function item() {
-      if (n > 500) { onDone(found); return; }
-      var widths = width ? [width] : [1, 2, 3], w = 0;
-      (function tryWidth() {
-        if (w >= widths.length) { onDone(found); return; }
-        var wd = widths[w++];
-        findFile(folder + padn(n, wd), function (u) {
-          if (!u) { tryWidth(); return; }
-          width = wd; found++; n++;
-          onFound(u, found);
-          item();
-        });
-      })();
-    })();
-  }
-  /* a saved picture or file of an item: the name the index gave, else the name in items.json, else nothing */
-  function savedName(id) { return ix && ix.files && ix.files[id] ? String(ix.files[id]) : ''; }
-  function findSaved(id, file, done) {
-    var names = [], h = savedName(id);
-    if (h) names.push(h);
-    if (names.indexOf(file) === -1) names.push(file);
-    var i = 0;
-    (function next() {
-      if (i >= names.length) { done(null); return; }
-      var name = names[i++], u = LC + encPath(name);
-      if (isUnprobeableMedia(name)) {
-        if (h && name === h) { done(u); return; }
-        if (location.protocol !== 'file:' && window.fetch) {
-          fetch(u, { method: 'HEAD' }).then(function (r) { if (r && r.ok) done(u); else next(); }, next);
-          return;
-        }
-        next();
-        return;
-      }
-      probeAny(u, function (ok) { if (ok) done(u); else next(); });
-    })();
-  }
-  function player(card, isList) {
-    var fig = el('figure', 'video-player' + (isList ? ' is-list' : ''));
-    var v = el('video');
-    v.controls = true;
-    v.preload = 'metadata';
-    v.setAttribute('playsinline', '');
-    fig.appendChild(v);
-    var urls = [], at = 0, pos = null, prev = null, next = null;
-    function refresh() {
-      if (!isList) return;
-      pos.textContent = 'Video ' + (at + 1) + ' of ' + urls.length;
-      prev.disabled = at === 0;
-      next.disabled = at >= urls.length - 1;
-    }
-    function show(i, play) {
-      at = i;
-      v.src = urls[i];
-      if (play) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () { /* the browser asked for a click first */ }); }
-      refresh();
-    }
-    if (isList) {
-      var b = el('div', 'vp-bar');
-      prev = el('button', 'vp-btn', 'Previous');
-      next = el('button', 'vp-btn', 'Next');
-      pos = el('span', 'vp-pos');
-      prev.type = next.type = 'button';
-      pos.setAttribute('aria-live', 'polite');
-      b.appendChild(prev); b.appendChild(pos); b.appendChild(next);
-      fig.appendChild(b);
-      prev.addEventListener('click', function () { if (at > 0) show(at - 1, true); });
-      next.addEventListener('click', function () { if (at < urls.length - 1) show(at + 1, true); });
-      v.addEventListener('ended', function () { if (at < urls.length - 1) show(at + 1, true); });
-    }
-    var cap = el('figcaption', '', isList ? 'This plays the copies saved in the local-copies folder. ' : 'This plays the copy saved in the local-copies folder. ');
-    var yt = el('a', 'ext', isList ? 'Open the playlist on YouTube' : 'Watch on YouTube');
-    yt.href = card.href; yt.target = '_blank'; yt.rel = 'noopener noreferrer';
-    cap.appendChild(yt);
-    fig.appendChild(cap);
-    return { fig: fig, add: function (u) { urls.push(u); if (urls.length === 1) show(0, false); else refresh(); } };
-  }
-  function swapCard(card, p) {
-    var note = card.nextElementSibling;
-    if (note && note.classList.contains('video-note')) note.remove();
-    card.parentNode.replaceChild(p.fig, card);
-  }
-  function savedLink(a, u, what) {
-    if (!a.isConnected) return;
-    a.href = u;
-    a.classList.remove('ext');
-    a.classList.add('saved');
-    a.title = what;
-    var n = a.nextElementSibling;                          // the small Wayback Machine link that follows a link to another website is not needed
-    if (n && n.classList.contains('ia')) n.style.display = 'none';
-  }
-  function say(td, ok, text) {
-    if (!td.isConnected) return;
-    td.textContent = '';
-    td.appendChild(el('span', ok ? 'lc-yes' : 'lc-no', text));
-    tally();
-  }
-  /* ---- the setup page: the status of every item and the summary at the top */
-  var panel = $('[data-offline-setup]', main), cells = $$('td[data-lc]', main);
-  function tally() {
-    if (!panel || !panel.isConnected) return;
-    var yes = 0, wait = 0, n = cells.length, total = Number(panel.getAttribute('data-total')) || n;
-    cells.forEach(function (td) { if (td.querySelector('.lc-yes')) yes++; else if (td.querySelector('.lc-wait')) wait++; });
-    var count = $('[data-off-count]', panel), bar = $('[data-off-bar]', panel), when = $('[data-off-when]', panel);
-    count.textContent = wait ? 'Checking what is saved (' + (n - wait) + ' of ' + n + ')'
-      : yes >= total ? (total === 1 ? 'The 1 item is saved. This module works offline.' : 'All ' + total + ' items are saved. This module works offline.')
-      : yes === 0 ? 'Nothing is saved yet. ' + (total === 1 ? 'The 1 item still comes' : total + ' items still come') + ' from the internet.'
-      : yes + ' of ' + total + ' items are saved. ' + (total - yes) + ' still ' + (total - yes === 1 ? 'comes' : 'come') + ' from the internet.';
-    bar.style.width = (total ? Math.round(100 * Math.min(yes, total) / total) : 0) + '%';
-    panel.classList.toggle('is-complete', !wait && yes >= total);
-    panel.classList.toggle('is-empty', !wait && yes === 0);
-    var made = ix && ix.made ? new Date(ix.made) : null;
-    when.textContent = made && !isNaN(made.getTime()) ? 'The setup last ran ' + made.toLocaleString() + '.' : 'The setup has not run yet.';
-  }
-  function probeCells() {
-    cells.forEach(function (td) {
-      var kind = td.getAttribute('data-lc'), path = td.getAttribute('data-path') || '';
-      if (kind === 'video') {
-        findFile(BASE + path, function (u) { say(td, !!u, u ? 'Saved: ' + decodeURIComponent(u.split('/').pop()) : 'Not saved yet'); }, savedName(td.getAttribute('data-off')));
-      } else if (kind === 'list') {
-        findList(BASE + path, function () { /* counted below */ }, function (n) {
-          say(td, n > 0, n > 0 ? (n === 1 ? 'Saved: 1 video' : 'Saved: ' + n + ' videos') : 'Not saved yet');
-        });
-      } else if (kind === 'file') {
-        queue(function (release) {
-          findSaved(td.getAttribute('data-off'), path.replace(/^local-copies\//, ''), function (u) {
-            release();
-            say(td, !!u, u ? 'Saved: ' + decodeURIComponent(u.split('/').pop()) : 'Not saved yet');
-          });
-        });
-      } else if (kind === 'image') {
-        probeImage(BASE + path, function (ok) { say(td, ok, ok ? 'Saved: ' + decodeURIComponent(path.split('/').pop()) : 'Not saved yet'); });
-      }
-    });
-  }
-  function resetCells() { cells.forEach(function (td) { td.textContent = ''; td.appendChild(el('span', 'lc-wait', 'Checking')); }); }
-
-  offlineIndex(module).then(function (index) {
-    if (my !== tok) return;
-    ix = index;
-    $$('a.video[data-yt]', main).forEach(function (card) {
-      var id = card.getAttribute('data-yt');
-      findFile(LC + encodeURIComponent(id), function (u) {
-        if (!u || !card.isConnected) return;
-        var p = player(card, false);
-        p.add(u);
-        swapCard(card, p);
-      }, savedName(id));
-    });
-    $$('a.video[data-yt-list]', main).forEach(function (card) {
-      var p = null;
-      findList(LC + encodeURIComponent(card.getAttribute('data-yt-list')) + '/', function (u) {
-        if (!card.isConnected && !p) return;
-        if (!p) { p = player(card, true); swapCard(card, p); }
-        p.add(u);
-      }, function () { /* the list ends at the first number that is missing */ });
-    });
-    $$('a[data-yt-link]', main).forEach(function (a) {
-      var id = a.getAttribute('data-yt-link');
-      findFile(LC + encodeURIComponent(id), function (u) {
-        if (!u || !a.isConnected) return;
-        savedLink(a, u, 'Opens the copy saved in the local-copies folder');
-        a.insertAdjacentText('afterend', ' (saved copy)');
-      }, savedName(id));
-    });
-    $$('a[data-yt-list-link]', main).forEach(function (a) {
-      var id = a.getAttribute('data-yt-list-link'), orig = a.href, p = null, count = 0, note = null;
-      findList(LC + encodeURIComponent(id) + '/', function (u) {
-        if (!a.isConnected) return;
-        count++;
-        if (!p) {
-          var fakeCard = { href: orig };
-          p = player(fakeCard, true);
-          p.fig.hidden = true;
-          var host = a.closest('li, td, dd, p, div') || a.parentNode;
-          if (host) {
-            if (/^(?:LI|TD|DD)$/.test(host.tagName)) host.appendChild(p.fig);
-            else if (host.parentNode) host.parentNode.insertBefore(p.fig, host.nextSibling);
-          }
-          savedLink(a, u, 'Plays the saved playlist copies from the local-copies folder');
-          note = document.createTextNode(' (saved: 1 video)');
-          if (a.nextSibling) a.parentNode.insertBefore(note, a.nextSibling); else a.parentNode.appendChild(note);
-          a.addEventListener('click', function (ev) {
-            ev.preventDefault();
-            p.fig.hidden = !p.fig.hidden;
-            if (!p.fig.hidden) p.fig.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-          });
-        } else if (note) {
-          note.nodeValue = ' (saved: ' + count + ' videos)';
-        }
-        p.add(u);
-      }, function () { /* the list ends at the first number that is missing */ });
-    });
-    $$('[data-off][data-off-file]', main).forEach(function (n) {
-      var id = n.getAttribute('data-off'), file = n.getAttribute('data-off-file'), tag = n.tagName;
-      function use(u) {
-        if (!n.isConnected) return;
-        if (tag === 'A') { savedLink(n, u, 'Opens your saved copy, which works offline'); return; }
-        var orig = n.getAttribute('src');
-        if (tag === 'IMG') n.addEventListener('error', function back() { n.removeEventListener('error', back); if (orig) n.setAttribute('src', orig); });
-        n.setAttribute('src', u);
-        n.removeAttribute('data-remote');
-        var m = tag === 'SOURCE' ? n.parentNode : n;
-        if (m && m.load && (tag === 'SOURCE' || tag === 'VIDEO' || tag === 'AUDIO')) { try { m.load(); } catch (e) { /* ignore */ } }
-      }
-      if (savedName(id)) use(LC + encPath(savedName(id)));      // the setup wrote it down: no need to ask the disk
-      else queue(function (release) { findSaved(id, file, function (u) { release(); if (u) use(u); }); });
-    });
-    if (cells.length) probeCells();
-  });
-  var again = $('[data-off-refresh]', main);
-  if (again) {
-    again.addEventListener('click', function () {
-      again.disabled = true;
-      resetCells();
-      tally();
-      offlineIndex(module).then(function (index) {
-        ix = index;
-        probeCells();
-        setTimeout(function () { again.disabled = false; }, 800);
-      });
-    });
-  }
-}
-
 /* ---------------------------------------------------------------- search */
 var finder = $('#ui-finder'), qInput = $('#ui-finder-q'), qList = $('#ui-finder-list'), qHint = $('#ui-finder-hint'), qScope = $('#ui-finder-scope');
 var HINT = qHint.textContent, idx = {}, results = [], selected = -1, searchScope = 'module', lastFocus = null, qTimer = null;
@@ -2492,10 +1971,8 @@ function statBlock(id) {
 }
 function renderDlg() {
   var h = '', T = curModule ? manifest(curModule) : null, u = Store.undoInfo(), s = dlgState;
-  $('#ui-dlg-title').textContent = s.view === 'modules' ? 'Module control' : 'Your progress';
-  if (s.view === 'modules') {
-    h = moduleControlHtml();
-  } else if (s.view === 'reset') {
+  $('#ui-dlg-title').textContent = 'Your progress';
+  if (s.view === 'reset') {
     var n = Object.keys(Store.module(s.module).done).filter(function (k) { return s.scope === 'all' || (s.scope === 'guide' ? /^[ek]:/.test(k) : /^d:/.test(k)); }).length;
     var tm = manifest(s.module);
     h = '<h3>Reset ' + (s.scope === 'all' ? 'everything in ' : s.scope === 'guide' ? 'the guide in ' : 'the documentation ticks in ') + esc(tm.title) + '?</h3>' +
@@ -2527,15 +2004,9 @@ function renderDlg() {
       }
     }
     var lb = Store.pref('lastBackup');
-    if (IS_WEB) {
-      h += '<h3>Save &amp; load progress file</h3><p>Your progress saves automatically in this browser. Download a progress file to back it up or take it to another browser or device, then upload it whenever you come back to pick up where you left off. One file holds every module (and you can also upload individual <code>&lt;module&gt;-progress.js</code> files). <span class="meta">Last downloaded: ' + (lb ? fmtTime(lb) : 'never') + '.</span></p>' +
-        '<div class="dlg-actions"><button type="button" class="btn primary" data-dlg="export">Download progress file</button><button type="button" class="btn" data-dlg="import">Upload progress file\u2026</button></div>';
-      h += webFileSection();
-    } else {
-      h += fileSection();
-      h += '<h3>Back up</h3><p>Save your progress to a file, then load it here or in another browser. One backup file holds every module. <span class="meta">Last backup: ' + (lb ? fmtTime(lb) : 'never') + '.</span></p>' +
-        '<div class="dlg-actions"><button type="button" class="btn" data-dlg="export">Save a backup file</button><button type="button" class="btn" data-dlg="import">Load a backup file</button></div>';
-    }
+    h += '<h3>Save &amp; load progress file</h3><p>Your progress saves automatically in this browser. Download a progress file to back it up or take it to another browser or device, then upload it whenever you come back to pick up where you left off. One file holds every module (and you can also upload individual <code>&lt;module&gt;-progress.js</code> files). <span class="meta">Last downloaded: ' + (lb ? fmtTime(lb) : 'never') + '.</span></p>' +
+      '<div class="dlg-actions"><button type="button" class="btn primary" data-dlg="export">Download progress file</button><button type="button" class="btn" data-dlg="import">Upload progress file\u2026</button></div>';
+    h += webFileSection();
     if (u) h += '<p><strong>Last change:</strong> ' + esc(u.label) + ' (' + esc(fmtTime(u.at)) + '). <button type="button" class="link-btn" data-dlg="undo">Undo it</button></p>';
     if (T) {
       var P = HUB.packs[T.id], opts = [['all', 'Everything in ' + T.title + (T.docs.length ? ': guide, documentation and checkpoints' : ': exercises and checkpoints')]];
@@ -2591,182 +2062,18 @@ function webFileSection() {
   }
   return h;
 }
-function fileSection() {
-  var f = FileLink.info(), T = curModule ? manifest(curModule) : null, h = '<h3>Progress files</h3>';
-  var when = f.wrote ? ' <span class="meta">Last written ' + esc(fmtTime(f.wrote)) + '.</span>' : '';
-  var where = f.folder ? '“' + esc(f.folder) + '”' : 'the progress folder';
-  var hubBtn = function (primary) { return '<button type="button" class="btn' + (primary ? ' primary' : '') + '" data-dlg="file-connect">Choose the hub folder</button>'; };
-  var otherBtn = '<button type="button" class="btn" data-dlg="file-other">Use a different folder</button>';
-  var stopBtn = '<button type="button" class="btn" data-dlg="file-stop">Stop</button>';
-  var eg = '<code>&lt;module&gt;-progress.js</code>';
-  if (f.mode === 'unsupported') {
-    var behind = filesOutOfDateNow(), one = behind.length === 1;
-    h += '<p>This browser cannot update files by itself (Chrome and Edge can), so the progress files are saved by hand. Your ticks are always kept in this browser. The files are what travels with the folder, and what brings your progress back if the browser clears its data. The hub reads each module’s file from the <code>progress</code> folder next to <code>index.html</code> every time it opens.</p>' +
-      (behind.length
-        ? '<p class="warn"><strong>' + plural(behind.length, 'progress file is', 'progress files are') + ' out of date:</strong> ' + esc(moduleNames(behind)) + '. Save ' + (one ? 'it' : 'them') + ', then put ' + (one ? 'it' : 'them') + ' in the <code>progress</code> folder, replacing the old ' + (one ? 'one' : 'ones') +
-          '. If the browser renames a file (for example <code>&lt;module&gt;-progress (1).js</code>), rename it back.</p>' +
-          '<div class="dlg-actions"><button type="button" class="btn primary" data-dlg="files-save-stale">' + (one ? 'Save the progress file' : 'Save the ' + behind.length + ' progress files') + '</button></div>'
-        : '<p><strong>Up to date.</strong> The progress files read when this page opened, or saved since, hold everything you have ticked.</p>');
-  } else if (f.mode === 'on') {
-    h += '<p><strong>On.</strong> Each module keeps its progress in a file of its own, such as ' + eg + ', in ' + where + '. They are updated every time you tick something.' +
-      (f.kind === 'hub' ? ' The hub reads them when it opens.' : ' The hub reads the files in its own <code>progress</code> folder when it opens, and the ones in this folder as soon as the browser lets the page open it (it may ask once each visit).') + when + '</p>' +
-      (f.err ? '<p class="warn">The last write failed: ' + esc(f.err) + ' It will try again.</p>' : '') +
-      (f.remembered ? '' : '<p class="fine">This browser did not keep the folder choice, so it will ask you to choose the folder again next time.</p>') +
-      '<div class="dlg-actions"><button type="button" class="btn" data-dlg="file-now">Write them now</button>' + otherBtn +
-      (f.kind === 'custom' ? '<button type="button" class="btn" data-dlg="file-connect">Use the hub’s progress folder</button>' : '') + stopBtn + '</div>';
-  } else if (f.mode === 'allow' || f.mode === 'denied') {
-    h += '<p><strong>Waiting for your OK.</strong> ' + (f.mode === 'denied' ? 'The browser blocked writing to ' : 'The browser wants your OK before this page writes to ') + where +
-      ' again. Your ticks are safe in this browser meanwhile, and go into the progress files as soon as you allow it.</p>' +
-      '<div class="dlg-actions">' + (f.mode === 'denied' ? hubBtn(true) : '<button type="button" class="btn primary" data-dlg="file-allow">Allow</button>') + otherBtn + stopBtn + '</div>';
-  } else if (f.mode === 'lost') {
-    h += '<p><strong>Folder not found.</strong> ' + where + ' was moved or removed. Choose the hub folder again to carry on.</p>' +
-      '<div class="dlg-actions">' + hubBtn(true) + otherBtn + stopBtn + '</div>';
-  } else {
-    h += '<p>Keep each module’s progress in a file of its own, for example <code>progress/&lt;module&gt;-progress.js</code>, in the folder next to <code>index.html</code>, and have it updated every time you tick something. ' +
-      'The hub reads these files when it opens, so your progress travels with the folder. The browser asks you once to pick the hub folder (the one that holds <code>index.html</code>); ' +
-      'or pick another folder to keep the files there instead.</p>' +
-      '<p class="fine">The same hub folder is what <strong>Module control</strong> (front page, left menu) uses to read the folders in <code>modules</code> and write <code>hub/modules.js</code>.</p>' +
-      (f.err ? '<p class="warn">' + esc(f.err) + '</p>' : '') +
-      '<div class="dlg-actions">' + hubBtn(true) + otherBtn + '</div>';
-  }
-  h += '<p class="fine">By hand: ' + (T ? 'save ' + esc(T.title) + '’s file, or load one' : 'save the files, or load them all at once (pick several in the window that opens)') + '.</p>' +
-    '<div class="dlg-actions"><button type="button" class="btn" data-dlg="files-save">' + (T ? 'Save ' + esc(T.title) + '’s progress file' : 'Save all progress files') + '</button>' +
-    '<button type="button" class="btn" data-dlg="files-load">' + (T ? 'Load ' + esc(T.title) + '’s progress file…' : 'Load all progress files…') + '</button></div>';
-  return h;
-}
-/* ---- Module control: the modules folder and hub/modules.js (front page, left menu, under Progress) */
-var modMsg = '';
-function moduleControlHtml() {
-  var f = FileLink.info(), hubOn = f.mode === 'on' && f.kind === 'hub', where = f.folder ? '“' + esc(f.kind === 'hub' ? f.folder.replace(/\/[^\/]*$/, '') : f.folder) + '”' : 'the hub folder';
-  var reload = function (primary) { return '<button type="button" class="btn' + (primary ? ' primary' : '') + '" data-dlg="mod-reload">Reload modules</button>'; };
-  var choose = function (primary) { return '<button type="button" class="btn' + (primary ? ' primary' : '') + '" data-dlg="mod-choose">Choose the hub folder</button>'; };
-  var forget = '<button type="button" class="btn" data-dlg="mod-forget">Forget the folder</button>';
-  var mSecs = groupedSections();
-  var modListHtml = !MODULES.length
-    ? '<p><strong>No modules found.</strong> Copy a section folder or module folder into <code>modules</code>, then press Reload modules.</p>'
-    : mSecs.length > 1
-      ? mSecs.map(function (sec) {
-          return '<h4 class="dlg-sec-title">' + esc(sec.title) + '</h4><div class="stat">' + sec.modules.map(function (t) {
-            return '<div><span>' + esc(t.title) + '</span><span><code>modules/' + esc(moduleRel(t.id)) + '/</code></span></div>';
-          }).join('') + '</div>';
-        }).join('')
-      : '<div class="stat">' + MODULES.map(function (t) { return '<div><span>' + esc(t.title) + '</span><span><code>modules/' + esc(moduleRel(t.id)) + '/</code></span></div>'; }).join('') + '</div>';
-  var h = '<h3>Modules in this hub</h3>' + (modMsg ? '<p><strong>' + esc(modMsg) + '</strong></p>' : '') + modListHtml +
-    (BROKEN.length ? '<p class="warn">These folders are in <code>modules</code> but did not load: <strong>' + BROKEN.map(esc).join(', ') +
-      '</strong>. A module needs its <code>manifest.js</code>, <code>pack.js</code> and <code>content</code> folder: copy the whole folder again.</p>' : '') +
-    '<h3>Adding and removing modules</h3>' +
-    '<p>Each section is its own folder inside the <code>modules</code> folder next to <code>index.html</code> (for example <code>modules/&lt;section&gt;/&lt;module&gt;/</code>), and the hub lists modules A to Z by name inside each section. To add a module or an entire section, copy its folder into <code>modules</code>; to remove one, delete its folder. ' +
-    'Then press <strong>Reload modules</strong>: the hub reads the folders again and rewrites <code>hub/modules.js</code>, the file that lists them. You never edit that file yourself.</p>' +
-    '<h3>Sections</h3>' +
-    '<p>Each section folder inside <code>modules/</code> automatically becomes a section on the front page and loads every module inside it (no extra config file needed).</p>' +
-    '<ul><li><strong>Add a new section:</strong> drop a folder containing built modules into <code>modules/</code> (for example <code>modules/&lt;section&gt;/&lt;module&gt;/</code>), then press <strong>Reload modules</strong> (or run <code>python3 build_hub.py --scan</code>).</li>' +
-    '<li><strong>Move a module between sections:</strong> move its folder from one section folder to another inside <code>modules/</code> and press <strong>Reload modules</strong>. Your saved progress in <code>progress/</code> stays intact.</li>' +
-    '<li><strong>Build from a source pack:</strong> set <code>"section"</code> in <code>builder/packs/&lt;id&gt;/module.json</code> (default <code>"Software"</code>) and run <code>python3 build_hub.py &lt;id&gt;</code>; the builder places it into <code>modules/&lt;section&gt;/&lt;id&gt;/</code> automatically.</li></ul>' +
-    '<h3>Hub folder</h3>';
-  if (f.mode === 'unsupported') {
-    var kept = savedModuleIds();
-    h += '<p>This browser cannot keep a folder open the way Chrome and Edge can, so it cannot rewrite <code>hub/modules.js</code> itself. After you add or delete a module folder, tell it in one of two ways:</p>' +
-      '<ul><li><strong>Choose the modules folder.</strong> Pick the <code>modules</code> folder (or the hub folder that holds it). The hub reads which folders in it are modules and remembers that list <em>in this browser</em>, next to the list in <code>hub/modules.js</code>. Other browsers do not see it.</li>' +
-      '<li><strong>Run <code>python3 build_hub.py --scan</code></strong> in the <code>builder</code> folder. It rewrites <code>hub/modules.js</code> for every browser; then press <strong>Reload modules</strong>.</li></ul>' +
-      (kept.length ? '<p class="meta">This browser remembers ' + plural(kept.length, 'module folder', 'module folders') + ' from the last pick: ' + kept.map(esc).join(', ') + '.</p>' : '') +
-      '<div class="dlg-actions"><button type="button" class="btn primary" data-dlg="mod-pick">Choose the modules folder</button>' + reload(false) +
-      (kept.length ? '<button type="button" class="btn" data-dlg="mod-unpick">Forget the remembered list</button>' : '') + '</div>' +
-      '<p class="fine">The browser may say it is uploading the folder. Nothing is uploaded or changed: the hub only reads the names of the folders in it. A big folder takes a moment, because the browser lists every file in it, so pick the <code>modules</code> folder rather than something larger.</p>';
-  } else if (hubOn) {
-    h += '<p><strong>Set.</strong> This page can read the <code>modules</code> folder and write <code>hub/modules.js</code> in ' + where + '. ' +
-      '<strong>Reload modules</strong> reads the folders again and writes the list.' + (f.wrote ? ' <span class="meta">Progress files last written ' + esc(fmtTime(f.wrote)) + '.</span>' : '') + '</p>' +
-      (f.err ? '<p class="warn">The last write failed: ' + esc(f.err) + '</p>' : '') +
-      '<div class="dlg-actions">' + reload(true) + choose(false) + forget + '</div>';
-  } else if (f.mode === 'allow' || f.mode === 'denied') {
-    h += '<p><strong>Waiting for your OK.</strong> ' + (f.mode === 'denied' ? 'The browser blocked access to ' : 'The browser wants your OK before this page reads and writes ') + where + (f.mode === 'denied' ? '.' : ' again.') + '</p>' +
-      '<div class="dlg-actions">' + (f.mode === 'denied' ? choose(true) : '<button type="button" class="btn primary" data-dlg="mod-allow">Allow</button>' + choose(false)) + reload(false) + forget + '</div>';
-  } else if (f.mode === 'lost') {
-    h += '<p><strong>Folder not found.</strong> ' + where + ' was moved or removed. Choose the hub folder again.</p>' +
-      '<div class="dlg-actions">' + choose(true) + reload(false) + forget + '</div>';
-  } else if (f.mode === 'on') {          // a folder is set, but it is not the hub folder
-    h += '<p><strong>Not the hub folder.</strong> This page is keeping your progress files in ' + where + ', which is not the hub folder. To read the modules, choose the folder that holds <code>index.html</code>.</p>' +
-      '<div class="dlg-actions">' + choose(true) + reload(false) + forget + '</div>';
-  } else {
-    h += '<p><strong>Not set.</strong> A web page cannot look inside a folder unless you let it. Choose the hub folder (the one that holds <code>index.html</code>) once. ' +
-      'Until then, <strong>Reload modules</strong> only reads <code>hub/modules.js</code> again.</p>' +
-      '<div class="dlg-actions">' + choose(true) + reload(false) + '</div>';
-  }
-  if (f.mode !== 'unsupported') {
-    h += '<p class="fine">Choosing the hub folder gives this page permission to read and change files in it. The hub uses that to read <code>modules</code> and write <code>hub/modules.js</code>, ' +
-      'and to keep each module’s progress in a file in <code>progress</code>, as the Progress window describes. The folder is only used after you choose it, and “Forget the folder” makes the page forget it. ' +
-      'In a browser that cannot do this, <code>python3 build_hub.py --scan</code> does the same from a terminal.</p>';
-  }
-  return h;
-}
-function openModuleControl() {
-  lastFocus = document.activeElement;
-  dlgState = { view: 'modules', pending: null, scope: 'all', module: curModule };
-  modMsg = '';
-  renderDlg();
-  dlg.hidden = false;
-  closeDrawer();
-  var f = $('button', dlgBody);
-  if (f) f.focus();
-}
-/* Browsers with no folder picker: the person chooses the modules folder (or the hub folder) with a plain folder input. It gives the page the names
-   and paths of the files in it, nothing more, and cannot write. The names of the module folders (those that hold a manifest.js) are kept in this
-   browser (pref "moduleList") and added to the list in hub/modules.js on every later visit. */
-function modulesInPickedFolder(files) {
-  var entries = [];
-  files.forEach(function (f) {
-    var s = String(f.webkitRelativePath || '').split('/'), sec = '', id = '';
-    if (s.length === 5 && s[1] === 'modules' && s[4] === 'manifest.js') { sec = s[2]; id = s[3]; }                  // <hub>/modules/<section>/<id>/manifest.js
-    else if (s.length === 4 && s[0] !== 'modules' && s[1] === 'modules' && s[3] === 'manifest.js') { id = s[2]; }   // <hub>/modules/<id>/manifest.js (legacy flat)
-    else if (s.length === 4 && s[3] === 'manifest.js') { sec = s[1]; id = s[2]; }                                   // modules/<section>/<id>/manifest.js
-    else if (s.length === 3 && s[2] === 'manifest.js') { id = s[1]; }                                               // modules/<id>/manifest.js (legacy flat)
-    if (id && /^[a-z0-9][a-z0-9-]*$/.test(id) && (!sec || isSectionFolderName(sec))) {
-      var entry = sec ? sec + '/' + id : id;
-      if (entries.indexOf(entry) === -1) entries.push(entry);
-    }
-  });
-  return entries.sort();
-}
-function pickModulesFolder() {                 // called straight from a click: the browser only opens its folder window then
-  var inp = document.createElement('input'), before = moduleIdsNow();
-  inp.type = 'file';
-  inp.multiple = true;
-  inp.setAttribute('webkitdirectory', '');
-  inp.addEventListener('change', function () {
-    var ids = modulesInPickedFolder(Array.prototype.slice.call(inp.files || []));
-    if (!ids.length) { showModMsg('That folder has no module folders in it (a module folder holds a manifest.js). Choose the modules folder, or the hub folder that holds it.', 9000); return; }
-    Store.setPref('moduleList', JSON.stringify(ids));
-    FOUND = ids;
-    loadManifests().then(function () { redrawModules(before, 'This browser remembers the list. hub/modules.js was not changed, and other browsers do not see this list.'); });
-  });
-  inp.click();
-}
-function filesOutOfDateNow() {             // installed modules whose progress file holds less than the browser does (only where the page cannot rewrite the files itself)
-  if (IS_WEB) return [];
-  return FileLink.info().mode === 'unsupported' ? Store.filesOutOfDate(MODULES.map(function (m) { return m.id; })) : [];
-}
 function updateFileBits() {
-  var f = FileLink.info(), sub = $('#ui-prog-btn .find-sub'), nb = filesOutOfDateNow().length;
-  if (sub) {
-    if (IS_WEB) {
-      sub.textContent = f.mode === 'on' ? 'syncing to folder' : f.mode === 'allow' || f.mode === 'denied' ? 'folder needs OK' : f.mode === 'lost' ? 'folder missing' : 'Download / Upload';
-    } else {
-      sub.textContent = nb ? plural(nb, 'file', 'files') + ' to save' : f.mode === 'on' ? (f.kind === 'hub' ? 'saving to progress/' : 'saving to your folder') : f.mode === 'allow' || f.mode === 'denied' ? 'progress files need your OK' : f.mode === 'lost' ? 'progress folder missing' : 'Save/Load/Reset';
-    }
-  }
+  var f = FileLink.info(), sub = $('#ui-prog-btn .find-sub');
+  if (sub) sub.textContent = f.mode === 'on' ? 'syncing to folder' : f.mode === 'allow' || f.mode === 'denied' ? 'folder needs OK' : f.mode === 'lost' ? 'folder missing' : 'Download / Upload';
   root.setAttribute('data-file', f.mode);
 }
-function connectFile(hub) {             // hub: the hub folder (the files go into its progress folder); otherwise any folder
-  return FileLink.connect(hub).then(function (r) {
+function connectFile() {
+  return FileLink.connect().then(function (r) {
     if (r.adopted && r.adopted.length) { afterChange(); toast('Loaded newer progress for ' + moduleNames(r.adopted) + ' from the files in that folder.', { label: 'Undo', fn: undoNow }, 9000); }
-    else if (r.ok) toast('The progress files in ' + (r.kind === 'hub' ? 'the progress folder' : 'that folder') + ' are now updated every time you tick something.');
+    else if (r.ok) toast('Progress files in that folder are now updated every time you tick something.');
     else if (r.error) toast(r.error, null, 9000);
     if (!dlg.hidden) renderDlg();
   });
-}
-function offerFile() {                 // once, on the first tick: say that the progress files exist
-  if (IS_WEB || FileLink.info().mode !== 'off' || Store.pref('fileAsk')) return;
-  Store.setPref('fileAsk', '1');
-  toast('Your ticks are saved in this browser. Keep each module’s progress in a file in the hub’s progress folder as well?', { label: 'Set it up', fn: function () { connectFile(true); } }, 15000);
 }
 function openProgress() {
   lastFocus = document.activeElement;
@@ -2863,22 +2170,11 @@ function doExport() {
 function dlgAct(a) {
   var s = dlgState;
   if (a === 'export') { doExport(); renderDlg(); }
-  else if (a === 'file-connect') connectFile(true);
-  else if (a === 'file-other') connectFile(false);
+  else if (a === 'file-other') connectFile();
   else if (a === 'file-allow') FileLink.allow().then(function () { if (!dlg.hidden) renderDlg(); });
-  else if (a === 'file-now') FileLink.flushNow().then(function () { toast('The progress files are written.'); });
-  else if (a === 'file-stop') { FileLink.stop(); toast(IS_WEB ? 'Stopped syncing to your local folder. Your progress is still saved in this browser.' : 'Stopped. The hub still reads the files in the progress folder when it opens; it just no longer rewrites them.'); }
-  else if (a === 'mod-reload') reloadModules();
-  else if (a === 'mod-pick') pickModulesFolder();
-  else if (a === 'mod-unpick') { Store.setPref('moduleList', ''); reloadModules(); }
-  else if (a === 'mod-choose') connectFile(true).then(function () { if (FileLink.isOn() && FileLink.info().kind === 'hub') reloadModules(); });
-  else if (a === 'mod-allow') FileLink.allow().then(function () { if (FileLink.isOn() && FileLink.info().kind === 'hub') reloadModules(); else if (!dlg.hidden) renderDlg(); });
-  else if (a === 'mod-forget') {
-    FileLink.stop();
-    modMsg = 'The hub forgot the folder. It no longer rewrites the progress files, and Reload modules now only reads hub/modules.js.';
-    renderDlg();
-  } else if (a === 'files-save') saveFiles();
-  else if (a === 'files-save-stale') saveFiles(filesOutOfDateNow());
+  else if (a === 'file-now') FileLink.flushNow().then(function () { toast('Progress files synced.'); });
+  else if (a === 'file-stop') { FileLink.stop(); toast('Stopped syncing to your local folder. Your progress is still saved in this browser.'); }
+  else if (a === 'files-save') saveFiles();
   else if (a === 'files-load') pickFiles({ multiple: !curModule, only: curModule });
   else if (a === 'import') pickFiles({ multiple: true, only: '' });
   else if (a === 'back') { dlgState = { view: 'main', pending: null, scope: 'all', module: curModule }; renderDlg(); }
@@ -3009,7 +2305,6 @@ document.addEventListener('input', function (e) {
 });
 $('#ui-find-2').addEventListener('click', openFinder);
 $('#ui-prog-btn').addEventListener('click', openProgress);
-$('#ui-mod-btn').addEventListener('click', openModuleControl);
 $('#ui-dlg-close').addEventListener('click', closeDlg);
 dlg.addEventListener('mousedown', function (e) { if (e.target === dlg) closeDlg(); });
 $('#ui-finder-close').addEventListener('click', function () { closeFinder(false); });
@@ -3066,70 +2361,7 @@ function refreshAll() {
   else paint();
 }
 Store.onLate(function () { applyPrefs(); if (ready) route(); });
-/* "Reload modules" (Module control, front page, under Progress). The list of modules is hub/modules.js. A page cannot look inside a folder by
-   itself, so where the browser allows it (Chrome and Edge, once the hub folder has been chosen) the button reads the folders in modules/ that
-   hold a manifest.js, shows them, and WRITES that list into hub/modules.js, so every later visit loads the same modules. Nothing is scanned
-   unless the button is pressed. Without the folder it only reads hub/modules.js again; python3 build_hub.py --scan (builder) rewrites that
-   file from the folders. */
-var reloading = false;
-function moduleIdsNow() { return MODULES.map(function (m) { return m.id; }); }
-function showModMsg(text, ms) {
-  modMsg = text;
-  if (!dlg.hidden && dlgState.view === 'modules') renderDlg(); else toast(text, null, ms || 4000);
-}
-function redrawModules(before, how) {
-  var now = moduleIdsNow();
-  var added = now.filter(function (i) { return before.indexOf(i) === -1; }), gone = before.filter(function (i) { return now.indexOf(i) === -1; });
-  var r = parse(location.hash);
-  if (!r.module || !manifest(r.module) || !curP) route();                      // the front page, or the module that is gone, is drawn again
-  else paint();
-  setTimeout(function () { MODULES.forEach(function (T) { loadSkin(T.id); }); }, 0);
-  var title = function (ids) { return ids.map(function (i) { var T = manifest(i); return T ? T.title : i; }).join(', '); };
-  showModMsg((!added.length && !gone.length ? 'Reloaded: ' + plural(now.length, 'module', 'modules') + ', no change'
-      : 'Reloaded' + (added.length ? '. Added: ' + title(added) : '') + (gone.length ? '. Gone: ' + gone.join(', ') : '')) + '.' + (how ? ' ' + how : ''), how ? 12000 : 4000);
-}
-function readModuleList() {             // the list in hub/modules.js, read again (the script is loaded afresh)
-  return new Promise(function (resolve) {
-    var s = document.createElement('script');
-    s.charset = 'utf-8';
-    s.src = 'hub/modules.js?r=' + Date.now();
-    s.onload = s.onerror = function () { if (s.parentNode) s.parentNode.removeChild(s); resolve(); };
-    document.head.appendChild(s);
-  });
-}
-function refreshFromFolder() {          // the hub folder is open to the page: read modules/, write hub/modules.js, show the result
-  var before = moduleIdsNow();
-  return FileLink.listModules().then(function (names) {
-    if (!names) throw new Error('The page could not read the modules folder.');
-    FOUND = names;
-    return FileLink.saveModuleList(names).then(function (saved) {
-      return loadManifests().then(function () {
-        redrawModules(before, saved ? 'hub/modules.js was updated.' : 'hub/modules.js could not be written (the page shows what it found; run python3 build_hub.py --scan to write the list).');
-      });
-    });
-  });
-}
-function reloadModules() {              // a click is what lets the browser ask about the folder
-  if (reloading) return Promise.resolve();
-  reloading = true;
-  var m = FileLink.info(), before = moduleIdsNow();
-  var done = function () { reloading = false; };
-  var fail = function (e) { reloading = false; showModMsg((e && e.message) || 'Could not reload the modules.', 9000); };
-  var hubReady = function () { var i = FileLink.info(); return i.mode === 'on' && i.kind === 'hub'; };
-  var fromList = function (why) {         // no folder access: the list in hub/modules.js, read again
-    FOUND = null;
-    return readModuleList().then(function () { return loadManifests(); }).then(function () { redrawModules(before, why); });
-  };
-  var noFolder = 'The hub folder is not set, so this is only the list in hub/modules.js. Choose the hub folder to have the modules folder read itself.';
-  var p;
-  if (m.mode === 'unsupported') p = fromList('This browser cannot look inside folders by itself, so the list is hub/modules.js plus the folders remembered from your last pick. After you add or delete a module folder, choose the modules folder again (or run python3 build_hub.py --scan), then press Reload modules.');
-  else if (m.mode === 'allow') p = FileLink.allow().then(function () { return hubReady() ? refreshFromFolder() : fromList(noFolder); });
-  else if (hubReady()) p = refreshFromFolder();
-  else p = fromList(noFolder);
-  return p.then(done, fail);
-}
-
-FileLink.onChange(function () { updateFileBits(); if (!dlg.hidden && dlgState.view === 'modules') renderDlg(); });
+FileLink.onChange(function () { updateFileBits(); if (!dlg.hidden) renderDlg(); });
 Store.onSave(function (what) { if (ready && what !== 'pref') updateFileBits(); });
 FileLink.onAdopt(function (ids) {          // the browser let the page open a folder whose files had newer ticks than the browser's copy
   if (!ready) return;
@@ -3138,7 +2370,6 @@ FileLink.onAdopt(function (ids) {          // the browser let the page open a fo
 });
 Store.init(function () {
   applyPrefs();
-  if (IS_WEB) { var modBtn = $('#ui-mod-btn'); if (modBtn) modBtn.hidden = true; }
   FileLink.init();
   updateFileBits();
   loadManifests().then(function () {
